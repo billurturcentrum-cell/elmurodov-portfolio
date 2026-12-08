@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazir Elmurodov — Digital Marketing</title>
+<meta name="claude:search" content="A personal portfolio website for a digital marketing manager, with a hero behind ribbed glass, an about block, services, capabilities with draggable falling tool pills, case studies with real campaign numbers, credentials and contacts. Light grey rounded panels, black case sections, electric blue and yellow accents, large geometric type. Switches between English, Russian and Uzbek. Also called a CV site, resume website or marketer portfolio.">
+<meta name="description" content="Nazir Elmurodov — Digital Marketing Manager from Tashkent. Performance marketing, strategy and analytics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident studio deck turned into a personal site — calm, big, sure of its numbers.
+   IDEA: an agency capabilities deck, page by page: rounded slides, pills, numbered cases.
+   PICTURE: a studio still life seen through fluted glass, with the portrait inside an arch.
+   COLOUR and TYPE: grey #efefef sheets, white, black cases, blue #0b63e5, yellow #ffd200; Outfit / Onest for Cyrillic.
+   LAYOUT: slides as full-width rounded bands; hero aside + panel + picture card; cases as black spreads. */
+:root{color-scheme:light;--ff:"Outfit";--g:#efefef;--g2:#f5f5f5;--ink:#111;--mute:#8b8b8b;--line:#d9d9d9;--blue:#0b63e5;--yel:#ffd200;--grn:#22d35a;--dk:#2b2b2b;--R:clamp(28px,3.6vw,56px)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+html[lang=ru]{--ff:"Onest"}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 var(--ff),system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1480px;margin:0 auto;padding:12px 12px 110px}
+.band{border-radius:var(--R);margin-top:12px;padding:clamp(22px,4vw,64px)}
+.xl{font-weight:400;font-size:clamp(40px,5.6vw,92px);line-height:1;letter-spacing:-.035em;text-wrap:balance}
+.lg{font-weight:400;font-size:clamp(30px,3.4vw,52px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance}
+.md{font-weight:500;font-size:clamp(22px,2.2vw,34px);line-height:1.12;letter-spacing:-.02em}
+.mute{color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1.5px solid currentColor;border-radius:999px;padding:8px 20px;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:12px 24px;min-height:46px;font:500 16px var(--ff),sans-serif;text-decoration:none;border:0;cursor:pointer;background:#ebebeb;color:#111;transition:transform .2s}
+.btn.k{background:#000;color:#fff}.btn:hover{transform:translateY(-2px)}
+.rule{border:0;border-top:2px solid var(--line);margin:0}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+
+/* hero */
+.hero{display:grid;grid-template-columns:190px minmax(0,1fr);min-height:min(calc(100svh - 96px),940px)}
+.side{display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:40px 10px 26px}
+.logo{font:700 30px/1 var(--ff);letter-spacing:-.04em;text-decoration:none;display:flex;align-items:baseline}
+.logo i{width:.3em;height:.3em;border-radius:50%;background:var(--blue);margin-left:3px;display:inline-block}
+.since{color:var(--mute);font-size:16px}
+.panel{background:var(--g);border-radius:56px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:14px;padding:14px}
+.htext{display:flex;flex-direction:column;justify-content:space-between;gap:40px;padding:clamp(24px,3.4vw,58px) clamp(16px,2.4vw,40px) clamp(20px,2.4vw,36px)}
+h1{font-weight:400;font-size:clamp(46px,6.3vw,112px);line-height:.98;letter-spacing:-.045em;color:#2d2d2d}
+h1 small{display:block;font-size:.56em;line-height:1.08;letter-spacing:-.035em;margin-top:.35em;color:#2d2d2d}
+.status{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 16px 8px 12px;font-size:15px;margin-bottom:18px}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--grn);box-shadow:0 0 0 4px #22d35a33;animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px #22d35a00}}
+.intro{color:#9a9a9a;font-weight:500;font-size:clamp(17px,1.45vw,22px);line-height:1.35;max-width:36ch}
+.hcard{position:relative;border-radius:44px;overflow:hidden;min-height:560px;isolation:isolate;background:#e3a99f}
+.scene{position:absolute;inset:0;background:radial-gradient(90% 60% at 18% 8%,#f5d3c6 0,transparent 60%),linear-gradient(165deg,#ebbcae 0,#dc9fa2 55%,#cf86a4 100%);overflow:hidden}
+.scene>*{position:absolute}
+.s-arch{left:9%;top:17%;width:33%;height:72%;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#cfdcbc,#efe5c3 60%,#f3d7bd);box-shadow:inset -18px 0 30px #0000001a}
+.s-slab{left:24%;top:27%;width:44%;height:62%;border-radius:28px 28px 0 0;background:radial-gradient(circle,#0000000f 1px,transparent 1.4px) 0 0/6px 6px,linear-gradient(160deg,#f7e2dc,#eccac2);box-shadow:inset -14px -10px 30px #8a3f4a22,-20px 30px 50px #7a2b5a33}
+.s-photo{left:31%;top:35%;width:30%;height:54%;border-radius:999px 999px 14px 14px;overflow:hidden;box-shadow:inset 0 0 0 6px #f0d2ca}
+.s-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.s-b1{right:7%;top:24%;width:17%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e9e6ff,#8f86f5 55%,#5146c9)}
+.s-b2{right:15%;top:47%;width:14%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c4,#f6bd2a 55%,#c27a08)}
+.s-b3{right:2%;top:60%;width:12%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e9e6ff,#8f86f5 55%,#5146c9)}
+.s-floor{left:0;right:0;bottom:0;height:13%;background:linear-gradient(180deg,#b9479c,#6f1a83)}
+.s-cyl{left:52%;bottom:7%;width:26%;height:17%;border-radius:16px 16px 10px 10px;background:repeating-linear-gradient(90deg,#f8e0db 0 7px,#e7beb7 7px 9px);box-shadow:0 18px 30px #50104555}
+.s-sph{left:3%;bottom:4%;width:40%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 28%,#ff9bff 0,#c43be8 30%,#7f16c9 62%,#3d0870 100%);filter:url(#fuzz);box-shadow:0 30px 60px #45086a66}
+.s-sph::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#ffffff2e 1px,transparent 1.6px) 0 0/5px 5px}
+.clone .s-sph{filter:none}
+.glass{position:absolute;top:0;bottom:0;left:58%;width:44%;z-index:1;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.glass.on{-webkit-backdrop-filter:none;backdrop-filter:none}
+.glass::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,#ffffff55 0 1px,transparent 1px calc(var(--sw,26px) - 7px),#3a003a1c calc(var(--sw,26px) - 3px),transparent var(--sw,26px))}
+.strip{position:absolute;top:0;bottom:0;overflow:hidden}
+.strip::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ffffff3a,transparent 30%,transparent 72%,#5a004818)}
+.clone{inset:auto;top:0;filter:blur(1.4px) saturate(1.15) brightness(1.04)}
+.hpills{position:absolute;z-index:2;top:22px;right:22px;left:22px;display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px}
+.hpills .pill{color:#fff;border-color:#ffffffd0;font-size:17px;padding:10px 22px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:#ffffff14}
+.harrow{position:absolute;z-index:2;left:22px;bottom:22px;width:96px;height:96px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:transform .35s}
+.harrow:hover{transform:rotate(45deg)}
+.harrow svg,.arr svg{width:40%;height:40%}
+
+/* about */
+.about{background:#f3f3f3;padding:0;overflow:hidden}
+.ab-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:clamp(24px,4vw,64px);padding:clamp(28px,6vw,110px) clamp(22px,4vw,64px) clamp(28px,4vw,56px)}
+.play{display:inline-flex;align-items:center;gap:22px;margin-top:40px;color:#7a7a7a;font-size:clamp(18px,1.6vw,24px)}
+.play span{width:54px;height:54px;border:2.5px solid #111;border-radius:50%;display:grid;place-items:center;flex:none}
+.who h3{font-weight:600;font-size:20px;margin-bottom:16px}
+.who .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;color:#8a8a8a;font-size:clamp(17px,1.4vw,21px);line-height:1.45}
+.bign{font-size:clamp(64px,8vw,130px);line-height:.8;letter-spacing:-.04em;align-self:end;font-weight:400}
+.ab-low{background:#fff;border-radius:var(--R) var(--R) 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,64px);padding:14px clamp(14px,4vw,64px) clamp(24px,4vw,56px) 14px}
+.ab-vis{position:relative;border-radius:44px;overflow:hidden;min-height:440px;background:#f4ece9}
+.ab-vis svg{position:absolute;inset:0;width:100%;height:100%}
+.ab-vis::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,#f7c0c0ee 85%)}
+.ab-cap{position:absolute;z-index:1;left:0;right:0;bottom:30px;text-align:center;color:#fff;text-shadow:0 2px 20px #b0505060}
+.ab-cap span{display:block;font-weight:500;font-size:clamp(22px,2.4vw,34px)}
+.ab-cap b{display:block;font-weight:600;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.04em}
+.ab-cl{padding-top:clamp(10px,3vw,40px);display:flex;flex-direction:column;gap:28px}
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid #ececec}
+.logos div{border:1.5px solid #ececec;min-height:120px;display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:12px;text-align:center;font-size:clamp(17px,1.6vw,24px);line-height:1;transition:background .3s;overflow:hidden}
+.logos .w3{letter-spacing:.12em}
+.logos div:hover{background:#f6f6f6}
+.logos img{max-width:72%;max-height:84px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .3s,opacity .3s}
+.logos div:hover img{filter:none;opacity:1}
+.c-logo{display:block;width:76px;height:76px;border-radius:22px;background:#fff;object-fit:contain;padding:10px;margin-bottom:22px}
+.c-logo[data-logo=wayll]{width:auto;max-width:230px}
+.mc-logo{width:56px;height:56px;border-radius:16px;margin-bottom:14px;padding:8px}
+.gal{margin-top:12px;position:relative}
+.g-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:40px}
+.g-track::-webkit-scrollbar{display:none}
+.g-track figure{margin:0;flex:0 0 min(46%,620px);scroll-snap-align:start;border-radius:40px;overflow:hidden;background:#121212;border:1px solid #262626}
+.g-track img{width:100%;height:100%;max-height:560px;object-fit:cover}
+.g-nav{position:absolute;right:16px;bottom:16px;display:flex;gap:8px}
+.g-nav button{width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:#000;font-size:22px;cursor:pointer}
+.proj{background:#f3f3f3}
+.pj-top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,56px)}
+.pj-top .pill{margin-bottom:18px;display:inline-flex}
+.pj-top p{color:#777;font-size:18px;line-height:1.5;margin-top:18px;max-width:44ch}
+.pj-sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pj-sum div{background:#fff;border-radius:28px;padding:20px 20px 18px}
+.pj-sum b{display:block;font-size:clamp(30px,3vw,46px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.pj-sum span{display:block;color:#888;font-size:14px;line-height:1.3;margin-top:8px}
+.pj{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
+.pc{background:#fff;border-radius:36px;padding:10px 10px 18px;display:flex;flex-direction:column;gap:16px;text-decoration:none;color:inherit;transition:transform .35s,box-shadow .35s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 24px 50px #0000001a}
+.pc-shot{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:#111}
+.pc-shot img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:object-position 6s ease-in-out}
+.pc:hover .pc-shot img{object-position:50% 100%}
+.pc-shot::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,#0000008c);pointer-events:none}
+.pc-ig{position:absolute;right:12px;bottom:12px;z-index:1;color:#fff;font-size:13px;display:flex;align-items:center;gap:6px;opacity:.9}
+.pc-ig svg{width:16px;height:16px}
+.pc-b{display:flex;align-items:center;gap:12px;padding:0 10px}
+.pc-av{width:46px;height:46px;border-radius:50%;object-fit:cover;background:#eee;flex:none;border:1px solid #eee}
+.pc-b div{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
+.pc-b b{font-weight:600;font-size:19px;letter-spacing:-.01em}.pc-b span{color:#999;font-size:14px}
+.pc-n{padding:0 10px;color:#555;font-size:15px;line-height:1.35;margin-top:-6px}
+.st{flex:none;font-size:13px;border-radius:999px;padding:6px 12px;background:#efefef;color:#333;white-space:nowrap}
+.st.on{background:#e3f9ea;color:#0a7a33}.st.on::before{content:"● "}
+.pc-shot .st{position:absolute;left:12px;top:12px;z-index:2;box-shadow:0 4px 14px #0003}
+.pc-m{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin:auto 10px 0;border-top:1.5px solid #eee;padding-top:14px}
+.pc-m span{display:flex;flex-direction:column;font-size:13px;color:#999;line-height:1.25;padding-right:8px}
+.pc-m span+span{border-left:1.5px solid #eee;padding-left:12px}
+.pc-m b{font-weight:500;font-size:22px;color:#000;letter-spacing:-.03em;margin-bottom:2px}
+.fp{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px}
+.fp i{aspect-ratio:1;border-radius:3px;background:#262626;transition:background .4s}
+.fp i{transition-delay:calc(var(--d)*12ms)}.shown .fp i{background:var(--blue)}.shown .fp i:nth-child(7n){background:#3f86ff}
+.tl{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));position:relative;margin-top:6px}
+.tl::before{content:"";position:absolute;left:8px;right:8px;top:7px;height:2px;background:#333}
+.tl span{position:relative;padding-top:24px;font-size:14px;color:#aaa}
+.tl span::before{content:"";position:absolute;left:0;top:0;width:16px;height:16px;border-radius:50%;background:#fff}
+.tl span:last-child{color:var(--yel)}.tl span:last-child::before{background:var(--yel);box-shadow:0 0 0 5px #ffd20033}
+.big2{display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
+.big2 b{font-size:clamp(40px,4.4vw,68px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.big2 span{color:#999;font-size:15px;display:block}
+
+/* project page (sheet) */
+body.lock{overflow:hidden}
+.sheet{position:fixed;inset:0;z-index:90;overflow-y:auto;overscroll-behavior:contain;background:#fff;opacity:0;transform:translateY(40px);transition:opacity .4s,transform .5s cubic-bezier(.2,.8,.2,1)}
+.sheet.open{opacity:1;transform:none}
+.sh-bar{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px clamp(12px,3vw,40px);background:#ffffffd9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.sh-bar button{font:500 15px var(--ff),sans-serif;border:0;background:#efefef;border-radius:999px;min-height:44px;padding:0 18px;cursor:pointer;color:#111}
+.sh-bar button:hover{background:#e2e2e2}
+.sh-bar .ct{color:#999;font-size:15px}
+.sh-nav{display:flex;gap:6px}
+.sh-hero{margin:0 clamp(8px,1.4vw,20px);border-radius:var(--R);background:var(--c);color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);padding:clamp(24px,4.5vw,72px);overflow:hidden;position:relative}
+.sh-hero::before{content:"";position:absolute;width:70vmax;height:70vmax;right:-30vmax;top:-30vmax;border-radius:50%;background:radial-gradient(#ffffff2e,transparent 62%);pointer-events:none}
+.sh-l{display:flex;flex-direction:column;gap:22px;position:relative;z-index:1}
+.sh-logo{width:88px;height:88px;border-radius:50%;background:#fff;object-fit:cover;box-shadow:0 10px 30px #0003}
+.sh-l .k{font-size:15px;opacity:.75;letter-spacing:.02em}
+.sh-l h1{color:#fff;font-weight:400;font-size:clamp(52px,8vw,132px);letter-spacing:-.05em;line-height:.92;margin:0}
+.sh-l .ni{font-size:clamp(20px,2vw,28px);font-weight:300;opacity:.9;max-width:26ch;line-height:1.25}
+.sh-l .tags{display:flex;flex-wrap:wrap;gap:8px}.sh-l .tags .pill{white-space:normal;color:#fff;border-color:#ffffff66;font-size:14px;padding:6px 14px}
+.sh-l .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;align-items:center}
+.sh-l .btn{background:#fff;color:#111}
+.sh-l .st{position:static;box-shadow:none}
+.sh-ph{position:relative;z-index:1;justify-self:center;width:min(100%,360px);aspect-ratio:9/18.5;border-radius:44px;border:10px solid #0b0b0b;background:#0b0b0b;overflow:hidden;box-shadow:0 40px 80px #00000055;transform:rotate(3deg)}
+.sh-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0;animation:shscroll 14s ease-in-out 1s infinite alternate}
+@keyframes shscroll{0%,12%{object-position:50% 0}88%,100%{object-position:50% 100%}}
+.sh-body{padding:clamp(28px,5vw,80px) clamp(16px,4vw,64px);display:grid;gap:clamp(28px,4vw,64px)}
+.sh-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+.sh-st div{border-radius:32px;background:#f3f3f3;padding:24px 24px 20px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+.sh-st div:first-child{background:var(--c);color:#fff}.sh-st div:first-child span{color:#ffffffbf}
+.sh-st b{font-size:clamp(40px,4.4vw,68px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.sh-st span{color:#888;font-size:15px;line-height:1.3}
+.sh-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,90px);border-top:2px solid var(--line);padding-top:clamp(24px,3vw,44px)}
+.sh-g h3{font-weight:400;font-size:clamp(32px,3.4vw,52px);letter-spacing:-.04em;line-height:1;margin:0 0 18px}
+.sh-g p{color:#555;font-size:19px;line-height:1.55;margin:0}
+.sh-facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.sh-facts span{background:#f3f3f3;border-radius:999px;padding:8px 16px;font-size:15px}
+.sh-did{list-style:none;margin:0;padding:0;counter-reset:d}
+.sh-did li{counter-increment:d;display:grid;grid-template-columns:56px 1fr;gap:12px;padding:18px 0;border-bottom:1.5px solid #eee;font-size:19px;line-height:1.4}
+.sh-did li::before{content:counter(d,decimal-leading-zero);color:var(--c);font-weight:600}
+.sh-next{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#0c0c0c;color:#fff;border-radius:var(--R);padding:clamp(24px,4vw,60px);text-decoration:none;cursor:pointer;border:0;font:inherit;text-align:left;width:100%}
+.sh-next small{display:block;color:#888;font-size:16px;margin-bottom:8px}
+.sh-next b{font-weight:400;font-size:clamp(40px,6vw,96px);letter-spacing:-.05em;line-height:1}
+.sh-next .arr{flex:none;width:clamp(56px,6vw,96px);height:clamp(56px,6vw,96px);border-radius:50%;background:#fff;display:grid;place-items:center}.sh-next .arr svg{width:40%;height:40%}
+.sh-l .st{font-size:15px;padding:10px 16px}
+.sh-next:hover .arr{transform:translateX(6px)}.sh-next .arr{transition:transform .3s}
+.sh-note{color:#aaa;font-size:14px;text-align:center}
+.pc .more{display:inline-flex;gap:6px;align-items:center;color:var(--blue);font-weight:500;font-size:15px;padding:0 10px}
+@media(max-width:560px){.sh-st{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.sh-st div{min-height:110px;padding:16px 12px;border-radius:22px}.sh-st b{font-size:26px}.sh-st span{font-size:12px}.sh-did li{grid-template-columns:40px 1fr;font-size:17px}}
+@media(max-width:860px){.sh-hero{grid-template-columns:1fr}.sh-ph{width:min(78%,320px);transform:none}.sh-g{grid-template-columns:1fr}.sh-bar .ct{display:none}}
+@media(prefers-reduced-motion:reduce){.sh-ph img{animation:none}.sheet{transition:none}}
+/* dev */
+.dev{background:#fff}
+.dv-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,60px)}
+.dv-top p{color:#888;max-width:38ch;font-size:18px}
+.dv{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);padding-block:clamp(28px,4vw,56px);border-top:2px solid var(--line)}
+.dv>div{min-width:0}
+.dv-stage{position:relative;padding:0 6% 7% 0}
+.brw{border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 30px 80px #0000002a,0 0 0 1px #00000014}
+.brw-bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#f1f1f1}
+.brw-bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}.brw-bar i:nth-child(2){background:#febc2e}.brw-bar i:nth-child(3){background:#28c840}
+.brw-bar a{flex:1;margin-left:10px;background:#fff;border-radius:999px;padding:5px 14px;font-size:13px;color:#555;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brw-scr{aspect-ratio:16/10;background:#eee;overflow:hidden}
+.brw-scr img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:opacity .35s}
+.phone{position:absolute;right:0;bottom:0;width:22%;border-radius:30px;border:7px solid #111;background:#111;overflow:hidden;box-shadow:0 30px 60px #00000040;aspect-ratio:9/19}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.thumbs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 8px;margin-top:6px;scrollbar-width:thin}
+.thumbs button{flex:0 0 calc((100% - 50px)/6);min-width:104px;border:0;background:none;padding:0;cursor:pointer;text-align:left;scroll-snap-align:start;font:500 13px var(--ff),sans-serif;color:#666}
+.thumbs button img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 0;border-radius:12px;border:2px solid transparent;margin-bottom:6px;display:block}
+.thumbs button[aria-pressed=true]{color:#000}.thumbs button[aria-pressed=true] img{border-color:var(--blue)}
+.dv-info{display:flex;flex-direction:column;gap:18px}
+.dv-info .n{color:#bbb;font-size:20px}
+.dv-info h3{font-weight:400;font-size:clamp(40px,4.4vw,72px);letter-spacing:-.04em;line-height:1}
+.dv-info .ty{font-weight:600;font-size:18px}
+.dv-info p{color:#666;font-size:17px;line-height:1.55}
+.dv-st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dv-st div{background:#f3f3f3;border-radius:24px;padding:16px}
+.dv-st b{display:block;font-size:clamp(26px,2.4vw,36px);font-weight:500;letter-spacing:-.03em;line-height:1}
+.dv-st span{color:#888;font-size:14px;line-height:1.25;display:block;margin-top:6px}
+.feat{display:flex;flex-wrap:wrap;gap:6px}
+.feat span{border:1.5px solid #ddd;border-radius:999px;padding:6px 14px;font-size:14px}
+.dv-info .btn{align-self:flex-start;margin-top:auto}
+.w1{font-weight:700;letter-spacing:-.05em}.w1 i{color:var(--blue);font-style:normal;font-size:.5em;margin:0 1px}
+.w2{font-weight:300;letter-spacing:.02em}
+.w3{font-weight:800;letter-spacing:.2em;font-size:.9em}
+.w4{font-weight:500;letter-spacing:-.03em;text-transform:lowercase}
+.w5{font-family:Georgia,serif;font-style:italic;letter-spacing:-.02em}
+.w7{font-weight:700;letter-spacing:-.02em}.w7 i{font-style:normal;color:var(--blue)}
+.w6{font-weight:600;letter-spacing:-.02em}.w6 b{font-weight:300}
+
+/* story */
+.story{background:#d9d9d9;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.05fr);gap:12px;padding:12px}
+.st-l{display:grid;grid-template-rows:auto 1fr;gap:12px}
+.laurel{background:#fff;border-radius:var(--R);display:flex;align-items:center;gap:22px;padding:28px clamp(20px,3vw,44px)}
+.laurel .lw{position:relative;width:120px;height:120px;flex:none;display:grid;place-items:center}
+.laurel .lw svg{position:absolute;inset:0}
+.laurel .lw b{font-size:44px;font-weight:600;color:#333;letter-spacing:-.04em}
+.laurel p{font-weight:600;font-size:clamp(20px,1.8vw,28px);line-height:1.15;letter-spacing:-.02em}
+.vert{position:relative;border-radius:var(--R);overflow:hidden;min-height:620px;background:radial-gradient(40% 25% at 70% 20%,#9fe6ff,transparent 70%),radial-gradient(50% 30% at 20% 55%,#6fd3ff,transparent 70%),radial-gradient(45% 30% at 85% 75%,#a7c7ff,transparent 70%),linear-gradient(180deg,#5cb8e8,#2f74ff 70%,#5b86ff)}
+.vert::before{content:"";position:absolute;left:12%;top:30%;width:76%;aspect-ratio:1;border-radius:50%;-webkit-backdrop-filter:blur(5px);backdrop-filter:blur(5px);background:repeating-linear-gradient(90deg,#ffffff40 0 2px,transparent 2px 14px,#00206022 18px,transparent 22px)}
+.vt{position:absolute;inset:0;display:flex;justify-content:center;align-items:flex-end;gap:6px;padding:40px 20px;color:#fff}
+.vt>span{white-space:nowrap;writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(56px,6.4vw,104px);line-height:.95;letter-spacing:-.04em}
+.vt small{writing-mode:vertical-rl;transform:rotate(180deg);font-size:15px;line-height:1.3;max-height:20em;align-self:center;opacity:.9}
+.st-r{background:#fff;border-radius:var(--R);padding:clamp(24px,4vw,64px) clamp(20px,4.4vw,76px);display:flex;flex-direction:column;gap:clamp(28px,4vw,56px)}
+.st-r h2{padding:22px 0;border-block:2px solid var(--line);font-size:clamp(44px,6vw,92px);font-weight:400;letter-spacing:-.045em;line-height:1}
+.st-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(22px,4vw,60px)}
+.st-g .lead{font-size:clamp(22px,2.1vw,32px);line-height:1.2;letter-spacing:-.01em;text-indent:1.5em}
+.st-g .body{color:#777;font-size:17px;line-height:1.55;text-indent:1em}
+.st-b{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:auto}
+.kp div{background:#f3f3f3;border-radius:999px;padding:18px 28px 16px;display:flex;flex-direction:column;justify-content:space-between;min-height:118px}
+.kp span{color:#999;font-size:15px;line-height:1.25}
+.kp b{align-self:flex-end;font-size:clamp(30px,3vw,44px);font-weight:600;letter-spacing:-.03em;line-height:1}
+
+/* services */
+.svc{background:#fff;padding-inline:clamp(14px,4vw,64px)}
+.ovals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.ov{aspect-ratio:1.4;border-radius:999px;display:grid;place-items:center;position:relative;overflow:hidden;margin-inline:-1px}
+.ov1{background:var(--blue);color:#fff;font-size:clamp(64px,10vw,170px);font-weight:500;letter-spacing:-.04em;line-height:1}
+.ov2{background:#000;color:#fff}
+.ov2 svg{width:46%;height:auto}
+.ov2 .par{position:absolute;font-size:clamp(50px,8vw,140px);font-weight:300;line-height:1;top:50%;transform:translateY(-55%)}
+.ov2 .par.a{left:16%}.ov2 .par.b{right:16%}
+.ov3{background:#ececec}.ov3 svg{width:42%}
+.ov4{background:var(--yel)}
+.ov4 i{position:absolute;right:16%;top:14%;width:20%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#555,#000 65%);box-shadow:0 20px 30px #0003}
+.ov4 b{position:relative;color:#000;font-size:clamp(44px,7vw,120px);font-weight:600;letter-spacing:-.05em;line-height:1}
+.svc-h{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;margin-top:clamp(20px,3vw,40px);border-block:2px solid var(--line)}
+.svc-h h2{font-size:clamp(48px,6vw,96px);font-weight:400;letter-spacing:-.045em;line-height:1}
+.dots{display:flex}.dots i{width:clamp(56px,7vw,110px);aspect-ratio:1;border-radius:50%;margin-left:-14px;border:3px solid #fff}
+.dots i:first-child{background:radial-gradient(circle at 40% 35%,#fff,#d8d8d8 40%,#9a9a9a)}
+.dots i:last-child{background:radial-gradient(70% 20% at 50% 55%,#13a35b,transparent 70%),radial-gradient(circle at 40% 35%,#fff,#e0e4e2 50%,#a8b0ad)}
+.svc-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,90px);padding-top:clamp(30px,4vw,64px)}
+.svc-g .l{display:flex;flex-direction:column;gap:16px}
+.svc-g h3{font-weight:400;font-size:clamp(30px,3vw,48px);letter-spacing:-.03em;line-height:1.05}
+.svc-g .l p{color:#9a9a9a;font-size:18px;max-width:36ch}
+.svc-g .l .pill{align-self:flex-start;margin-top:auto;font-size:18px}
+.svc-g .r{font-size:clamp(24px,2.6vw,40px);line-height:1.38;letter-spacing:-.02em}
+
+/* capabilities */
+.cap{background:#a3a3a3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;padding:12px}
+.cap-l{display:grid;grid-template-rows:1fr auto;gap:12px}
+.quote{position:relative;background:#d9d9dc;border-radius:var(--R);overflow:hidden;min-height:560px;color:#fff}
+.q-orb{position:absolute;left:4%;right:4%;top:6%;aspect-ratio:1;border-radius:50%;background:radial-gradient(28% 26% at 66% 40%,#6c4ce0,transparent 70%),radial-gradient(22% 30% at 58% 58%,#5a3d2a,transparent 70%),radial-gradient(30% 22% at 72% 25%,#8e7cf5,transparent 70%),radial-gradient(14% 14% at 64% 78%,#e2552c,transparent 70%),radial-gradient(circle at 50% 50%,#e9e7f2,#c7c6d6)}
+.q-orb::after{content:"";position:absolute;left:0;top:0;bottom:0;width:46%;border-radius:999px 0 0 999px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:repeating-linear-gradient(90deg,#ffffff44 0 2px,transparent 2px 16px,#2a1a6a1c 20px,transparent 24px)}
+.quote .t1,.quote .t2{position:absolute;font-size:clamp(30px,3.2vw,50px);line-height:1.08;letter-spacing:-.03em;text-shadow:0 2px 24px #2a1a5a40}
+.quote .t1{left:7%;top:70px;max-width:12ch}
+.quote .t2{right:6%;bottom:10%;max-width:10ch}
+.quote .tg{position:absolute;right:28px;top:22px;font-size:22px}
+.quote .nm{position:absolute;left:28px;bottom:20px;font-size:22px}
+.cases-l{background:#bdbdbd;border-radius:var(--R);display:flex;justify-content:space-between;align-items:center;padding:32px clamp(24px,4vw,60px);text-decoration:none;color:#000}
+.cases-l b{font-weight:400;font-size:clamp(48px,6vw,96px);letter-spacing:-.04em;line-height:1}
+.cases-l svg{width:clamp(56px,7vw,110px);transition:transform .35s}
+.cases-l:hover svg{transform:translate(-6px,6px)}
+.cap-r{background:#fff;border-radius:var(--R);padding:clamp(22px,4vw,64px) clamp(18px,3.6vw,60px);display:flex;flex-direction:column;gap:clamp(22px,3vw,40px)}
+.cap-h{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+.cap-h h2{font-size:clamp(48px,6vw,96px);font-weight:400;letter-spacing:-.045em;line-height:1}
+.cap-h p{color:#8a8a8a;max-width:30ch;font-size:17px;line-height:1.35}
+.cpills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cpills div{background:#f3f3f3;border-radius:999px;padding:20px 30px;text-align:center;font-size:16px;line-height:1.3;display:grid;place-items:center;min-height:84px}
+.pit{position:relative;border:1.5px solid #cfcfcf;border-radius:56px;height:clamp(340px,32vw,460px);overflow:hidden;touch-action:pan-y;user-select:none}
+.pit .hint{position:absolute;left:28px;top:22px;color:#aaa;font-size:15px}
+.tp{position:absolute;left:0;top:0;border:1.5px solid #111;background:#fff;border-radius:999px;padding:10px 26px;font-size:clamp(20px,2.1vw,32px);line-height:1.1;white-space:nowrap;cursor:grab;opacity:0;will-change:transform}
+.tp:active{cursor:grabbing}
+.pit .ball{width:34px;height:34px;padding:0;border:0;background:var(--grn)}
+.pit.live .tp{opacity:1}
+.pit.static{display:flex;flex-wrap:wrap;align-content:flex-end;justify-content:center;gap:6px;padding:24px}
+.pit.static .tp{position:static;opacity:1}
+.pit.static .tp:nth-child(3n){transform:rotate(-14deg)}.pit.static .tp:nth-child(3n+1){transform:rotate(9deg)}.pit.static .tp:nth-child(4n){transform:rotate(-38deg)}
+
+/* cases */
+.cases{background:#000;color:#fff;padding:clamp(28px,4.4vw,68px) clamp(16px,4.4vw,68px)}
+.cs-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-bottom:clamp(30px,4vw,60px)}
+.cs-top p{color:#8a8a8a;max-width:34ch;font-size:18px}
+.case{padding-top:clamp(30px,4vw,60px);margin-top:clamp(30px,4vw,60px);border-top:1px solid #222}
+.case:first-child{border-top:0;margin-top:0;padding-top:0}
+.c-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-bottom:28px;border-bottom:2px solid #3a3a3a}
+.c-title{font-weight:400;font-size:clamp(42px,6.6vw,118px);line-height:1;letter-spacing:-.04em}
+.c-links{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:16px;align-items:center;font-size:clamp(20px,2.4vw,36px);font-weight:300}
+.c-links a{display:inline-flex;align-items:center;gap:14px;text-underline-offset:8px;text-decoration-thickness:1.5px}
+.c-links .arr{width:1.1em;height:1.1em;border-radius:50%;background:#fff;color:#000;display:inline-grid;place-items:center}
+.c-links span{color:#8a8a8a}
+.c-head>div{min-width:0;flex:1}.c-num{flex:none;font-size:clamp(64px,10vw,190px);font-weight:300;line-height:.8;letter-spacing:-.05em}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.tags .pill{font-size:clamp(16px,1.5vw,22px);padding:6px 20px}
+.c-about{color:#9a9a9a;margin-top:22px;font-size:18px;max-width:70ch}
+.c-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"viz viz st" "task sol st";gap:12px;margin-top:clamp(24px,3vw,44px)}
+.c-viz{grid-area:viz;background:#121212;border:1px solid #262626;border-radius:40px;padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;gap:20px;min-height:340px}
+.c-viz h4{margin:0;font-weight:500;font-size:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.c-viz h4 small{color:#777;font-weight:400;font-size:14px}
+.c-box{border-radius:40px;padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;gap:22px;min-height:340px}
+.c-box h5{margin:0;font-weight:500;font-size:clamp(40px,4.4vw,72px);letter-spacing:-.04em;line-height:1}
+.c-box p{font-size:17px;line-height:1.5;margin-top:auto;font-weight:300}
+.c-task{grid-area:task;background:var(--dk)}
+.c-sol{grid-area:sol;background:var(--blue)}
+.c-st{grid-area:st;border:2px solid #fff;border-radius:48px;padding:12px;display:grid;gap:10px;align-content:stretch}
+.c-st div{background:#161616;border-radius:34px;padding:22px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.c-st b{font-weight:500;font-size:clamp(34px,3.4vw,54px);letter-spacing:-.04em;line-height:1}
+.c-st span{color:#9a9a9a;font-size:15px;line-height:1.3}
+.c-st div:first-child{background:var(--yel);color:#000}.c-st div:first-child span{color:#5a4a00}
+.bar{display:grid;gap:8px}
+.bar .lb{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#bbb}
+.bar .lb b{color:#fff;font-weight:500;white-space:nowrap}
+.bar .tr{height:18px;border-radius:999px;background:#1f1f1f;overflow:hidden}
+.bar .tr i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#0b63e5,#6aa3ff);width:0;transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.bar.y .tr i{background:linear-gradient(90deg,#ffd200,#fff09a)}
+.shown .bar .tr i{width:var(--w)}
+.trn{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px}
+.trn i{aspect-ratio:1;border-radius:50%;border:1.5px solid #444;display:grid;place-items:center;font-style:normal;font-size:12px;color:#bbb}
+.brn{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:10px}
+.brn i{aspect-ratio:1;border-radius:50%;background:#fff;transform:scale(.2);opacity:0;transition:transform .5s,opacity .5s}
+.brn i.n{background:var(--blue);box-shadow:0 0 0 4px #0b63e533}
+.shown .brn i{transform:none;opacity:1}
+.lgd{display:flex;gap:20px;flex-wrap:wrap;color:#aaa;font-size:15px}
+.lgd span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:#fff;margin-right:8px;vertical-align:-1px}
+.lgd span.n::before{background:var(--blue)}
+.more-h{margin:clamp(50px,6vw,90px) 0 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:2px solid #3a3a3a;padding-bottom:22px}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.mc{background:#141414;border:1px solid #242424;border-radius:40px;padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:18px}
+.mc-h{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.mc h3{font-weight:400;font-size:clamp(32px,3.4vw,52px);letter-spacing:-.035em;line-height:1}
+.mc .n{font-size:clamp(40px,4vw,64px);font-weight:300;line-height:.8;color:#555}
+.mc .rl{color:#9a9a9a;font-size:16px}
+.ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ms div{background:#1e1e1e;border-radius:24px;padding:14px 16px}
+.ms b{display:block;font-weight:500;font-size:clamp(24px,2.2vw,32px);letter-spacing:-.03em;line-height:1.1}
+.ms span{color:#8a8a8a;font-size:14px;line-height:1.25;display:block;margin-top:4px}
+.mc .tags{margin-top:0}.mc .tags .pill{font-size:15px;padding:5px 14px;color:#ccc}
+.mc details{border-top:1px solid #2a2a2a;padding-top:14px;margin-top:auto}
+.mc summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.mc summary::-webkit-details-marker{display:none}
+.mc summary::after{content:"+";width:36px;height:36px;border-radius:50%;background:#fff;color:#000;display:grid;place-items:center;font-size:22px;transition:transform .3s}
+.mc details[open] summary::after{transform:rotate(45deg)}
+.mc ul{margin:10px 0 0;padding-left:20px;color:#bdbdbd;display:grid;gap:6px;font-size:16px}
+
+/* team & values */
+.team{background:#fff;padding-inline:clamp(12px,2vw,28px)}
+.tm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,2.4vw,40px)}
+.tm-k{background:#000;color:#fff;border-radius:40px;padding:clamp(24px,3vw,48px);display:flex;flex-direction:column;gap:20px}
+.tm-k .lb{color:#999;font-size:18px}
+.tm-k .num{font-size:clamp(64px,6vw,96px);font-weight:500;letter-spacing:-.04em;line-height:.9}
+.tm-k hr{border:0;border-top:2px solid #333;margin:10px 0}
+.tm-k h3{font-weight:600;font-size:22px}
+.tm-k p{font-size:clamp(17px,1.5vw,22px);line-height:1.4;max-width:40ch}
+.tm-k .pill{align-self:flex-start;background:#fff;color:#000;border-color:#fff;font-size:18px}
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vals div{border:2px solid #efefef;border-radius:40px;padding:clamp(22px,2.6vw,40px);display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:220px}
+.vals h3{font-weight:600;font-size:clamp(26px,2.4vw,38px);letter-spacing:-.02em}
+.vals p{color:#8a8a8a;font-size:17px;line-height:1.5}
+.mq{margin-top:clamp(30px,4vw,60px);border-top:2px solid #efefef;padding-top:clamp(24px,3vw,48px);display:grid;gap:8px;overflow:hidden;margin-inline:calc(-1*clamp(12px,2vw,28px))}
+.mq-r{display:flex;gap:8px;width:max-content;animation:mq 60s linear infinite}
+.mq-r.rev{animation-direction:reverse}
+.mq-r span{display:inline-flex;align-items:center;gap:18px;border:2px solid #d6d6d6;border-radius:999px;padding:10px 34px 10px 12px;font-size:clamp(26px,3.2vw,52px);letter-spacing:-.02em;white-space:nowrap}
+.mq-r span i{width:1.4em;height:1.4em;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.45em;font-weight:600;color:#fff}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* credentials */
+.cred{background:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(24px,5vw,80px)}
+.cred .l{display:flex;flex-direction:column;gap:24px}
+.cred .l p{color:#555;font-size:clamp(18px,1.5vw,22px);line-height:1.4;text-indent:1.5em}
+.cred .l .pill{align-self:flex-start;background:#000;color:#fff;border-color:#000;font-size:13px;padding:6px 14px}
+.cr-r{display:flex;flex-direction:column;gap:clamp(20px,3vw,40px)}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(16px,2vw,32px);border-top:2px solid var(--line)}
+.certs div{border-bottom:2px solid var(--line);padding:22px 0 18px;display:flex;flex-direction:column;gap:8px;min-height:150px}
+.certs small{color:var(--mute);font-size:14px}
+.certs b{font-weight:600;font-size:clamp(19px,1.6vw,24px);letter-spacing:-.02em;line-height:1.15}
+.certs span{color:#888;font-size:15px;margin-top:auto}
+.langs{display:flex;flex-wrap:wrap;gap:10px}
+.langs span{display:inline-flex;align-items:baseline;gap:10px;background:#f3f3f3;border-radius:999px;padding:14px 26px;font-size:clamp(18px,1.6vw,24px)}
+.langs em{font-style:normal;color:var(--mute);font-size:.7em}
+.refs{color:#888;font-size:16px}
+
+/* formats */
+.fmt{background:#efefef}
+.fmt-h{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(24px,3vw,44px)}
+.fmt-h p{color:#888;max-width:36ch}
+.fc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fc article{background:#fff;border-radius:40px;padding:12px;display:flex;flex-direction:column;gap:12px}
+.fc .im{position:relative;height:200px;border-radius:30px;overflow:hidden}
+.fc .im b{position:absolute;left:24px;top:18px;color:#fff;font-weight:500;font-size:clamp(32px,3vw,46px);letter-spacing:-.03em;line-height:1;text-shadow:0 2px 20px #0003}
+.fc .im small{display:block;font-size:.5em}
+.fc article:nth-child(1) .im{background:radial-gradient(40% 70% at 70% 60%,#f15aa8,transparent 70%),radial-gradient(35% 60% at 30% 80%,#3d7bff,transparent 70%),radial-gradient(30% 60% at 85% 20%,#ffd24a,transparent 70%),linear-gradient(135deg,#bfe6ff,#f5c6e8)}
+.fc article:nth-child(2) .im{background:repeating-linear-gradient(115deg,#ffffff30 0 18px,transparent 18px 46px),radial-gradient(60% 80% at 60% 60%,#8fd3b6,transparent 70%),linear-gradient(135deg,#d6efe4,#9cc9b8)}
+.fc article:nth-child(3) .im{background:radial-gradient(45% 80% at 30% 70%,#ff6a3d,transparent 70%),radial-gradient(40% 70% at 80% 40%,#c81d1d,transparent 70%),linear-gradient(135deg,#ffd9c2,#f08a6a)}
+.fc .row{background:#f5f5f5;border-radius:28px;padding:20px 24px;display:flex;flex-direction:column;gap:8px;text-align:center;flex:1}
+.fc .row h4{margin:0;font-weight:500;font-size:22px}
+.fc .row p{color:#777;font-size:16px;line-height:1.4}
+
+/* final */
+.fin{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px;min-height:640px}
+.fin>div{border-radius:var(--R);overflow:hidden;position:relative}
+.f-ph{background:#bbb}
+.f-ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);position:absolute;inset:0}
+.f-k{overflow:visible!important;z-index:2;background:#000;color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3vw,44px)}
+.f-k b{font-weight:400;font-size:clamp(34px,3.6vw,56px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.f-k b:last-child{text-align:right}
+.f-k a{position:absolute;left:-46px;top:50%;transform:translateY(-50%);width:clamp(110px,10vw,150px);aspect-ratio:1;border-radius:50%;background:var(--yel);color:#000;display:grid;place-items:center;transition:transform .35s}
+.f-k a:hover{transform:translateY(-50%) rotate(45deg)}
+.f-k a svg{width:40%}
+.f-b{background:var(--blue);color:#fff;display:flex;flex-direction:column;padding:22px;gap:18px}
+.f-b .top{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap}
+.f-b .top .pill{font-size:14px;padding:6px 14px}
+.f-b h2{font-weight:500;font-size:clamp(54px,6vw,96px);letter-spacing:-.05em;line-height:1;text-align:center;margin:auto 0}
+.ct{display:grid;gap:8px}
+.ct div{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#ffffff1c;border-radius:999px;padding:8px 8px 8px 22px}
+.ct div>span{display:flex;flex-direction:column;line-height:1.25;font-size:18px;overflow-wrap:anywhere}
+.ct small{opacity:.75;font-size:13px}
+.ct a{text-decoration:none}
+.ct button{flex:none;min-height:44px;border:0;border-radius:999px;background:#fff;color:var(--blue);font:500 14px var(--ff),sans-serif;padding:0 16px;cursor:pointer}
+.f-loc{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1.5px solid #ffffff66;padding-top:14px;font-size:15px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--mute);font-size:14px;padding:22px 12px 0}
+
+/* dock */
+.dock{position:fixed;z-index:50;left:50%;width:max-content;bottom:16px;transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:#ffffffcc;-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid #e3e3e3;border-radius:999px;padding:6px;box-shadow:0 10px 40px #0000001f;max-width:calc(100vw - 16px)}
+.dock nav{display:flex;overflow-x:auto;scrollbar-width:none}
+.dock nav a{flex:none;text-decoration:none;padding:0 16px;min-height:44px;display:grid;place-items:center;border-radius:999px;font-size:15px}
+.dock nav a:hover{background:#0000000d}
+.lng{display:flex;background:#efefef;border-radius:999px;padding:3px}
+.lng button{border:0;background:none;border-radius:999px;min-width:40px;min-height:38px;font:500 13px var(--ff),sans-serif;cursor:pointer;color:#666}
+.lng button[aria-pressed=true]{background:#000;color:#fff}
+.dock .btn{min-height:44px;padding:0 20px;font-size:15px;white-space:nowrap}
+
+@media(max-width:1100px){
+ .panel{grid-template-columns:1fr}
+ .hcard{min-height:520px}
+ .ab-top{grid-template-columns:1fr}
+ .bign{position:absolute;right:40px;top:40px;opacity:.12}
+ .about{position:relative}
+ .ab-low,.story,.cap,.cred,.tm{grid-template-columns:1fr}
+ .st-l{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+ .kp{grid-template-columns:1fr 1fr}.pj-top{grid-template-columns:1fr}.pj-sum div{padding:14px 12px;border-radius:22px}.pj-sum span{font-size:12px}.dv{grid-template-columns:1fr}
+ .vert{min-height:480px}
+ .c-grid{grid-template-columns:1fr 1fr;grid-template-areas:"viz viz" "task sol" "st st"}
+ .c-st{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fin{grid-template-columns:1fr 1fr}.f-ph{grid-column:1/-1;min-height:420px}
+ .f-k a{left:auto;right:-30px}
+}
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr;min-height:0}
+ .side{flex-direction:row;padding:14px 10px 18px}
+ .panel{border-radius:36px;padding:10px}
+ .hcard{min-height:440px;border-radius:30px}
+ .harrow{display:none}
+ .hpills .pill{font-size:14px;padding:8px 14px}
+ .who .cols,.st-g,.svc-g,.more,.fc,.vals,.kp,.st-l{grid-template-columns:1fr}
+ .kp div{min-height:96px}
+ .logos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .ovals{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+ .cpills{grid-template-columns:1fr}
+ .logos{grid-template-columns:repeat(3,minmax(0,1fr))}.logos div{min-height:92px;font-size:15px}.logos img{max-height:52px}
+ .dv{grid-template-columns:1fr}.dv-st{grid-template-columns:1fr 1fr 1fr}.dv-st div{padding:12px}
+ .fp{gap:3px}.fp i{border-radius:2px}.phone{width:28%;border-width:5px;border-radius:22px}
+ .c-grid{grid-template-columns:1fr;grid-template-areas:"viz" "task" "sol" "st"}
+ .c-st{grid-template-columns:1fr 1fr;border-radius:36px}
+ .c-st div{border-radius:26px;padding:18px}
+ .certs{grid-template-columns:1fr 1fr}
+ .ms{grid-template-columns:1fr 1fr}
+ .fin{grid-template-columns:1fr}.f-k{min-height:360px}
+ .f-k a{right:auto;left:50%;transform:translate(-50%,-50%)}.f-k a:hover{transform:translate(-50%,-50%) rotate(45deg)}
+ .dock nav{display:none}
+ .trn,.brn{gap:5px}
+}
+@media(max-width:760px){.g-track figure{flex-basis:86%}}
+@media(max-width:420px){.certs{grid-template-columns:1fr}.ms{grid-template-columns:1fr}.c-st{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Project"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="fuzz" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter></svg>
+<div class="wrap">
+
+<header class="hero" id="top">
+  <aside class="side">
+    <a class="logo" href="#top" aria-label="Nazir Elmurodov">nazir<i></i></a>
+    <span class="since" data-i="h.since">Since 2021</span>
+  </aside>
+  <div class="panel">
+    <div class="htext">
+      <h1>Nazir Elmurodov <small data-i="h.role">— Digital Marketing Manager</small></h1>
+      <div>
+        <span class="status"><i></i><span data-i="h.status">Open to new roles · Tashkent</span></span>
+        <p class="intro" data-i="h.intro">Performance marketer with 5+ years of turning ad budgets into measurable revenue — across Google, Meta, Yandex, Telegram and programmatic. Below: who I am, what I do and the numbers behind it.</p>
+      </div>
+    </div>
+    <div class="hcard" id="hv">
+      <div class="scene" id="scene" aria-hidden="true">
+        <div class="s-arch"></div><div class="s-b1"></div><div class="s-b2"></div><div class="s-b3"></div>
+        <div class="s-slab"></div>
+        <div class="s-photo"><img src="assets/photo.jpg" alt=""></div>
+        <div class="s-floor"></div><div class="s-cyl"></div><div class="s-sph"></div>
+      </div>
+      <div class="glass" id="glass"></div>
+      <div class="hpills">
+        <a class="pill" href="mailto:morelaxus@gmail.com">morelaxus@gmail.com</a>
+        <a class="pill" href="tel:+998936853353">+998 93 685 33 53</a>
+      </div>
+      <a class="harrow" href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.6"><path d="M6 18 18 6M8 6h10v10"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<section class="band about" id="about">
+  <div class="ab-top">
+    <div class="rv">
+      <h2 class="xl" data-i="a.title">A little bit<br>about me</h2>
+      <a class="play" href="#cases"><span><svg width="16" height="18" viewBox="0 0 16 18"><path d="M1 1l14 8-14 8z" fill="#111"/></svg></span><u data-i="a.show">Show my cases</u></a>
+    </div>
+    <div class="who rv">
+      <h3 data-i="a.who">Who am I?</h3>
+      <div class="cols"><p data-i="a.p1">Today I run marketing for exhibitions at SOF EXPO in Samarkand, where we launched two new shows from zero. Before that I headed the marketing and advertising department at Alibazarmedia with a team of 12 specialists.</p><p data-i="a.p2">My approach is system, analytics and result. Every piece of content and every campaign is a strategic step, not a guess.</p></div>
+    </div>
+    <span class="bign">01.</span>
+  </div>
+  <div class="ab-low">
+    <div class="ab-vis rv"><svg id="ribbons" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+      <div class="ab-cap"><span data-i="a.q">What do I do?</span><b data-i="a.b">I grow brands</b></div></div>
+    <div class="ab-cl rv">
+      <h3 class="md" data-i="a.clients">I have delivered results for companies such as:</h3>
+      <div class="logos" id="logos"></div>
+      <p class="mute" data-i="a.others">and other brands in Uzbekistan and abroad…</p>
+    </div>
+  </div>
+</section>
+
+<section class="band story">
+  <div class="st-l">
+    <div class="laurel rv"><div class="lw"><svg id="laurel" viewBox="0 0 120 120" aria-hidden="true"></svg><b>5+</b></div><p data-i="s.years">years in digital marketing</p></div>
+    <div class="vert rv"><div class="vt"><span data-i="s.v1">Ads</span><small data-i="s.vs">Every campaign is measured in money, not in likes</small><span data-i="s.v2">that pay off</span></div></div>
+  </div>
+  <div class="st-r rv">
+    <h2 data-i="s.title">My Story</h2>
+    <div class="st-g">
+      <p class="lead" data-i="s.lead">It all started with languages: a philology degree, English and Chinese at C1, and contracts with partners from nine countries.</p>
+      <p class="body" data-i="s.body">As an international marketing manager I saw how brands are built and sold across borders. Then I moved into performance marketing: Google Ads, Yandex Direct, Meta, analytics, CRM and chat-bot funnels. In five years I went from specialist to head of department — from a single campaign to a team of 12, budgets of up to $20,000 a month and a reach of over 12 million people.</p>
+    </div>
+    <div class="st-b"><a class="btn" href="#cases" data-i="s.btn1">Check my cases</a><a class="btn k" href="#contact" data-i="s.btn2">Get in touch</a></div>
+    <div class="kp">
+      <div><span data-i="s.k1">leads a day at Way ll</span><b>300+</b></div>
+      <div><span data-i="s.k2">specialists in my team</span><b>12</b></div>
+      <div><span data-i="s.k3">people reached at Way ll</span><b>12M+</b></div>
+      <div><span data-i="s.k4">exhibitions launched from zero</span><b>2</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="band svc" id="services">
+  <div class="ovals rv" aria-hidden="true">
+    <div class="ov ov1">if</div>
+    <div class="ov ov2"><span class="par a">(</span><svg id="iris" viewBox="-100 -100 200 200"></svg><span class="par b">)</span></div>
+    <div class="ov ov3"><svg viewBox="0 0 100 100" fill="none" stroke="#000" stroke-width="7"><path d="M8 50h80M58 20l30 30-30 30"/></svg></div>
+    <div class="ov ov4"><i></i><b>ROI</b></div>
+  </div>
+  <div class="svc-h rv"><h2 data-i="v.title">Services</h2><div class="dots" aria-hidden="true"><i></i><i></i></div></div>
+  <div class="svc-g rv">
+    <div class="l">
+      <h3 data-i="v.h">I work for growth</h3>
+      <p data-i="v.p">Each brand is its own market, audience and funnel — I build the system around it.</p>
+      <span class="pill" data-i="v.pill">20,000+ leads in 4 months</span>
+    </div>
+    <p class="r" data-i="v.big">End-to-end analytics shows me where every sum of the budget goes — so I scale what sells and switch off what doesn’t.</p>
+  </div>
+</section>
+
+<section class="band cap">
+  <div class="cap-l">
+    <div class="quote rv"><div class="q-orb" aria-hidden="true"></div>
+      <span class="tg">marketing</span>
+      <p class="t1" data-i="c.q1">Marketing is not buying traffic.</p>
+      <p class="t2" data-i="c.q2">It is a system bigger than one campaign</p>
+      <span class="nm">Nazir</span>
+    </div>
+    <a class="cases-l rv" href="#cases"><b data-i="c.cases">Cases</b><svg viewBox="0 0 100 100" fill="none" stroke="#000" stroke-width="8"><path d="M86 14 14 86M14 30v56h56"/></svg></a>
+  </div>
+  <div class="cap-r rv">
+    <div class="cap-h"><h2 data-i="c.title">Capabilities</h2><p data-i="c.sub">Full-cycle digital marketing — from audit and strategy to launch, analytics and scaling.</p></div>
+    <div class="cpills">
+      <div data-i="c.p1">Digital audit, competitor analysis and audience avatars</div>
+      <div data-i="c.p2">Strategy, media planning and budgeting</div>
+      <div data-i="c.p3">Search, social and programmatic ads: Google, Meta, Yandex, DV360</div>
+      <div data-i="c.p4">Web and end-to-end analytics: GA, Metrica, GTM, Roistat</div>
+      <div data-i="c.p5">CRM and automation: amoCRM, Bitrix24, LeadsBridge, chat-bots</div>
+      <div data-i="c.p6">Unit economics: DRR, ROI, ARPU, LTV</div>
+    </div>
+    <div class="pit" id="pit"><span class="hint" data-i="c.drag">drag the tools around</span></div>
+  </div>
+</section>
+
+<section class="band cases" id="cases">
+  <div class="cs-top rv"><h2 class="xl" data-i="k.title">Selected cases</h2><p data-i="k.sub">Real numbers from my work in 2021–2026. Every figure below comes from the job itself.</p></div>
+  <div id="caseList"></div>
+  <div class="more-h"><h3 class="lg" data-i="k.more">More experience</h3></div>
+  <div class="more" id="caseMore"></div>
+</section>
+
+<section class="band dev" id="web">
+  <div class="dv-top rv"><h2 class="xl" data-i="w.title">Websites and platforms</h2><p data-i="w.sub">Development projects — live sites and real screenshots. Click a page to look inside.</p></div>
+  <div id="devList"></div>
+</section>
+
+<section class="band proj" id="projects" hidden>
+  <div class="pj-top rv in"><div><span class="pill" data-i="p.pill">Instagram · SMM · content</span><h2 class="xl" data-i="p.title">A few of the brands I’ve run</h2><p data-i="p.sub">Social media, content and ads for manufacturers, retail and exhibitions. Some I still run today, others are finished — the numbers are taken straight from the profiles.</p></div>
+  <div class="pj-sum"><div><b>175K+</b><span data-i="p.s1">followers across these accounts</span></div><div><b>1.5M+</b><span data-i="p.s2">views a month on two accounts</span></div><div><b>2</b><span data-i="p.s3">accounts launched from zero</span></div></div></div>
+  <div class="pj" id="pj"></div>
+</section>
+
+<section class="band team">
+  <div class="tm">
+    <div class="tm-k rv">
+      <span class="lb" data-i="t.lab">specialists I led</span>
+      <span class="num">12</span>
+      <hr>
+      <h3 data-i="t.h">About the team</h3>
+      <p data-i="t.p">At Alibazarmedia I led the marketing and advertising department. My job was to give the team a clear system: goals, metrics and decisions based on data — so every launch could be repeated.</p>
+      <span class="pill" data-i="t.pill">Head of department, 2025–2026</span>
+    </div>
+    <div class="vals">
+      <div class="rv"><h3 data-i="t.v1h">System</h3><p data-i="t.v1p">Every campaign is part of a funnel, not a one-off post.</p></div>
+      <div class="rv"><h3 data-i="t.v2h">Analytics</h3><p data-i="t.v2p">Decisions come from data: CTR, CPL, DRR, ROI and LTV.</p></div>
+      <div class="rv"><h3 data-i="t.v3h">Result</h3><p data-i="t.v3p">I am measured by leads and revenue, not by reach alone.</p></div>
+      <div class="rv"><h3 data-i="t.v4h">Languages</h3><p data-i="t.v4p">Uzbek, English and Chinese — I talk to international partners directly.</p></div>
+    </div>
+  </div>
+  <div class="mq" id="mq" aria-label="Tools"></div>
+</section>
+
+<section class="band cred">
+  <div class="l rv">
+    <span class="pill" data-i="e.pill">Credentials</span>
+    <h2 class="lg" data-i="e.title">Education and certificates</h2>
+    <p data-i="e.p">I keep learning: certified by Google and Yandex, with a degree in philology and three working languages.</p>
+  </div>
+  <div class="cr-r rv">
+    <div class="certs">
+      <div><small>2022</small><b data-i="e.deg">Bachelor of Philology</b><span data-i="e.uni">Uzbekistan State World Languages University</span></div>
+      <div><small>2024</small><b>Google Ads Search Certification</b><span>Google</span></div>
+      <div><small>2023</small><b>Yandex Direct Expert</b><span>Yandex</span></div>
+      <div><small>2023</small><b>Yandex Metrica Expert</b><span>Yandex</span></div>
+      <div><small>2023</small><b>The Digital Marketing Full Course</b><span>Reliablesoft</span></div>
+      <div><small>2022</small><b>Advanced Content Marketing</b><span>Brian Dean</span></div>
+      <div><small>2022</small><b>Digital Marketing Foundation</b><span data-i="e.cert">Certificate</span></div>
+    </div>
+    <div class="langs">
+      <span><b data-i="e.uz">Uzbek</b><em data-i="e.nat">native</em></span>
+      <span><b data-i="e.en">English</b><em>C1</em></span>
+      <span><b data-i="e.zh">Chinese</b><em>C1</em></span>
+      <span><b data-i="e.ru">Russian</b><em>A2</em></span>
+    </div>
+    <p class="refs" data-i="e.refs">References on request: Way ll Management (HR) and Imkongroup (Marketing Director).</p>
+  </div>
+</section>
+
+<section class="band fmt">
+  <div class="fmt-h rv"><h2 class="lg" data-i="f.title">How we can work</h2><p data-i="f.sub">Based in Tashkent. Office, hybrid or remote — and ready for business trips.</p></div>
+  <div class="fc">
+    <article class="rv"><div class="im"><b><small>#1</small><span data-i="f.n1">Full-time</span></b></div>
+      <div class="row"><h4 data-i="f.role">Role</h4><p data-i="f.r1">Head of marketing or a senior digital role inside your team.</p></div>
+      <div class="row"><h4 data-i="f.fmt">Format</h4><p data-i="f.f1">Office, hybrid or remote</p></div></article>
+    <article class="rv"><div class="im"><b><small>#2</small><span data-i="f.n2">Part-time</span></b></div>
+      <div class="row"><h4 data-i="f.role">Role</h4><p data-i="f.r2">Strategy, ad account audits and team mentoring a few days a week.</p></div>
+      <div class="row"><h4 data-i="f.fmt">Format</h4><p data-i="f.f2">Hybrid or remote</p></div></article>
+    <article class="rv"><div class="im"><b><small>#3</small><span data-i="f.n3">Project</span></b></div>
+      <div class="row"><h4 data-i="f.role">Role</h4><p data-i="f.r3">A launch, an audit or an ad and analytics setup with a fixed scope.</p></div>
+      <div class="row"><h4 data-i="f.fmt">Format</h4><p data-i="f.f3">Remote, by agreement</p></div></article>
+  </div>
+</section>
+
+<section class="fin" id="contact">
+  <div class="f-ph rv"><img src="assets/photo.jpg" alt="Nazir Elmurodov"></div>
+  <div class="f-k rv"><b data-i="z.more">More than</b><a href="tel:+998936853353" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M6 18 18 6M8 6h10v10"/></svg></a><b data-i="z.ads">just ads</b></div>
+  <div class="f-b rv">
+    <div class="top"><span class="pill">Tashkent</span><span class="pill">UZ · EN · 中文</span></div>
+    <h2 data-i="z.thanks">thanks.</h2>
+    <div class="ct">
+      <div><span><small data-i="z.pref">preferred</small><a href="tel:+998936853353">+998 93 685 33 53</a></span><button type="button" data-copy="+998936853353" data-i="z.copy">Copy</button></div>
+      <div><span><small data-i="z.ph2">phone</small><a href="tel:+998934564000">+998 93 456 40 00</a></span><button type="button" data-copy="+998934564000" data-i="z.copy">Copy</button></div>
+      <div><span><small>email</small><a href="mailto:morelaxus@gmail.com">morelaxus@gmail.com</a></span><button type="button" data-copy="morelaxus@gmail.com" data-i="z.copy">Copy</button></div>
+    </div>
+    <div class="f-loc"><span data-i="z.loc">Tashkent · ready for business trips</span><span>↗</span></div>
+  </div>
+</section>
+<footer class="foot"><span>© 2026 Nazir Elmurodov</span><span data-i="z.foot">Digital Marketing Manager · Tashkent, Uzbekistan</span></footer>
+</div>
+
+<div class="dock" role="navigation" aria-label="Main">
+  <nav><a href="#about" data-i="n.about">About</a><a href="#services" data-i="n.svc">Services</a><a href="#cases" data-i="n.cases">Cases</a><a href="#web" data-i="n.web">Web</a><a href="#projects" data-i="n.proj">Projects</a><a href="#contact" data-i="n.contact">Contact</a></nav>
+  <div class="lng" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="uz" aria-pressed="false">UZ</button></div>
+  <a class="btn k" href="#contact" data-i="n.cta">Get in touch</a>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js" defer></script>
+<script>
+{
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- fit vertical words in the blue card ---------- */
+function fitVert(){const box=$('.vert'),sp=$$('.vt>span');if(!box||!box.clientHeight)return;let f=Math.min(104,box.clientWidth*.24);
+ do{sp.forEach(x=>x.style.fontSize=f+'px');f-=3}while(f>28&&sp.some(x=>x.offsetHeight>box.clientHeight-70))}
+const roV=new ResizeObserver(()=>fitVert());roV.observe($('.vert'));
+/* ---------- translations ---------- */
+const D={
+ru:{"p.s3":"аккаунта запущены с нуля","p.s2":"просмотров в месяц на двух аккаунтах","p.s1":"подписчиков на этих аккаунтах","p.pill":"Instagram · SMM · контент","n.proj":"Проекты","n.web":"Сайты","w.sub":"Проекты по разработке — живые сайты и реальные скриншоты. Нажмите на страницу, чтобы заглянуть внутрь.","w.title":"Сайты и платформы","s.k4":"выставки запущены с нуля","h.since":"С 2021 года","h.role":"— Digital-маркетинг менеджер","h.status":"Открыт к предложениям · Ташкент","h.intro":"Performance-маркетолог. Более 5 лет превращаю рекламные бюджеты в измеримую выручку — Google, Meta, Yandex, Telegram и programmatic. Ниже — кто я, что делаю и цифры, которые за этим стоят.",
+"a.title":"Немного<br>обо мне","a.show":"Смотреть кейсы","a.who":"Кто я?","a.p1":"Сейчас веду маркетинг выставок в SOF EXPO в Самарканде — здесь мы с нуля запустили две новые выставки. До этого руководил отделом маркетинга и рекламы в Alibazarmedia с командой из 12 специалистов.","a.p2":"Мой подход — система, аналитика и результат. Каждый контент и каждая кампания — это стратегический шаг, а не догадка.","a.q":"Что я делаю?","a.b":"Ращу бренды","a.clients":"Добивался результатов для компаний:","a.others":"и другие бренды в Узбекистане и за рубежом…",
+"s.years":"лет в digital-маркетинге","s.v1":"Реклама,","s.v2":"что окупается","s.vs":"Каждая кампания измеряется в деньгах, а не в лайках","s.title":"Моя история","s.lead":"Всё началось с языков: диплом филолога, английский и китайский на уровне C1 и контракты с партнёрами из девяти стран.","s.body":"Работая международным маркетинг-менеджером, я увидел, как бренды строятся и продаются за границей. Затем ушёл в performance-маркетинг: Google Ads, Яндекс Директ, Meta, аналитика, CRM и воронки на чат-ботах. За пять лет прошёл путь от специалиста до руководителя отдела — от одной кампании до команды из 12 человек, бюджетов до $20 000 в месяц и охвата более 12 млн человек.","s.btn1":"Смотреть кейсы","s.btn2":"Связаться","s.k1":"лидов в сутки в Way ll","s.k2":"специалистов в команде","s.k3":"человек охвата в Way ll",
+"v.title":"Услуги","v.h":"Я работаю на рост","v.p":"Каждый бренд — это свой рынок, аудитория и воронка. Я выстраиваю систему вокруг него.","v.pill":"20 000+ лидов за 4 месяца","v.big":"Сквозная аналитика показывает, куда уходит каждый сум бюджета, — поэтому я масштабирую то, что продаёт, и отключаю то, что не работает.",
+"c.q1":"Маркетинг — это не покупка трафика.","c.q2":"Это система больше одной кампании","c.cases":"Кейсы","c.title":"Компетенции","c.sub":"Digital-маркетинг полного цикла — от аудита и стратегии до запуска, аналитики и масштабирования.","c.p1":"Digital-аудит, анализ конкурентов и аватары ЦА","c.p2":"Стратегия, медиапланирование и бюджетирование","c.p3":"Контекст, таргет и programmatic: Google, Meta, Yandex, DV360","c.p4":"Веб- и сквозная аналитика: GA, Метрика, GTM, Roistat","c.p5":"CRM и автоматизация: amoCRM, Bitrix24, LeadsBridge, чат-боты","c.p6":"Юнит-экономика: ДРР, ROI, ARPU, LTV","c.drag":"потяните инструменты",
+"k.title":"Избранные кейсы","k.sub":"Реальные цифры из моей работы в 2021–2026 годах. Каждая цифра ниже — из самой работы.","k.more":"Ещё опыт","p.title":"Некоторые бренды, которые я вёл","p.sub":"Соцсети, контент и реклама для производителей, ритейла и выставок. Часть проектов я веду и сейчас, часть завершена — цифры взяты прямо из профилей.",
+"t.lab":"специалистов в команде","t.h":"О команде","t.p":"В Alibazarmedia я руководил отделом маркетинга и рекламы. Моя задача была дать команде понятную систему: цели, метрики и решения на основе данных, чтобы каждый запуск можно было повторить.","t.pill":"Руководитель отдела, 2025–2026","t.v1h":"Система","t.v1p":"Каждая кампания — часть воронки, а не разовый пост.","t.v2h":"Аналитика","t.v2p":"Решения — из данных: CTR, CPL, ДРР, ROI и LTV.","t.v3h":"Результат","t.v3p":"Меня оценивают по лидам и выручке, а не только по охвату.","t.v4h":"Языки","t.v4p":"Узбекский, английский и китайский — общаюсь с зарубежными партнёрами напрямую.",
+"e.pill":"Квалификация","e.title":"Образование и сертификаты","e.p":"Постоянно учусь: сертификаты Google и Яндекса, диплом филолога и три рабочих языка.","e.deg":"Бакалавр филологии","e.uni":"Узбекский государственный университет мировых языков","e.cert":"Сертификат","e.uz":"Узбекский","e.nat":"родной","e.en":"Английский","e.zh":"Китайский","e.ru":"Русский","e.refs":"Рекомендации по запросу: Way ll Management (HR) и Imkongroup (директор по маркетингу).",
+"f.title":"Как мы можем работать","f.sub":"Живу в Ташкенте. Офис, гибрид или удалёнка — и готов к командировкам.","f.n1":"Полная занятость","f.n2":"Частичная занятость","f.n3":"Проект","f.role":"Роль","f.fmt":"Формат","f.r1":"Руководитель маркетинга или senior digital-роль в вашей команде.","f.r2":"Стратегия, аудит рекламных кабинетов и менторство команды несколько дней в неделю.","f.r3":"Запуск, аудит или настройка рекламы и аналитики с фиксированным объёмом.","f.f1":"Офис, гибрид или удалённо","f.f2":"Гибрид или удалённо","f.f3":"Удалённо, по договорённости",
+"z.more":"Больше,","z.ads":"чем реклама","z.thanks":"спасибо.","z.pref":"предпочтительно","z.ph2":"телефон","z.copy":"Копировать","z.loc":"Ташкент · готов к командировкам","z.foot":"Digital-маркетинг менеджер · Ташкент, Узбекистан",
+"n.about":"Обо мне","n.svc":"Услуги","n.cases":"Кейсы","n.contact":"Контакты","n.cta":"Связаться"},
+uz:{"p.s3":"akkaunt noldan ochilgan","p.s2":"ikki akkauntda oyiga koʻrishlar","p.s1":"shu akkauntlardagi jami obunachi","p.pill":"Instagram · SMM · kontent","n.proj":"Loyihalar","n.web":"Saytlar","w.sub":"Dasturlash boʻyicha loyihalar — ishlab turgan saytlar va haqiqiy skrinshotlar. Ichini koʻrish uchun sahifani bosing.","w.title":"Saytlar va platformalar","s.k4":"noldan ochilgan koʻrgazma","h.since":"2021-yildan","h.role":"— Digital marketing menejeri","h.status":"Yangi takliflarga ochiq · Toshkent","h.intro":"Performance-marketolog. 5 yildan ortiq vaqt davomida reklama byudjetlarini oʻlchanadigan daromadga aylantiraman — Google, Meta, Yandex, Telegram va programmatic. Quyida — men kimman, nima qilaman va buning ortidagi raqamlar.",
+"a.title":"Men haqimda<br>qisqacha","a.show":"Keyslarni koʻrish","a.who":"Men kimman?","a.p1":"Hozir Samarqanddagi SOF EXPO’da koʻrgazmalar marketingini yuritaman — bu yerda ikkita yangi koʻrgazmani noldan ishga tushirdik. Undan oldin Alibazarmedia’da 12 nafar mutaxassisdan iborat marketing va reklama boʻlimini boshqarganman.","a.p2":"Mening yondashuvim — tizim, tahlil va natija. Har bir kontent va har bir kampaniya taxmin emas, strategik qadamdir.","a.q":"Nima qilaman?","a.b":"Brendlarni oʻstiraman","a.clients":"Quyidagi kompaniyalar uchun natijalarga erishganman:","a.others":"va Oʻzbekistondagi hamda xorijdagi boshqa brendlar…",
+"s.years":"yil digital marketingda","s.v1":"Reklama —","s.v2":"oʻzini oqlaydigan","s.vs":"Har bir kampaniya layklar bilan emas, pul bilan oʻlchanadi","s.title":"Mening hikoyam","s.lead":"Hammasi tillardan boshlandi: filologiya diplomi, C1 darajadagi ingliz va xitoy tillari hamda toʻqqiz davlatdagi hamkorlar bilan shartnomalar.","s.body":"Xalqaro marketing menejeri sifatida brendlar chegaradan tashqarida qanday quriladi va sotilishini koʻrdim. Keyin performance-marketingga oʻtdim: Google Ads, Yandex Direct, Meta, analitika, CRM va chat-bot voronkalari. Besh yilda mutaxassisdan boʻlim rahbarigacha boʻlgan yoʻlni bosib oʻtdim — bitta kampaniyadan 12 kishilik jamoagacha, oyiga $20 000 gacha byudjet va 12 mln dan ortiq odamga qamrov.","s.btn1":"Keyslarni koʻrish","s.btn2":"Bogʻlanish","s.k1":"Way ll’da kuniga lid","s.k2":"jamoamdagi mutaxassislar","s.k3":"Way ll’dagi qamrov",
+"v.title":"Xizmatlar","v.h":"Men oʻsish uchun ishlayman","v.p":"Har bir brend — oʻz bozori, auditoriyasi va voronkasi. Men uning atrofida tizim quraman.","v.pill":"4 oyda 20 000+ lid","v.big":"End-to-end analitika byudjetning har bir soʻmi qayerga ketayotganini koʻrsatadi — shuning uchun sotayotganini kengaytiraman, ishlamayotganini oʻchiraman.",
+"c.q1":"Marketing — bu trafik sotib olish emas.","c.q2":"Bu bitta kampaniyadan katta tizim","c.cases":"Keyslar","c.title":"Imkoniyatlar","c.sub":"Toʻliq siklli digital marketing — auditdan va strategiyadan tortib ishga tushirish, analitika va masshtablashgacha.","c.p1":"Digital audit, raqobatchilar tahlili va auditoriya avatarlari","c.p2":"Strategiya, media-rejalashtirish va byudjetlash","c.p3":"Kontekst, target va programmatic: Google, Meta, Yandex, DV360","c.p4":"Veb va end-to-end analitika: GA, Metrica, GTM, Roistat","c.p5":"CRM va avtomatlashtirish: amoCRM, Bitrix24, LeadsBridge, chat-botlar","c.p6":"Unit-iqtisodiyot: DRR, ROI, ARPU, LTV","c.drag":"vositalarni tortib koʻring",
+"k.title":"Tanlangan keyslar","k.sub":"2021–2026-yillardagi ishimdan haqiqiy raqamlar. Quyidagi har bir raqam — ishning oʻzidan.","k.more":"Yana tajriba","p.title":"Men yuritgan loyihalardan baʼzilari","p.sub":"Ishlab chiqaruvchilar, savdo va koʻrgazmalar uchun ijtimoiy tarmoqlar, kontent va reklama. Baʼzilarini hozir ham yuritaman, baʼzilari yakunlangan — raqamlar toʻgʻridan-toʻgʻri profillardan olingan.",
+"t.lab":"jamoamdagi mutaxassislar","t.h":"Jamoa haqida","t.p":"Alibazarmedia’da marketing va reklama boʻlimini boshqarganman. Vazifam — jamoaga aniq tizim berish edi: maqsadlar, metrikalar va maʼlumotlarga asoslangan qarorlar, toki har bir ishga tushirishni takrorlash mumkin boʻlsin.","t.pill":"Boʻlim rahbari, 2025–2026","t.v1h":"Tizim","t.v1p":"Har bir kampaniya bir martalik post emas, voronkaning bir qismi.","t.v2h":"Analitika","t.v2p":"Qarorlar maʼlumotlardan: CTR, CPL, DRR, ROI va LTV.","t.v3h":"Natija","t.v3p":"Meni faqat qamrov bilan emas, lidlar va daromad bilan baholashadi.","t.v4h":"Tillar","t.v4p":"Oʻzbek, ingliz va xitoy tillari — xalqaro hamkorlar bilan bevosita gaplashaman.",
+"e.pill":"Malaka","e.title":"Taʼlim va sertifikatlar","e.p":"Doimo oʻrganaman: Google va Yandex sertifikatlari, filologiya diplomi va uchta ish tili.","e.deg":"Filologiya bakalavri","e.uni":"Oʻzbekiston davlat jahon tillari universiteti","e.cert":"Sertifikat","e.uz":"Oʻzbek tili","e.nat":"ona tili","e.en":"Ingliz tili","e.zh":"Xitoy tili","e.ru":"Rus tili","e.refs":"Tavsiyanomalar soʻrov boʻyicha: Way ll Management (HR) va Imkongroup (marketing direktori).",
+"f.title":"Qanday ishlashimiz mumkin","f.sub":"Toshkentda yashayman. Ofis, gibrid yoki masofaviy — xizmat safarlariga ham tayyorman.","f.n1":"Toʻliq stavka","f.n2":"Yarim stavka","f.n3":"Loyiha","f.role":"Rol","f.fmt":"Format","f.r1":"Marketing rahbari yoki jamoangizdagi senior digital rol.","f.r2":"Strategiya, reklama kabinetlari auditi va haftasiga bir necha kun jamoaga mentorlik.","f.r3":"Aniq hajmdagi ishga tushirish, audit yoki reklama va analitikani sozlash.","f.f1":"Ofis, gibrid yoki masofaviy","f.f2":"Gibrid yoki masofaviy","f.f3":"Masofaviy, kelishuv asosida",
+"z.more":"Reklamadan","z.ads":"koʻproq","z.thanks":"rahmat.","z.pref":"asosiy","z.ph2":"telefon","z.copy":"Nusxa","z.loc":"Toshkent · xizmat safarlariga tayyor","z.foot":"Digital marketing menejeri · Toshkent, Oʻzbekiston",
+"n.about":"Men haqimda","n.svc":"Xizmatlar","n.cases":"Keyslar","n.contact":"Aloqa","n.cta":"Bogʻlanish"}
+};
+const UI={en:{on:"Now running",off:"Completed",ig:"Instagram",task:"Task",sol:"Solution",site:"visit site",did:"What I did",now:"now",log:"log scale",
+  m:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],copied:"Copied",nocopy:"Select the text to copy"},
+ ru:{on:"Веду сейчас",off:"Завершён",ig:"Instagram",task:"Задача",sol:"Решение",site:"сайт",did:"Что я делал",now:"н. в.",log:"логарифмическая шкала",
+  m:["янв","фев","мар","апр","май","июн","июл","авг","сен","окт","ноя","дек"],copied:"Скопировано",nocopy:"Выделите текст"},
+ uz:{on:"Hozir yuritilmoqda",off:"Yakunlangan",ig:"Instagram",task:"Vazifa",sol:"Yechim",site:"sayt",did:"Nima qildim",now:"hozir",log:"logarifmik shkala",
+  m:["yan","fev","mar","apr","may","iyun","iyul","avg","sen","okt","noy","dek"],copied:"Nusxalandi",nocopy:"Matnni belgilang"}};
+
+/* ---------- cases: add new projects here ---------- */
+const CASES=[
+{slug:"foodera",name:"Foodera Expo 2026",url:"https://sof-expo.com/",ig:"https://www.instagram.com/foodera.expo/",from:[2026,7],to:[2026,9],viz:"stands",n:100,
+ when:{en:"SOF EXPO · Jul–Sep 2026 · show Oct 27–29",ru:"SOF EXPO · июль–сентябрь 2026 · выставка 27–29 октября",uz:"SOF EXPO · iyul–sentyabr 2026 · koʻrgazma 27–29-oktabr"},
+ tags:["Exhibition","Launch from zero","B2B lead gen","Meta Ads","Content"],
+ role:{en:"Marketing Manager, SOF EXPO · Samarkand",ru:"Маркетинг-менеджер, SOF EXPO · Самарканд",uz:"Marketing menejeri, SOF EXPO · Samarqand"},
+ about:{en:"A new international food & drinks exhibition at SOF EXPO, the exhibition centre in Samarkand. Before July 2026 it did not exist.",ru:"Новая международная выставка еды и напитков в SOF EXPO — выставочном центре Самарканда. До июля 2026 года её не существовало.",uz:"SOF EXPO — Samarqanddagi koʻrgazma markazida oziq-ovqat va ichimliklar boʻyicha yangi xalqaro koʻrgazma. 2026-yil iyuligacha u umuman mavjud boʻlmagan."},
+ task:{en:"Launch a brand-new exhibition from zero — no brand, no audience, no exhibitor base — and sell the floor in three months.",ru:"Запустить новую выставку с нуля — без бренда, аудитории и базы экспонентов — и продать площадь за три месяца.",uz:"Yangi koʻrgazmani noldan ishga tushirish — brend, auditoriya va eksponentlar bazasisiz — va maydonni uch oyda sotish."},
+ sol:{en:"Built the brand, Instagram and exhibition page from scratch, ran lead-generation for exhibitors and direct B2B outreach to food producers and distributors. In July–September we sold 100+ stands for about 1 billion UZS — on a total spend of ~$10,000.",ru:"С нуля собрал бренд, Instagram и страницу выставки, запустил лидогенерацию экспонентов и прямые B2B-касания с производителями и дистрибьюторами. За июль–сентябрь продали 100+ стендов примерно на 1 млрд сумов при общем бюджете ~$10 000.",uz:"Brend, Instagram va koʻrgazma sahifasini noldan qurdim, eksponentlar uchun lidogeneratsiya va oziq-ovqat ishlab chiqaruvchilari hamda distribyutorlar bilan toʻgʻridan-toʻgʻri B2B aloqalarni yoʻlga qoʻydim. Iyul–sentyabrda umumiy ~$10 000 xarajat bilan taxminan 1 mlrd soʻmlik 100+ stend sotdik."},
+ vh:{en:"100+ stands sold in 3 months",ru:"100+ стендов за 3 месяца",uz:"3 oyda 100+ stend"},
+ big:[["~$100",{en:"marketing cost per stand sold",ru:"маркетинга на один проданный стенд",uz:"bitta sotilgan stendga marketing"}],["~10M",{en:"UZS average per stand",ru:"сумов в среднем за стенд",uz:"soʻm — oʻrtacha stend narxi"}]],
+ tl:[{en:"Jul · launch",ru:"Июль · запуск",uz:"Iyul · start"},{en:"Aug · sales",ru:"Август · продажи",uz:"Avgust · savdo"},{en:"Sep · sold",ru:"Сентябрь · продано",uz:"Sentyabr · sotildi"},{en:"Oct 27–29 · Expo",ru:"27–29 окт · выставка",uz:"27–29 okt · koʻrgazma"}],
+ stats:[["~1 bn",{en:"UZS in stand sales",ru:"сумов продаж стендов",uz:"soʻmlik stend savdosi"}],["100+",{en:"stands sold",ru:"стендов продано",uz:"stend sotildi"}],["~$10K",{en:"total marketing spend",ru:"общий бюджет маркетинга",uz:"umumiy marketing xarajati"}],["0 → 1",{en:"new show in 3 months",ru:"новая выставка за 3 месяца",uz:"3 oyda yangi koʻrgazma"}]]},
+{slug:"buildpro",name:"Build Pro Expo 2026",url:"https://sof-expo.com/",ig:"https://www.instagram.com/buildpro_expo/",from:[2026,7],to:[2026,11],viz:"stands",n:90,
+ when:{en:"SOF EXPO · 2026 · 3-day show, Nov 9–11",ru:"SOF EXPO · 2026 · 3 дня, 9–11 ноября",uz:"SOF EXPO · 2026 · 3 kun, 9–11-noyabr"},
+ tags:["Exhibition","Construction","Launch from zero","B2B lead gen","Meta Ads"],
+ role:{en:"Marketing Manager, SOF EXPO · Samarkand",ru:"Маркетинг-менеджер, SOF EXPO · Самарканд",uz:"Marketing menejeri, SOF EXPO · Samarqand"},
+ about:{en:"A new three-day construction and building-materials exhibition in Samarkand, launched from zero.",ru:"Новая трёхдневная выставка строительства и стройматериалов в Самарканде, запущенная с нуля.",uz:"Samarqanddagi qurilish va qurilish materiallari boʻyicha yangi uch kunlik koʻrgazma — noldan ishga tushirilgan."},
+ task:{en:"Launch a construction exhibition from zero and fill it with manufacturers and distributors of building materials.",ru:"Запустить строительную выставку с нуля и наполнить её производителями и дистрибьюторами стройматериалов.",uz:"Qurilish koʻrgazmasini noldan ishga tushirish va uni qurilish materiallari ishlab chiqaruvchilari va distribyutorlari bilan toʻldirish."},
+ sol:{en:"Positioned the show for the building-materials market, built its Instagram from zero to 8K+ followers, ran exhibitor lead-gen and visitor campaigns. 90+ companies exhibited and revenue passed 1 billion UZS — on ~$10,000 of spend.",ru:"Позиционировал выставку для рынка стройматериалов, вырастил Instagram с нуля до 8K+ подписчиков, вёл лидогенерацию экспонентов и кампании на посетителей. 90+ компаний-участников и выручка более 1 млрд сумов при бюджете ~$10 000.",uz:"Koʻrgazmani qurilish materiallari bozori uchun joylashtirdim, Instagram’ni noldan 8K+ obunachigacha oʻstirdim, eksponentlar lidogeneratsiyasi va tashrifchilar uchun kampaniyalarni olib bordim. 90+ kompaniya ishtirok etdi, tushum 1 mlrd soʻmdan oshdi — ~$10 000 xarajat bilan."},
+ vh:{en:"90+ exhibiting companies",ru:"90+ компаний-участников",uz:"90+ ishtirokchi kompaniya"},
+ big:[["~$110",{en:"marketing cost per exhibitor",ru:"маркетинга на одного участника",uz:"bitta ishtirokchiga marketing"}],["11M+",{en:"UZS average per exhibitor",ru:"сумов в среднем с участника",uz:"soʻm — oʻrtacha bitta ishtirokchidan"}]],
+ tl:[{en:"Launch",ru:"Запуск",uz:"Start"},{en:"Exhibitor sales",ru:"Продажи участникам",uz:"Eksponentlarga savdo"},{en:"Nov 9–11 · Expo, 3 days",ru:"9–11 нояб · 3 дня",uz:"9–11 noy · 3 kun"}],
+ stats:[["1 bn+",{en:"UZS revenue",ru:"сумов выручки",uz:"soʻm tushum"}],["90+",{en:"exhibiting companies",ru:"компаний-участников",uz:"ishtirokchi kompaniya"}],["~$10K",{en:"total marketing spend",ru:"общий бюджет маркетинга",uz:"umumiy marketing xarajati"}],["3",{en:"exhibition days",ru:"дня выставки",uz:"kunlik koʻrgazma"}]]},
+{slug:"alibazarmedia",shots:[],name:"Alibazarmedia",from:[2025,2],to:[2026,5],viz:"roi",tags:["Strategy","Team lead","Events","Performance","Content"],
+ role:{en:"Head of Marketing & Advertising",ru:"Руководитель отдела маркетинга и рекламы",uz:"Marketing va reklama boʻlimi rahbari"},
+ about:{en:"Education and business trainings for entrepreneurs; the department also ran client brands such as Europol.",ru:"Обучение и бизнес-тренинги для предпринимателей; отдел также вёл клиентские бренды, например Europol.",uz:"Tadbirkorlar uchun taʼlim va biznes-treninglar; boʻlim Europol kabi mijoz brendlarini ham yuritgan."},
+ task:{en:"Lead a 12-person marketing department and fill large-scale trainings and premium courses for entrepreneurs — profitably.",ru:"Возглавить отдел маркетинга из 12 специалистов и прибыльно наполнять масштабные тренинги и премиальные курсы для предпринимателей.",uz:"12 nafar mutaxassisdan iborat marketing boʻlimini boshqarish va tadbirkorlar uchun yirik treninglar hamda premium kurslarni foyda bilan toʻldirish."},
+ sol:{en:"Built result-driven strategies around every launch: 9 large trainings with 150+ participants each, $100K+ revenue from $20K of ad spend, and flagship courses at ~$5,000 bought by 50+ entrepreneurs. Social audiences grew 20% on average.",ru:"Выстроил стратегии под каждый запуск: 9 масштабных тренингов по 150+ участников, более $100K выручки при бюджете $20K, флагманские курсы по ~$5 000 купили 50+ предпринимателей. Аудитория соцсетей выросла в среднем на 20%.",uz:"Har bir ishga tushirish uchun strategiya qurdim: har birida 150+ ishtirokchili 9 ta yirik trening, $20K reklama byudjetidan $100K+ daromad, ~$5 000 lik flagman kurslarni 50+ tadbirkor sotib oldi. Ijtimoiy tarmoqlardagi auditoriya oʻrtacha 20% ga oʻsdi."},
+ stats:[["$100K+",{en:"revenue from trainings",ru:"выручка тренингов",uz:"treninglar daromadi"}],["~$250K",{en:"from flagship courses",ru:"с флагманских курсов",uz:"flagman kurslardan"}],["9×150+",{en:"trainings × participants",ru:"тренингов × участников",uz:"trening × ishtirokchi"}],["+20%",{en:"social audience, on average",ru:"рост аудитории соцсетей",uz:"ijtimoiy tarmoq auditoriyasi"}]]},
+{slug:"wayll",shots:[],name:"Way ll Management",url:"https://wayll.uz/",from:[2024,7],to:[2025,2],viz:"funnel",tags:["Fintech","Google Ads","Meta Ads","DV360","CRM","Lead gen"],
+ role:{en:"Digital Marketing Specialist",ru:"Digital-маркетолог",uz:"Digital marketing mutaxassisi"},
+ about:{en:"Investment platform founded by the head of Akfa Holding; it offers investors Akfa Holding shares and manages their investments.",ru:"Инвестиционная платформа, основанная главой Akfa Holding: предлагает инвесторам акции Akfa Holding и управляет их инвестициями.",uz:"Akfa Holding rahbari tomonidan asos solingan investitsiya platformasi: investorlarga Akfa Holding aksiyalarini taklif qiladi va ularning investitsiyalarini boshqaradi."},
+ task:{en:"Bring investors to a new investment platform: leads, app installs, website traffic and communities — all at once.",ru:"Привести инвесторов на новую инвестиционную платформу: лиды, установки приложения, трафик на сайт и сообщества — одновременно.",uz:"Yangi investitsiya platformasiga investorlarni jalb qilish: lidlar, ilova oʻrnatishlar, saytga trafik va hamjamiyatlar — bir vaqtda."},
+ sol:{en:"Launched and optimised Google Ads, Meta Ads, Yandex Direct, YouTube and programmatic (DV360). Integrated amoCRM, LeadsBridge and chat-bots, used GPT tools and gamification to lift conversion, and negotiated partnerships with LED-screen owners and agencies.",ru:"Запустил и оптимизировал Google Ads, Meta Ads, Яндекс Директ, YouTube и programmatic (DV360). Интегрировал amoCRM, LeadsBridge и чат-ботов, применял GPT-инструменты и геймификацию для роста конверсии, вёл переговоры с владельцами LED-экранов и агентствами.",uz:"Google Ads, Meta Ads, Yandex Direct, YouTube va programmatic (DV360) kampaniyalarini ishga tushirib, optimallashtirdim. amoCRM, LeadsBridge va chat-botlarni integratsiya qildim, konversiya uchun GPT vositalari va geymifikatsiyadan foydalandim, LED-ekran egalari va agentliklar bilan hamkorlik oʻrnatdim."},
+ stats:[["300+",{en:"leads a day",ru:"лидов в сутки",uz:"kuniga lid"}],["10K+",{en:"app installs",ru:"установок приложения",uz:"ilova oʻrnatish"}],["1.65%",{en:"CTR at peak",ru:"CTR на пике",uz:"eng yuqori CTR"}],["9K+",{en:"new Instagram followers",ru:"подписчиков в Instagram",uz:"yangi Instagram obunachi"}]]},
+{slug:"asko",shots:[],name:"Asko",url:"https://asko.uz/",from:[2023,3],to:[2024,6],viz:"branches",tags:["Retail","Google Ads","Yandex Direct","Bloggers","Offline","Roistat"],
+ role:{en:"Digital Marketing Specialist",ru:"Digital-маркетолог",uz:"Digital marketing mutaxassisi"},
+ about:{en:"A network of tyre centres with branches across the regions.",ru:"Сеть шинных центров с филиалами в регионах.",uz:"Hududlarda filiallari boʻlgan shina markazlari tarmogʻi."},
+ task:{en:"Keep demand steady while the network almost doubled — from 13 to 25 branches.",ru:"Обеспечить стабильный спрос, пока сеть выросла почти вдвое — с 13 до 25 филиалов.",uz:"Tarmoq deyarli ikki barobar — 13 tadan 25 ta filialgacha kengayganda barqaror talabni taʼminlash."},
+ sol:{en:"100+ leads a day from Google Ads, Yandex Direct, Telegram and Instagram; blogger partnerships for 6,000+ targeted followers; sales on marketplaces and auto portals; referral and bonus programmes, outdoor ads and LED screens — tracked in Roistat, automated with Albato.",ru:"100+ лидов в день из Google Ads, Яндекс Директ, Telegram и Instagram; коллаборации с блогерами — 6 000+ целевых подписчиков; продажи через маркетплейсы и автопорталы; реферальная система, бонусы, наружная реклама и LED-экраны — с аналитикой в Roistat и автоматизацией в Albato.",uz:"Google Ads, Yandex Direct, Telegram va Instagram’dan kuniga 100+ lid; blogerlar bilan hamkorlikda 6 000+ maqsadli obunachi; marketpleys va avtoportallarda savdo; referal tizim, bonuslar, tashqi reklama va LED-ekranlar — Roistat’da analitika, Albato’da avtomatlashtirish."},
+ stats:[["13→25",{en:"branches",ru:"филиалов",uz:"filial"}],["100+",{en:"leads a day",ru:"лидов в день",uz:"kuniga lid"}],["×2–3",{en:"Instagram followers",ru:"подписчиков в Instagram",uz:"Instagram obunachilari"}],["6K+",{en:"followers via bloggers",ru:"подписчиков через блогеров",uz:"blogerlar orqali obunachi"}]]}
+];
+const MORE=[
+{slug:"imkon",name:"Imkongroup",url:"https://imkonsavdomarkazi.uz/",from:[2022,5],to:[2023,3],tags:["Retail","Strategy","Chat-bots","Quiz","Tilda"],
+ role:{en:"Digital Marketing Specialist · Kokand",ru:"Digital-маркетолог · Коканд",uz:"Digital marketing mutaxassisi · Qoʻqon"},
+ stats:[["30",{en:"branches with steady leads",ru:"филиалов со стабильными лидами",uz:"barqaror lidli filial"}],["50+",{en:"branches in the network",ru:"филиалов в сети",uz:"tarmoqdagi filial"}],["14",{en:"workstreams I ran",ru:"направлений работы",uz:"ish yoʻnalishi"}]],
+ did:{en:["Digital audit, competitor analysis and audience avatars","Strategy, planning and budget; Yandex Direct and Google Ads","Facebook and Instagram targeting, SMM and SendPulse email","Chat-bots (ManyChat, SmartSender), quizzes and online trainings","Unit economics: DRR, ROI, ARPU, LTV; SEO, SERM and UX contractors"],
+  ru:["Digital-аудит, анализ конкурентов и аватары ЦА","Стратегия, планирование и бюджет; Яндекс Директ и Google Ads","Таргет в Facebook и Instagram, SMM и рассылки SendPulse","Чат-боты (ManyChat, SmartSender), квизы и онлайн-обучения","Юнит-экономика: ДРР, ROI, ARPU, LTV; подрядчики по SEO, SERM и UX"],
+  uz:["Digital audit, raqobatchilar tahlili va auditoriya avatarlari","Strategiya, rejalashtirish va byudjet; Yandex Direct va Google Ads","Facebook va Instagram target, SMM va SendPulse xabarnomalari","Chat-botlar (ManyChat, SmartSender), kvizlar va onlayn treninglar","Unit-iqtisodiyot: DRR, ROI, ARPU, LTV; SEO, SERM va UX pudratchilari"]}},
+{slug:"roxiana",name:"Roxiana Travel",from:[2021,11],to:[2022,5],tags:["Travel","Google Ads","YouTube","WordPress","amoCRM"],
+ role:{en:"Digital Marketing Specialist",ru:"Digital-маркетолог",uz:"Digital marketing mutaxassisi"},
+ stats:[["$20K",{en:"monthly ad budget, up to",ru:"бюджет в месяц, до",uz:"oylik byudjet, gacha"}],["5",{en:"ad channels",ru:"рекламных каналов",uz:"reklama kanali"}],["2",{en:"CRMs: Bitrix24, amoCRM",ru:"CRM: Bitrix24, amoCRM",uz:"CRM: Bitrix24, amoCRM"}]],
+ did:{en:["Google Ads, Yandex Direct, Facebook, Instagram and YouTube campaigns","WordPress sites, ad copy and Excel reporting","Chat-bots and sales funnels to lift conversion","New projects launched from zero, with team hiring","Brand promotion in local and international markets"],
+  ru:["Кампании в Google Ads, Яндекс Директ, Facebook, Instagram и YouTube","Сайты на WordPress, рекламные тексты и отчёты в Excel","Чат-боты и воронки продаж для роста конверсии","Запуск новых проектов с нуля с подбором команды","Продвижение брендов на локальном и международном рынках"],
+  uz:["Google Ads, Yandex Direct, Facebook, Instagram va YouTube kampaniyalari","WordPress saytlar, reklama matnlari va Excel hisobotlari","Konversiya uchun chat-botlar va savdo voronkalari","Yangi loyihalarni noldan ishga tushirish va jamoa yigʻish","Brendlarni mahalliy va xalqaro bozorlarda targʻib qilish"]}},
+{slug:"shirinasal",name:"Shirin Asal Food",url:"https://www.instagram.com/delice_uzbekistan/",from:[2021,2],to:[2021,9],tags:["Export","Negotiations","Certification","Translation"],
+ role:{en:"International Marketing Manager",ru:"Международный маркетинг-менеджер",uz:"Xalqaro marketing menejeri"},
+ stats:[["9",{en:"countries in negotiations",ru:"стран в переговорах",uz:"davlat bilan muzokara"}],["20+",{en:"new suppliers found",ru:"новых поставщиков",uz:"yangi yetkazib beruvchi"}],["4",{en:"new international contracts",ru:"новых международных контракта",uz:"yangi xalqaro shartnoma"}]],
+ did:{en:["Talks with partners from Germany, Austria, Italy, Spain, France, China, South Korea, India and Iran","Requests to German and Austrian regulators; work with certification bodies","150+ pages of technical and 50+ legal contract translations","Market research and transport documents"],
+  ru:["Переговоры с партнёрами из Германии, Австрии, Италии, Испании, Франции, Китая, Южной Кореи, Индии и Ирана","Запросы в регуляторы Германии и Австрии; работа с органами сертификации","150+ страниц технических и 50+ юридических переводов контрактов","Анализ рынка и транспортные документы"],
+  uz:["Germaniya, Avstriya, Italiya, Ispaniya, Fransiya, Xitoy, Janubiy Koreya, Hindiston va Eron hamkorlari bilan muzokaralar","Germaniya va Avstriya regulyatorlariga soʻrovlar; sertifikatlash organlari bilan ishlash","150+ sahifa texnik va 50+ huquqiy shartnoma tarjimalari","Bozor tahlili va transport hujjatlari"]}}
+];
+
+let L='en';const EN={};const I=$$('[data-i]');I.forEach(e=>{if(!(e.dataset.i in EN))EN[e.dataset.i]=e.innerHTML});
+const tr=o=>o?(o[L]??o.en):'';
+const per=c=>{if(c.when)return tr(c.when);const m=UI[L].m,f=c.from,t=c.to;return `${m[f[1]-1]} ${f[0]} — ${t?m[t[1]-1]+' '+t[0]:UI[L].now}`};
+const arrow='<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4"><path d="M7 17 17 7M9 7h8v8"/></svg></span>';
+const host=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
+
+function viz(c){
+ const u=UI[L];
+ if(c.viz==='funnel'){
+  const rows=[[65e6,"65M+",{en:"Impressions",ru:"Показы",uz:"Koʻrsatuvlar"}],[12e6,"12M+",{en:"People reached",ru:"Охват",uz:"Qamrov"}],[5e4,"50K+",{en:"Unique site visitors",ru:"Уникальные посетители сайта",uz:"Saytning noyob tashrifchilari"}],[2e4,"20K+",{en:"Leads in 4 months",ru:"Лиды за 4 месяца",uz:"4 oyda lidlar"}],[3e3,"3K+",{en:"Direct applications",ru:"Прямые заявки",uz:"Toʻgʻridan-toʻgʻri arizalar"}]];
+  return `<h4>${tr({en:"From impression to application",ru:"От показа до заявки",uz:"Koʻrsatuvdan arizagacha"})}<small>${u.log}</small></h4>`+rows.map(r=>`<div class="bar"><div class="lb"><span>${tr(r[2])}</span><b>${r[1]}</b></div><div class="tr"><i style="--w:${Math.max(6,(Math.log10(r[0])-3)/5*100).toFixed(1)}%"></i></div></div>`).join('');}
+ if(c.viz==='roi'){
+  const rows=[[20,"$20K",{en:"Ad spend on trainings",ru:"Рекламный бюджет тренингов",uz:"Treninglar reklama byudjeti"},''],[100,"$100K+",{en:"Revenue from trainings",ru:"Выручка тренингов",uz:"Treninglar daromadi"},''],[250,"~$250K",{en:"Flagship courses: 50+ × ~$5,000",ru:"Флагманские курсы: 50+ × ~$5 000",uz:"Flagman kurslar: 50+ × ~$5 000"},' y']];
+  return `<h4>${tr({en:"Spend and revenue",ru:"Бюджет и выручка",uz:"Byudjet va daromad"})}<small>USD</small></h4>`+rows.map(r=>`<div class="bar${r[3]}"><div class="lb"><span>${tr(r[2])}</span><b>${r[1]}</b></div><div class="tr"><i style="--w:${r[0]/250*100}%"></i></div></div>`).join('')+
+  `<h4 style="margin-top:8px">${tr({en:"9 trainings, 150+ people each",ru:"9 тренингов по 150+ человек",uz:"9 ta trening, har birida 150+ kishi"})}</h4><div class="trn">${Array.from({length:9},()=>'<i>150+</i>').join('')}</div>`;}
+ if(c.viz==='branches'){
+  return `<h4>${tr({en:"Network growth while I led digital",ru:"Рост сети за время моей работы",uz:"Men ishlagan davrda tarmoq oʻsishi"})}<small>13 → 25</small></h4><div class="brn">${Array.from({length:25},(_,i)=>`<i class="${i<13?'':'n'}" style="transition-delay:${i*40}ms"></i>`).join('')}</div><div class="lgd"><span>${tr({en:"13 branches before",ru:"13 филиалов было",uz:"oldin 13 filial"})}</span><span class="n">${tr({en:"12 new branches opened",ru:"12 новых филиалов",uz:"12 ta yangi filial"})}</span></div>`;}
+ if(c.viz==='stands'){
+  return `<h4>${tr(c.vh)}<small>${c.n}+</small></h4><div class="big2">${c.big.map(b=>`<div><b>${b[0]}</b><span>${tr(b[1])}</span></div>`).join('')}</div><div class="fp">${Array.from({length:c.n},(_,i)=>`<i style="--d:${i}"></i>`).join('')}</div><div class="tl" style="--n:${c.tl.length}">${c.tl.map(t=>`<span>${tr(t)}</span>`).join('')}</div>`;}
+ return '';
+}
+/* ---------- logos & projects: drop files into assets/ ----------
+   assets/logos/<slug>.svg|png|jpg     company logo (grid + case header)
+   assets/cases/<slug>/<file>          case screenshots, list them in CASES[].shots
+   assets/projects/<slug>.jpg          Instagram/profile screenshot for PROJECTS */
+const LOGOS=[["foodera","Foodera Expo",'<span class="w6">Foodera</span>'],["buildpro","Build Pro Expo",'<span class="w6">Build<b>Pro</b></span>'],["sofexpo","SOF EXPO",'<span class="w3">SOF EXPO</span>'],["alibazarmedia","Alibazarmedia",'<span class="w1">alibazar<i>●</i>media</span>'],["europol","Europol",'<span class="w3">EUROPOL</span>'],["spsplast","SPS Plast",'<span class="w7">SPS<i>·</i>plast</span>'],["grano","Grano",'<span class="w5">Grano</span>'],["comfort","Comfort Textile",'<span class="w4">comfort textile</span>'],["maxray","MaxRay",'<span class="w6">Max<b>Ray</b></span>'],["metallway","Metall Way",'<span class="w3">METALL WAY</span>'],["wayll","Way ll",'<span class="w2">Way ll</span>'],["gulfflavours","Gulf Flavours",'<span class="w5">Gulf Flavours</span>'],["asko","Asko",'<span class="w3">ASKO</span>'],["imkon","Imkon group",'<span class="w4">Imkon group</span>'],["roxiana","Roxiana Travel",'<span class="w5">Roxiana Travel</span>'],["shirinasal","Shirin Asal Food",'<span class="w6">Shirin<b>Asal</b></span>']];
+const PROJECTS=[
+{slug:"spsplast",name:"SPS Plast",handle:"@spsplast.uz",url:"https://www.instagram.com/spsplast.uz/",on:true,role:{"en": "Plastic moulds factory", "ru": "Завод пресс-форм", "uz": "Press-qolip zavodi"},metrics:[["59.8K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["1.1M",{"en": "views in 30 days", "ru": "просмотров за 30 дней", "uz": "30 kunda koʻrish"}],["522",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"grano",name:"Grano",handle:"@grano__uz",url:"https://www.instagram.com/grano__uz/",role:{"en": "Hydrogen water", "ru": "Водородная вода", "uz": "Vodorodli suv"},metrics:[["69.5K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["437K",{"en": "views in 30 days", "ru": "просмотров за 30 дней", "uz": "30 kunda koʻrish"}],["2.5M",{"en": "views on top reel", "ru": "просмотров топ-рилса", "uz": "top reels koʻrishlari"}]]},
+{slug:"comfort",name:"Comfort Textile",handle:"@comfort_txt",url:"https://www.instagram.com/comfort_txt/",on:true,role:{"en": "Furniture fabrics & fittings", "ru": "Мебельные ткани и фурнитура", "uz": "Mebel matolari va furnitura"},metrics:[["4.3K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["132",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"foodera",name:"Foodera Expo",handle:"@foodera.expo",url:"https://www.instagram.com/foodera.expo/",role:{"en": "Food & drinks expo · from zero", "ru": "Выставка еды · с нуля", "uz": "Oziq-ovqat koʻrgazmasi · noldan"},metrics:[["4.7K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["81",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"buildpro",name:"Build Pro Expo",handle:"@buildpro_expo",url:"https://www.instagram.com/buildpro_expo/",role:{"en": "Construction expo · from zero", "ru": "Стройвыставка · с нуля", "uz": "Qurilish koʻrgazmasi · noldan"},metrics:[["8.4K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["65",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"europol",name:"Europol",handle:"@europol.uzbekistan",url:"https://www.instagram.com/europol.uzbekistan/",on:false,role:{"en": "Flooring · via Alibazarmedia", "ru": "Напольные покрытия · в Alibazarmedia", "uz": "Pol qoplamalari · Alibazarmedia’da"},metrics:[["22.4K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["448",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"maxray",name:"MaxRay",handle:"@maxray.uz",url:"https://www.instagram.com/maxray.uz/",role:{"en": "Special machinery rental", "ru": "Аренда спецтехники", "uz": "Maxsus texnika ijarasi"},metrics:[["3.1K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["239",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"metallway",name:"Metall Way",handle:"@metallway_uz",url:"https://www.instagram.com/metallway_uz/",role:{"en": "Metal pipes & profiles", "ru": "Металлические трубы и профили", "uz": "Metall quvur va profillar"},metrics:[["4.5K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["139",{"en": "posts", "ru": "публикаций", "uz": "post"}]]}];
+const EXT=['svg','png','jpg','webp'];
+function logoImg(slug,cls,alt){return `<img class="${cls}" data-logo="${slug}" data-x="0" src="assets/logos/${slug}.${EXT[0]}" alt="${alt||''}">`}
+function wireLogos(root){root.querySelectorAll('img[data-logo]').forEach(im=>{if(im.dataset.w)return;im.dataset.w=1;
+ const ok=()=>{const t=im.nextElementSibling;if(t&&t.classList.contains('fb'))t.remove()};
+ const bad=()=>{const x=+im.dataset.x+1;if(x<EXT.length){im.dataset.x=x;im.src=`assets/logos/${im.dataset.logo}.${EXT[x]}`}else im.remove()};
+ im.addEventListener('load',ok);im.addEventListener('error',bad);if(im.complete){im.naturalWidth?ok():bad()}})}
+$('#logos').innerHTML=LOGOS.map(([k,n,h])=>`<div>${logoImg(k,'',n)}<span class="fb">${h}</span></div>`).join('');wireLogos($('#logos'));
+function gallery(c){if(!c.shots||!c.shots.length)return'';return `<div class="gal"><div class="g-track">${c.shots.map(f=>`<figure><img src="assets/cases/${c.slug}/${f}" loading="lazy" alt="${c.name}"></figure>`).join('')}</div>${c.shots.length>2?'<div class="g-nav"><button type="button" data-g="-1" aria-label="Previous">←</button><button type="button" data-g="1" aria-label="Next">→</button></div>':''}</div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const t=b.closest('.gal').querySelector('.g-track');t.scrollBy({left:+b.dataset.g*t.clientWidth*.6,behavior:'smooth'})});
+/* ---------- websites & platforms: screenshots in assets/dev/ ---------- */
+const DEV=[
+{name:"SOF EXPO",url:"https://sof-expo.com/",m:"sof-m",
+ type:{en:"Exhibition centre platform",ru:"Платформа выставочного центра",uz:"Koʻrgazma markazi platformasi"},
+ about:{en:"A full website for the exhibition centre in Samarkand: every show has its own page, exhibitors pick a package on the floor plan and book a stand online, visitors get tickets and the programme.",ru:"Полноценный сайт выставочного центра в Самарканде: у каждой выставки своя страница, экспоненты выбирают пакет на плане зала и бронируют стенд онлайн, посетители получают билеты и программу.",uz:"Samarqanddagi koʻrgazma markazi uchun toʻliq sayt: har bir koʻrgazmaning oʻz sahifasi bor, eksponentlar zal rejasida paketni tanlab, stendni onlayn band qiladi, tashrifchilar chipta va dasturni oladi."},
+ stats:[["6",{en:"exhibitions on one site",ru:"выставок на одном сайте",uz:"koʻrgazma bitta saytda"}],["~40",{en:"pages",ru:"страниц",uz:"sahifa"}],["1",{en:"online stand-booking flow",ru:"онлайн-бронь стенда",uz:"onlayn stend bron"}]],
+ feat:{en:["Exhibition pages","Venue & halls","Virtual tour","Floor plan","Exhibitor packages","Catalogue","Sponsorship","Visitor tickets","Stand booking"],ru:["Страницы выставок","Площадка и залы","Виртуальный тур","План зала","Пакеты экспонентов","Каталог","Спонсорство","Билеты","Бронь стенда"],uz:["Koʻrgazma sahifalari","Maydon va zallar","Virtual tur","Zal rejasi","Eksponent paketlari","Katalog","Homiylik","Chiptalar","Stend bron"]},
+ shots:[["sof-home",{en:"Home",ru:"Главная",uz:"Bosh sahifa"}],["sof-foodera",{en:"Exhibition page",ru:"Страница выставки",uz:"Koʻrgazma sahifasi"}],["sof-floor",{en:"Floor plan",ru:"План зала",uz:"Zal rejasi"}],["sof-halls",{en:"Halls",ru:"Залы",uz:"Zallar"}],["sof-events",{en:"Calendar",ru:"Календарь",uz:"Kalendar"}],["sof-stand",{en:"Stand booking",ru:"Бронь стенда",uz:"Stend bron"}]]},
+{name:"Europol",url:"https://europol.uz/",m:"eu-m",
+ type:{en:"Flooring e-catalogue & showrooms",ru:"Онлайн-каталог напольных покрытий",uz:"Pol qoplamalari onlayn katalogi"},
+ about:{en:"A catalogue site for a flooring brand trusted since 2007: 700+ models with filters by price and rating, price pages for every category, four showrooms, a wishlist and partner programmes for designers and foremen.",ru:"Сайт-каталог бренда напольных покрытий, которому доверяют с 2007 года: 700+ моделей с фильтрами по цене и рейтингу, страницы цен по категориям, четыре шоурума, избранное и партнёрские программы для дизайнеров и прорабов.",uz:"2007-yildan beri ishonch qozongan pol qoplamalari brendi uchun katalog-sayt: narx va reyting boʻyicha filtrli 700+ model, har bir kategoriya uchun narx sahifalari, toʻrtta shourum, sevimlilar va dizaynerlar hamda prorablar uchun hamkorlik dasturlari."},
+ stats:[["700+",{en:"models in the catalogue",ru:"моделей в каталоге",uz:"katalogdagi model"}],["9",{en:"categories",ru:"категорий",uz:"kategoriya"}],["4",{en:"showrooms",ru:"шоурума",uz:"shourum"}]],
+ feat:{en:["Catalogue & filters","Price pages","Showrooms","Wishlist & account","3D tour","Designer programme","Foreman programme","Blog"],ru:["Каталог и фильтры","Страницы цен","Шоурумы","Избранное и кабинет","3D-тур","Программа для дизайнеров","Программа для прорабов","Блог"],uz:["Katalog va filtrlar","Narx sahifalari","Shourumlar","Sevimlilar va kabinet","3D tur","Dizaynerlar dasturi","Prorablar dasturi","Blog"]},
+ shots:[["eu-home",{en:"Home",ru:"Главная",uz:"Bosh sahifa"}],["eu-cat",{en:"Catalogue",ru:"Каталог",uz:"Katalog"}],["eu-price",{en:"Price page",ru:"Цены",uz:"Narxlar"}],["eu-show",{en:"Showrooms",ru:"Шоурумы",uz:"Shourumlar"}]]}
+];
+function renderDev(){$('#devList').innerHTML=DEV.map((d,i)=>`<article class="dv">
+ <div><div class="dv-stage"><div class="brw"><div class="brw-bar"><i></i><i></i><i></i><a href="${d.url}" target="_blank" rel="noopener">${host(d.url)}</a></div><div class="brw-scr"><img src="assets/dev/${d.shots[0][0]}.jpg" alt="${d.name}" loading="lazy"></div></div>${d.m?`<div class="phone"><img src="assets/dev/${d.m}.jpg" alt="" loading="lazy"></div>`:''}</div>
+ <div class="thumbs">${d.shots.map((x,j)=>`<button type="button" data-sh="${x[0]}" aria-pressed="${j===0}"><img src="assets/dev/${x[0]}.jpg" alt="" loading="lazy">${tr(x[1])}</button>`).join('')}</div></div>
+ <div class="dv-info"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${d.name}</h3><span class="ty">${tr(d.type)}</span><p>${tr(d.about)}</p>
+ <div class="dv-st">${d.stats.map(x=>`<div><b>${x[0]}</b><span>${tr(x[1])}</span></div>`).join('')}</div>
+ <div class="feat">${tr(d.feat).map(f=>`<span>${f}</span>`).join('')}</div><a class="btn" href="${d.url}" target="_blank" rel="noopener">${host(d.url)} ↗</a></div></article>`).join('')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-sh]');if(!b)return;const a=b.closest('.dv'),im=a.querySelector('.brw-scr img');
+ a.querySelectorAll('[data-sh]').forEach(x=>x.setAttribute('aria-pressed',x===b));im.style.opacity=0;setTimeout(()=>{im.src=`assets/dev/${b.dataset.sh}.jpg`;im.onload=()=>im.style.opacity=1},200)});
+/* ---------- project pages (#p/<slug>) ---------- */
+const PDET={
+spsplast:{c:"#c8352b",facts:{uz:["Toshkentdagi zavod","Bruschatka, fasad, yevrozabor, termopanel qoliplari","Qolip olganlarga bepul oʻqitish"],en:["Factory in Tashkent","Moulds for paving, facades, fences, thermal panels","Free training for mould buyers"]},
+ about:{uz:"SPS Plast — Toshkentdagi plastik press-qoliplar zavodi: bruschatka, fasad dekori, yevrozabor va termopanellar uchun qoliplar ishlab chiqaradi. Mijozlari — oʻz ishini boshlamoqchi boʻlgan kichik ishlab chiqaruvchilar.",en:"SPS Plast is a plastic mould factory in Tashkent making moulds for paving stones, facade decor, fences and thermal panels. Its customers are small producers starting their own business."},
+ did:{uz:["Kontent-strategiya: mahsulot, ishlab chiqarish jarayoni va mijozlarning tayyor ishlari","Reels’ni asosiy format qildik — oxirgi 30 kunda 1.1M koʻrish","Profilni sotuvga moslash: bio, katalog, sharhlar, lokatsiya va ishlar highlightlari","Target reklama va lidlarni Telegram hamda qoʻngʻiroqqa yoʻnaltirish"],en:["Content strategy: product, production process and customers’ finished work","Made Reels the main format — 1.1M views in the last 30 days","Turned the profile into a sales page: bio, catalogue, reviews, location and works highlights","Targeted ads with leads routed to Telegram and phone calls"]}},
+grano:{c:"#1f7fc4",facts:{uz:["Vodorodli suv, pH 9","35 000+ mamnun mijoz (profil maʼlumoti)","Top reels — 2.5M koʻrish"],en:["Hydrogen water, pH 9","35,000+ happy customers (per profile)","Top reel — 2.5M views"]},
+ about:{uz:"Grano — vodorodli suv va suv tozalash uskunalari brendi. Gʻoya oddiy: sogʻlom turmush va toʻgʻri suv haqida tushunarli tilda gapirish.",en:"Grano is a hydrogen-water and water-treatment brand. The idea is simple: talk about health and the right water in plain language."},
+ did:{uz:["Ekspert kontent: suvning foydasi, pH, sogʻlom odatlar haqida qisqa videolar","Viral reels formatlari — bitta reels 2.5M koʻrishga chiqdi","Oyiga 437K+ koʻrish va 69.5K obunachiga yetgan auditoriya","Highlightlar: mijozlar, manzillar, fikrlar va oʻrnatish"],en:["Expert content: short videos on water benefits, pH and healthy habits","Viral Reels formats — one reel reached 2.5M views","An audience of 69.5K followers and 437K+ views a month","Highlights: customers, addresses, reviews and installation"]}},
+comfort:{c:"#24398f",facts:{uz:["20 yillik tajriba","10 000+ ishlab chiqaruvchi bilan ishlaydi","Furnitura, paralon, mato, dermantin"],en:["20 years of experience","Works with 10,000+ manufacturers","Fittings, foam, fabric, leatherette"]},
+ about:{uz:"Comfort Textile — mebel ishlab chiqaruvchilar uchun matolar, paralon, dermantin va furnitura yetkazib beruvchi. Auditoriya — B2B: mebel sexlari va ustalar.",en:"Comfort Textile supplies fabrics, foam, leatherette and fittings to furniture makers. The audience is B2B: furniture workshops and craftsmen."},
+ did:{uz:["B2B kontent: yangi kolleksiyalar, mato namunalari, narx va assortiment","Sotuv uchun profil: Telegram, ish jarayoni va mijozlar highlightlari","Ustalar va mebel sexlari uchun target reklama","Hozir ham faol yuritilmoqda"],en:["B2B content: new collections, fabric samples, prices and range","A profile built to sell: Telegram, workflow and customers highlights","Targeted ads for craftsmen and furniture workshops","Still actively running"]}},
+foodera:{c:"#e08a12",facts:{uz:["Samarqand, 27–29-oktabr 2026","Ishlab chiqaruvchi ↔ distribyutor ↔ HoReCa","100+ stend sotildi"],en:["Samarkand, Oct 27–29, 2026","Producer ↔ distributor ↔ HoReCa","100+ stands sold"]},
+ about:{uz:"Foodera Expo — SOF EXPO’dagi oziq-ovqat va ichimliklar xalqaro koʻrgazmasi. 2026-yil iyuligacha u umuman yoʻq edi: brend, sahifa va auditoriya noldan yaratildi.",en:"Foodera Expo is an international food & drinks exhibition at SOF EXPO. Before July 2026 it did not exist: the brand, page and audience were built from zero."},
+ did:{uz:["Instagram’ni noldan ochdik va brendni shakllantirdik","Eksponentlar uchun lidogeneratsiya va B2B kontent","3 oyda ~$10K xarajat bilan 100+ stend va ~1 mlrd soʻm savdo","Tashrifchilar uchun kampaniyalar va koʻrgazma kunlari kontenti"],en:["Launched Instagram from zero and shaped the brand","Lead generation and B2B content for exhibitors","100+ stands and ~1 bn UZS in sales in 3 months on ~$10K","Visitor campaigns and show-day content"]}},
+buildpro:{c:"#1b5f86",facts:{uz:["Samarqand, 9–11-noyabr 2026","3 kunlik qurilish koʻrgazmasi","90+ ishtirokchi kompaniya"],en:["Samarkand, Nov 9–11, 2026","3-day construction exhibition","90+ exhibiting companies"]},
+ about:{uz:"Build Pro Expo — qurilish va qurilish materiallari boʻyicha xalqaro koʻrgazma. Bu loyiha ham noldan koʻtarildi: 90+ kompaniya qatnashdi, tushum 1 mlrd soʻmdan oshdi.",en:"Build Pro Expo is an international construction and building-materials exhibition. Launched from zero too: 90+ companies took part and revenue passed 1 bn UZS."},
+ did:{uz:["Instagram’ni noldan 8.4K obunachigacha oʻstirdik","Qurilish materiallari ishlab chiqaruvchilari uchun lidogeneratsiya","~$10K xarajat bilan 1 mlrd+ soʻm tushum","Ishtirokchilar va tashrifchilar uchun alohida kampaniyalar"],en:["Grew Instagram from zero to 8.4K followers","Lead generation for building-materials manufacturers","1 bn+ UZS revenue on ~$10K of spend","Separate campaigns for exhibitors and visitors"]}},
+europol:{c:"#2a2723",facts:{uz:["Laminat, parket, kovrolin, linoleum","25 yil kafolat","4 ta shourum, Toshkent boʻylab bepul yetkazish"],en:["Laminate, parquet, carpet, linoleum","25-year warranty","4 showrooms, free delivery in Tashkent"]},
+ about:{uz:"Europol — 2007-yildan beri ishlayotgan pol qoplamalari doʻkonlari tarmogʻi. Akkauntni Alibazarmedia’da ishlagan davrimda jamoam bilan yuritganmiz.",en:"Europol is a flooring retail chain operating since 2007. My team ran the account while I was at Alibazarmedia."},
+ did:{uz:["Kolleksiyalar va interyer yechimlari boʻyicha kontent","Shourumlarga tashrif va sotuvga yoʻnaltirilgan reklama","Profil: hamkorlar, mijoz fikrlari, savol-javob, filiallar","22.4K obunachi va 448 ta post"],en:["Content on collections and interior solutions","Ads driving showroom visits and sales","Profile: partners, reviews, FAQ, branches","22.4K followers and 448 posts"]}},
+maxray:{c:"#2b3a9a",facts:{uz:["Maxsus texnika ijarasi","Teleskopik yuklagich xizmati","6 yillik tajriba, 100+ yirik hamkor"],en:["Special machinery rental","Telescopic loader service","6 years, 100+ large partners"]},
+ about:{uz:"MaxRay — maxsus texnika va teleskopik yuklagichlar ijarasi. Mijozlari — qurilish va sanoat kompaniyalari.",en:"MaxRay rents out special machinery and telescopic loaders to construction and industrial companies."},
+ did:{uz:["Texnika ishda: obyektlardan video va reels","B2B auditoriya uchun target reklama","Profil: texnika parki, lokatsiya, mijoz fikrlari","239 ta post"],en:["Machinery at work: on-site videos and Reels","Targeted ads for a B2B audience","Profile: fleet, location, reviews","239 posts"]}},
+metallway:{c:"#3a3a3a",facts:{uz:["Metall quvur va profillar","Bozor narxidan arzon","5+ yil, 3000+ mijoz"],en:["Metal pipes & profiles","Below-market prices","5+ years, 3,000+ customers"]},
+ about:{uz:"Metall Way — sifatli metall quvurlar va profillar savdosi. Asosiy argument — narx va ishonch.",en:"Metall Way sells quality metal pipes and profiles. The key arguments are price and trust."},
+ did:{uz:["Assortiment va narx kontenti","Lid uchun Telegram va qoʻngʻiroqqa yoʻnaltirilgan reklama","Profil: mahsulot, lokatsiya, mijoz fikrlari, aloqa","139 ta post"],en:["Range and pricing content","Ads routed to Telegram and calls for leads","Profile: products, location, reviews, contacts","139 posts"]}}
+};
+const SUI={en:{back:"All projects",next:"Next project",open:"Open on Instagram",about:"About the brand",did:"What we did",kicker:"Instagram project",more:"Open project",page:"Project page",note:"Numbers are taken from the public profiles."},
+ uz:{back:"Barcha loyihalar",next:"Keyingi loyiha",open:"Instagram’da ochish",about:"Brend haqida",did:"Nima qildik",kicker:"Instagram loyiha",more:"Loyihani ochish",page:"Loyiha sahifasi",note:"Raqamlar ochiq profillardan olingan."}};
+const su=()=>SUI[L]||SUI.en;
+const igIco='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+let lastFocus=null;
+function openProject(slug){
+ const i=PROJECTS.findIndex(p=>p.slug===slug);if(i<0)return closeProject();
+ const p=PROJECTS[i],d=PDET[slug]||{},u=UI[L],t=su(),n=PROJECTS[(i+1)%PROJECTS.length],pr=PROJECTS[(i-1+PROJECTS.length)%PROJECTS.length];
+ const sh=$('#sheet');sh.style.setProperty('--c',d.c||'#111');
+ sh.innerHTML=`<div class="sh-bar"><button type="button" data-close>← ${t.back}</button><span class="ct">${String(i+1).padStart(2,'0')} / ${String(PROJECTS.length).padStart(2,'0')}</span><div class="sh-nav"><button type="button" data-go="${pr.slug}" aria-label="${pr.name}">←</button><button type="button" data-go="${n.slug}" aria-label="${n.name}">→</button></div></div>
+ <section class="sh-hero"><div class="sh-l">${logoImg(p.slug,'sh-logo',p.name)}<span class="k">${t.kicker} · ${p.handle}</span><h1>${p.name}</h1><div class="ni">${tr(p.role)}</div>
+  <div class="tags">${(tr(d.facts)||[]).map(f=>`<span class="pill">${f}</span>`).join('')}</div>
+  <div class="row"><a class="btn" href="${p.url}" target="_blank" rel="noopener">${igIco} ${t.open} ↗</a>${p.on===undefined?'':`<span class="st${p.on?' on':''}">${p.on?u.on:u.off}</span>`}</div></div>
+  <div class="sh-ph"><img src="assets/projects/${p.slug}.jpg" alt="${p.name}"></div></section>
+ <div class="sh-body"><div class="sh-st">${(p.metrics||[]).map(m=>`<div><b>${m[0]}</b><span>${tr(m[1])}</span></div>`).join('')}</div>
+  <div class="sh-g"><div><h3>${t.about}</h3><p>${tr(d.about)}</p></div><div><h3>${t.did}</h3><ol class="sh-did">${(tr(d.did)||[]).map(x=>`<li>${x}</li>`).join('')}</ol></div></div>
+  <button type="button" class="sh-next" data-go="${n.slug}"><span><small>${t.next}</small><b>${n.name}</b></span>${arrow}</button>
+  <p class="sh-note">${t.note}</p></div>`;
+ wireLogos(sh);
+ if(sh.hidden){lastFocus=document.activeElement;sh.hidden=false;document.body.classList.add('lock');requestAnimationFrame(()=>requestAnimationFrame(()=>sh.classList.add('open')))}
+ sh.scrollTop=0;sh.querySelector('[data-close]').focus({preventScroll:true});
+}
+function closeProject(){const sh=$('#sheet');if(sh.hidden)return;sh.classList.remove('open');document.body.classList.remove('lock');setTimeout(()=>{sh.hidden=true;sh.innerHTML=''},RM?0:400);if(lastFocus)lastFocus.focus({preventScroll:true})}
+function route(){const m=location.hash.match(/^#p\/([\w-]+)/);m?openProject(m[1]):closeProject()}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{
+ const g=e.target.closest('#sheet [data-go]');if(g){location.replace('#p/'+g.dataset.go);return}
+ if(e.target.closest('#sheet [data-close]')){const sl=(location.hash.match(/^#p\/([\w-]+)/)||[])[1];history.replaceState(null,'',location.pathname+location.search+'#projects');closeProject();const c=sl&&document.querySelector(`.pc[href="#p/${sl}"]`);if(c)c.scrollIntoView({block:'center'})}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)$('#sheet [data-close]').click()});
+function renderProjects(){const sec=$('#projects');sec.hidden=!PROJECTS.length;if(!PROJECTS.length)return;const u=UI[L];
+ const ig='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+ $('#pj').innerHTML=PROJECTS.map(p=>`<a class="pc" href="#p/${p.slug}"><div class="pc-shot">${p.shot!==false?`<img src="assets/projects/${p.shot||p.slug+'.jpg'}" loading="lazy" alt="${p.name}">`:''}${p.on===undefined?'':`<span class="st${p.on?' on':''}">${p.on?u.on:u.off}</span>`}<span class="pc-ig">${ig}${p.handle||''}</span></div>
+  <div class="pc-b">${logoImg(p.slug,'pc-av',p.name)}<div><b>${p.name}</b><span>${p.handle||''}</span></div></div>${p.role?`<p class="pc-n">${tr(p.role)}</p>`:''}
+  ${p.metrics&&p.metrics.length?`<div class="pc-m">${p.metrics.map(m=>`<span><b>${m[0]}</b>${typeof m[1]==='object'?tr(m[1]):m[1]}</span>`).join('')}</div>`:''}<span class="more">${su().more} →</span></a>`).join('');wireLogos($('#pj'))}
+function renderCases(){
+ const u=UI[L];
+ $('#caseList').innerHTML=CASES.map((c,i)=>`<article class="case">
+  <div class="c-head"><div>${logoImg(c.slug,'c-logo',c.name)}<h3 class="c-title">${c.name}</h3><div class="c-links">${c.url?`<a href="${c.url}" target="_blank" rel="noopener"><u>${u.site}</u>${arrow}</a>`:''}${c.ig?`<a href="${c.ig}" target="_blank" rel="noopener"><u>${u.ig}</u>${arrow}</a>`:''}${PROJECTS.some(p=>p.slug===c.slug)?`<a href="#p/${c.slug}"><u>${su().page}</u>${arrow}</a>`:''}<span>${per(c)}</span></div></div><span class="c-num">${String(i+1).padStart(2,'0')}</span></div>
+  <div class="tags">${c.tags.map(t=>`<span class="pill">${t}</span>`).join('')}</div>
+  <p class="c-about"><b style="color:#fff;font-weight:500">${tr(c.role)}</b> · ${tr(c.about)}</p>
+  <div class="c-grid"><div class="c-viz">${viz(c)}</div>
+   <div class="c-box c-task"><h5>${u.task}</h5><p>${tr(c.task)}</p></div>
+   <div class="c-box c-sol"><h5>${u.sol}</h5><p>${tr(c.sol)}</p></div>
+   <div class="c-st">${c.stats.map(s=>`<div><b>${s[0]}</b><span>${tr(s[1])}</span></div>`).join('')}</div></div>${gallery(c)}</article>`).join('');
+ $('#caseMore').innerHTML=MORE.map((c,i)=>`<article class="mc rv in">
+  <div class="mc-h"><div>${logoImg(c.slug,'c-logo mc-logo',c.name)}<h3>${c.name}</h3><p class="rl">${tr(c.role)} · ${per(c)}</p></div><span class="n">${String(CASES.length+i+1).padStart(2,'0')}</span></div>
+  ${c.stats.length?`<div class="ms">${c.stats.map(s=>`<div><b>${s[0]}</b><span>${tr(s[1])}</span></div>`).join('')}</div>`:''}
+  <div class="tags">${c.tags.map(t=>`<span class="pill">${t}</span>`).join('')}${c.url?`<a class="pill" href="${c.url}" target="_blank" rel="noopener">${host(c.url)} ↗</a>`:''}</div>
+  ${gallery(c)}<details><summary>${u.did}</summary><ul>${tr(c.did).map(x=>`<li>${x}</li>`).join('')}</ul></details></article>`).join('');
+ wireLogos($('#caseList'));wireLogos($('#caseMore'));
+ const vo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');vo.unobserve(e.target)}}),{threshold:.3});
+ $$('.c-viz').forEach(v=>RM?v.classList.add('shown'):vo.observe(v));
+}
+function setLang(l){
+ L=D[l]||l==='en'?l:'en';document.documentElement.lang=L;
+ I.forEach(e=>{const k=e.dataset.i;e.innerHTML=L==='en'?EN[k]:(D[L][k]??EN[k])});
+ $$('.lng button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+ renderCases();renderDev();renderProjects();fitVert();if(!$('#sheet').hidden)route();try{localStorage.setItem('ne-lang',L)}catch(e){}
+}
+$$('.lng button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let saved=null;try{saved=localStorage.getItem('ne-lang')}catch(e){}
+setLang(saved==='en'?'en':'uz');route();
+
+/* ---------- copy ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if(!b)return;
+ const done=t=>{b.textContent=t;setTimeout(()=>{b.textContent=L==='en'?EN['z.copy']:D[L]['z.copy']},1600)};
+ navigator.clipboard?navigator.clipboard.writeText(b.dataset.copy).then(()=>done(UI[L].copied),()=>done(UI[L].nocopy)):done(UI[L].nocopy)});
+
+/* ---------- drawings ---------- */
+{let s='<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbefea"/><stop offset=".5" stop-color="#d9a092"/><stop offset="1" stop-color="#7c4136"/></linearGradient></defs>';
+ for(let i=0;i<24;i++){const y=-40+i*30,a=30+i*4;s+=`<path d="M-60 ${y} C 100 ${y-a} 230 ${y+a*1.5} 380 ${y+16} S 600 ${y-a*.8} 680 ${y+24} L 680 ${y+74} C 580 ${y+a*.6} 470 ${y+64} 390 ${y+66} S 110 ${y+a*1.3+46} -60 ${y+48} Z" fill="url(#rg)" stroke="#fff" stroke-opacity=".7" stroke-width="1.3"/>`}
+ $('#ribbons').innerHTML=s;}
+{let s='';for(let i=0;i<9;i++){const t=i/8,y=(108-t*92).toFixed(1);
+  for(const d of[-1,1]){const x=(60+d*46*Math.sin(Math.PI*(.15+t*.7))).toFixed(1);
+   s+=`<ellipse cx="${x}" cy="${y}" rx="5.5" ry="11" fill="#d4d4d4" transform="rotate(${(d*(10+t*35)).toFixed(1)} ${x} ${y})"/>`}}
+ $('#laurel').innerHTML=s;}
+{let s='<circle r="88" fill="#000"/>';let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ for(let i=0;i<180;i++){const a=i/180*Math.PI*2,r1=16+rnd()*6,r2=46+rnd()*38;s+=`<line x1="${(Math.cos(a)*r1).toFixed(1)}" y1="${(Math.sin(a)*r1).toFixed(1)}" x2="${(Math.cos(a)*r2).toFixed(1)}" y2="${(Math.sin(a)*r2).toFixed(1)}" stroke="#fff" stroke-opacity="${(.35+rnd()*.5).toFixed(2)}" stroke-width=".7"/>`}
+ s+='<circle r="62" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><circle r="15" fill="#050505"/><circle r="5" cx="-4" cy="-4" fill="#fff" opacity=".5"/>';
+ $('#iris').innerHTML=s;}
+
+/* ---------- marquee ---------- */
+{const rows=[["Google Ads","#4285f4"],["Meta Ads","#0866ff"],["Yandex Direct","#fc3f1d"],["YouTube Ads","#ff0000"],["DV360","#34a853"],["Telegram Ads","#2aabee"]];
+ const r2=[["Google Analytics","#f9ab00"],["Yandex Metrica","#ff6b2b"],["Tag Manager","#4285f4"],["Data Studio","#669df6"],["Roistat","#7a3cff"],["Albato","#00b67a"]];
+ const r3=[["amoCRM","#2d9cdb"],["Bitrix24","#2fc6f6"],["LeadsBridge","#ff5a5f"],["ManyChat","#0084ff"],["SendPulse","#ffb400"],["Tilda","#ff8562"],["WordPress","#21759b"]];
+ const mk=(a,rev)=>{const h=a.map(([n,c])=>`<span><i style="background:${c}">${n[0]}</i>${n}</span>`).join('');return `<div class="mq-r${rev?' rev':''}">${h+h+h+h}</div>`};
+ $('#mq').innerHTML=mk(rows)+mk(r2,1)+mk(r3);}
+
+/* ---------- reveal ---------- */
+{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+ $$('.rv').forEach(el=>RM?el.classList.add('in'):io.observe(el));}
+
+/* ---------- hero: fluted glass ---------- */
+{const hv=$('#hv'),scene=$('#scene'),glass=$('#glass');let strips=[],gx=0,cur=0,tgt=0,raf=0;
+ const place=()=>{glass.style.transform=`translateX(${cur}px)`;strips.forEach(([c,x,w])=>{const X=gx+cur+x;c.style.left=-X+'px';c.style.transformOrigin=`${X+w/2}px 50%`})};
+ const build=()=>{const W=hv.clientWidth,H=hv.clientHeight;if(!W)return;gx=glass.offsetLeft;const gw=glass.clientWidth,N=Math.max(7,Math.round(gw/28)),w=gw/N;
+  glass.innerHTML='';strips=[];glass.style.setProperty('--sw',w+'px');
+  for(let i=0;i<N;i++){const s=document.createElement('div');s.className='strip';s.style.left=i*w+'px';s.style.width=(w+.6)+'px';
+   const c=scene.cloneNode(true);c.removeAttribute('id');c.classList.add('clone');c.style.width=W+'px';c.style.height=H+'px';c.style.transform=`scaleX(${i%2?1.75:1.6}) scaleY(1.03)`;
+   s.appendChild(c);glass.appendChild(s);strips.push([c,i*w,w])}
+  glass.classList.add('on');place()};
+ const loop=()=>{cur+=(tgt-cur)*.08;place();raf=Math.abs(tgt-cur)>.2?requestAnimationFrame(loop):0};
+ const roH=new ResizeObserver(build);roH.observe(hv);
+ if(!RM&&matchMedia('(pointer:fine)').matches){hv.addEventListener('pointermove',e=>{const r=hv.getBoundingClientRect();tgt=((e.clientX-r.left)/r.width-.5)*-70;if(!raf)raf=requestAnimationFrame(loop)});
+  hv.addEventListener('pointerleave',()=>{tgt=0;if(!raf)raf=requestAnimationFrame(loop)})}}
+
+/* ---------- capabilities: falling tools ---------- */
+{const pit=$('#pit');const names=["Google Ads","Meta Ads","Yandex Direct","DV360","amoCRM","GTM","Analytics","Roistat","Telegram","Tilda","ManyChat","Bitrix24","SMM"];
+ pit.insertAdjacentHTML('beforeend',names.map(n=>`<span class="tp">${n}</span>`).join('')+'<span class="tp ball" aria-hidden="true"></span>');
+ const els=[...pit.querySelectorAll('.tp')];let started=false,eng=null,run=null;
+ const stat=()=>pit.classList.add('static');
+ const start=()=>{const M=window.Matter;if(!M||RM){stat();return}
+  const {Engine,Bodies,Composite,Mouse,MouseConstraint,Events,Runner,Body}=M;
+  if(run){Runner.stop(run);Composite.clear(eng.world);Engine.clear(eng)}
+  pit.classList.remove('static');const W=pit.clientWidth,H=pit.clientHeight;eng=Engine.create();eng.gravity.y=1.1;
+  const wall={isStatic:true};Composite.add(eng.world,[Bodies.rectangle(W/2,H+40,W*3,80,wall),Bodies.rectangle(-40,H/2,80,H*4,wall),Bodies.rectangle(W+40,H/2,80,H*4,wall)]);
+  const bodies=els.map((el,i)=>{const w=el.offsetWidth,h=el.offsetHeight;const b=el.classList.contains('ball')?Bodies.circle(W*.5,-100-i*70,w/2,{restitution:.7}):Bodies.rectangle(w/2+Math.random()*(W-w),-60-i*70,w,h,{chamfer:{radius:h/2-1},restitution:.25,friction:.4,angle:(Math.random()-.5)*1.4});b._w=w;b._h=h;return b});
+  Composite.add(eng.world,bodies);
+  if(matchMedia('(pointer:fine)').matches){const mouse=Mouse.create(pit);
+   ['mousewheel','DOMMouseScroll','wheel'].forEach(t=>mouse.element.removeEventListener(t,mouse.mousewheel));
+   ['touchmove','touchstart','touchend'].forEach((t,k)=>mouse.element.removeEventListener(t,[mouse.mousemove,mouse.mousedown,mouse.mouseup][k]));
+   Composite.add(eng.world,MouseConstraint.create(eng,{mouse,constraint:{stiffness:.2,render:{visible:false}}}))}
+  Events.on(eng,'afterUpdate',()=>bodies.forEach((b,i)=>{els[i].style.transform=`translate(${(b.position.x-b._w/2).toFixed(1)}px,${(b.position.y-b._h/2).toFixed(1)}px) rotate(${b.angle.toFixed(3)}rad)`}));
+  run=Runner.create();Runner.run(run,eng);pit.classList.add('live')};
+ const go=()=>{if(started)return;started=true;window.Matter?start():(document.readyState==='complete'?stat():addEventListener('load',()=>window.Matter?start():stat()))};
+ const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){go();io.disconnect()}},{threshold:.35});io.observe(pit);
+ let lw=pit.clientWidth;const ro=new ResizeObserver(()=>{if(started&&run&&Math.abs(pit.clientWidth-lw)>40){lw=pit.clientWidth;start()}});ro.observe(pit);}
+}
+</script>
+</body>
+</html>
