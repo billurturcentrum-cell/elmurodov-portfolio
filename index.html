@@ -99,6 +99,7 @@ h1 small{display:block;font-size:.56em;line-height:1.08;letter-spacing:-.035em;m
 .logos div{border:1.5px solid #ececec;min-height:120px;display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:12px;text-align:center;font-size:clamp(17px,1.6vw,24px);line-height:1;transition:background .3s;overflow:hidden}
 .logos .w3{letter-spacing:.12em}
 .logos div:hover{background:#f6f6f6}
+.lg-more{grid-column:span 3;display:flex;align-items:center;justify-content:center;border:1.5px solid #ececec;min-height:120px;font-size:clamp(18px,1.6vw,24px);text-decoration:none;color:var(--blue);font-weight:500}.lg-more:hover{background:#f6f6f6}
 .logos img{max-width:72%;max-height:84px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .3s,opacity .3s}
 .logos div:hover img{filter:none;opacity:1}
 .c-logo{display:block;width:76px;height:76px;border-radius:22px;background:#fff;object-fit:contain;padding:10px;margin-bottom:22px}
@@ -161,14 +162,14 @@ body.lock{overflow:hidden}
 .sh-bar button:hover{background:#e2e2e2}
 .sh-bar .ct{color:#999;font-size:15px}
 .sh-nav{display:flex;gap:6px}
-.sh-hero{margin:0 clamp(8px,1.4vw,20px);border-radius:var(--R);background:var(--c);color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);padding:clamp(24px,4.5vw,72px);overflow:hidden;position:relative}
+.sh-hero{margin:0 clamp(8px,1.4vw,20px);border-radius:var(--R);background:linear-gradient(135deg,var(--c),var(--c2));color:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);padding:clamp(24px,4.5vw,72px);overflow:hidden;position:relative}
 .sh-hero::before{content:"";position:absolute;width:70vmax;height:70vmax;right:-30vmax;top:-30vmax;border-radius:50%;background:radial-gradient(#ffffff2e,transparent 62%);pointer-events:none}
 .sh-l{display:flex;flex-direction:column;gap:22px;position:relative;z-index:1}
 .sh-logo{width:88px;height:88px;border-radius:50%;background:#fff;object-fit:cover;box-shadow:0 10px 30px #0003}
 .sh-l .k{font-size:15px;opacity:.75;letter-spacing:.02em}
 .sh-l h1{color:#fff;font-weight:400;font-size:clamp(52px,8vw,132px);letter-spacing:-.05em;line-height:.92;margin:0}
 .sh-l .ni{font-size:clamp(20px,2vw,28px);font-weight:300;opacity:.9;max-width:26ch;line-height:1.25}
-.sh-l .tags{display:flex;flex-wrap:wrap;gap:8px}.sh-l .tags .pill{white-space:normal;color:#fff;border-color:#ffffff66;font-size:14px;padding:6px 14px}
+.sh-l .tags{display:flex;flex-wrap:wrap;gap:8px}.sh-l .tags .pill{white-space:normal;color:#fff;border-color:color-mix(in srgb,var(--a) 70%,#fff);font-size:14px;padding:6px 14px}
 .sh-l .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;align-items:center}
 .sh-l .btn{background:#fff;color:#111}
 .sh-l .st{position:static;box-shadow:none}
@@ -178,7 +179,7 @@ body.lock{overflow:hidden}
 .sh-body{padding:clamp(28px,5vw,80px) clamp(16px,4vw,64px);display:grid;gap:clamp(28px,4vw,64px)}
 .sh-st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
 .sh-st div{border-radius:32px;background:#f3f3f3;padding:24px 24px 20px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
-.sh-st div:first-child{background:var(--c);color:#fff}.sh-st div:first-child span{color:#ffffffbf}
+.sh-st div:first-child{background:linear-gradient(135deg,var(--c),var(--c2));color:#fff}.sh-st div:first-child span{color:#ffffffbf}
 .sh-st b{font-size:clamp(40px,4.4vw,68px);font-weight:500;letter-spacing:-.04em;line-height:1}
 .sh-st span{color:#888;font-size:15px;line-height:1.3}
 .sh-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,90px);border-top:2px solid var(--line);padding-top:clamp(24px,3vw,44px)}
@@ -188,7 +189,7 @@ body.lock{overflow:hidden}
 .sh-facts span{background:#f3f3f3;border-radius:999px;padding:8px 16px;font-size:15px}
 .sh-did{list-style:none;margin:0;padding:0;counter-reset:d}
 .sh-did li{counter-increment:d;display:grid;grid-template-columns:56px 1fr;gap:12px;padding:18px 0;border-bottom:1.5px solid #eee;font-size:19px;line-height:1.4}
-.sh-did li::before{content:counter(d,decimal-leading-zero);color:var(--c);font-weight:600}
+.sh-did li::before{content:counter(d,decimal-leading-zero);color:var(--a);font-weight:600}
 .sh-next{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#0c0c0c;color:#fff;border-radius:var(--R);padding:clamp(24px,4vw,60px);text-decoration:none;cursor:pointer;border:0;font:inherit;text-align:left;width:100%}
 .sh-next small{display:block;color:#888;font-size:16px;margin-bottom:8px}
 .sh-next b{font-weight:400;font-size:clamp(40px,6vw,96px);letter-spacing:-.05em;line-height:1}
@@ -200,6 +201,81 @@ body.lock{overflow:hidden}
 @media(max-width:560px){.sh-st{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.sh-st div{min-height:110px;padding:16px 12px;border-radius:22px}.sh-st b{font-size:26px}.sh-st span{font-size:12px}.sh-did li{grid-template-columns:40px 1fr;font-size:17px}}
 @media(max-width:860px){.sh-hero{grid-template-columns:1fr}.sh-ph{width:min(78%,320px);transform:none}.sh-g{grid-template-columns:1fr}.sh-bar .ct{display:none}}
 @media(prefers-reduced-motion:reduce){.sh-ph img{animation:none}.sheet{transition:none}}
+
+/* work hub */
+.work{background:#f3f3f3}
+.wk-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,64px);align-items:end}
+.wk-top p{color:#777;font-size:18px;line-height:1.5;margin-top:16px;max-width:40ch}
+.wk-kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.wk-kpi div{background:#fff;border-radius:26px;padding:18px 16px;display:flex;flex-direction:column;gap:8px}
+.wk-kpi b{font-size:clamp(24px,2.3vw,36px);font-weight:500;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.wk-kpi span{color:#888;font-size:13px;line-height:1.3}
+.wk-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:clamp(24px,3vw,40px) 0 18px;position:sticky;top:10px;z-index:5}
+.wk-tabs button{font:500 16px var(--ff),sans-serif;border:1.5px solid #d6d6d6;background:#fff;color:#111;border-radius:999px;min-height:46px;padding:0 20px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 18px #0000000d}
+.wk-tabs button small{color:#999;font-size:13px}
+.wk-tabs button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}.wk-tabs button[aria-pressed=true] small{color:#aaa}
+.wk{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.wc{position:relative;display:flex;flex-direction:column;background:#fff;border-radius:32px;padding:10px 10px 18px;text-decoration:none;color:inherit;transition:transform .35s,box-shadow .35s}
+.wc:hover{transform:translateY(-6px);box-shadow:0 24px 50px #0000001a}
+.wc[hidden]{display:none}
+.wc-vis{position:relative;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#111}
+.wv-p img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:object-position 6s ease-in-out}
+.wc:hover .wv-p img{object-position:50% 100%}
+.wv-w{background:linear-gradient(135deg,var(--c),var(--c2))}
+.wv-win{position:absolute;left:8%;right:8%;top:14%;bottom:-6%;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 18px 40px #0005;transition:transform .5s}
+.wc:hover .wv-win{transform:translateY(-6px) scale(1.02)}
+.wv-bar{display:flex;align-items:center;gap:5px;padding:7px 10px;background:#f1f1f1;font-size:11px;color:#777}
+.wv-bar i{width:8px;height:8px;border-radius:50%;background:#ff5f57}.wv-bar i:nth-child(2){background:#febc2e}.wv-bar i:nth-child(3){background:#28c840}.wv-bar span{margin-left:8px}
+.wv-win img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.wv-b{background:linear-gradient(135deg,var(--c),var(--c2));color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:22px 24px}
+.wv-b::after{content:"";position:absolute;width:80%;aspect-ratio:1;right:-30%;top:-40%;border-radius:50%;background:radial-gradient(#ffffff26,transparent 65%)}
+.wc-logo{width:60px;height:60px;border-radius:50%;background:#fff;object-fit:cover;box-shadow:0 6px 18px #0003}
+.wc-big{display:block;font-size:clamp(46px,4.4vw,72px);font-weight:500;letter-spacing:-.045em;line-height:1}
+.wc-big.sm{font-size:clamp(34px,3vw,48px)}
+.wc-bl{display:block;opacity:.8;font-size:15px;margin-top:6px}
+.wc-k{position:absolute;left:22px;top:22px;z-index:2;background:#ffffffeb;color:#111;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500}
+.wv-b~.wc-k{left:auto;right:22px}
+.wc-st{position:absolute;right:22px;top:22px;z-index:2}
+.wc-b{padding:16px 10px 0;display:flex;flex-direction:column;gap:4px;flex:1}
+.wc-meta{color:#aaa;font-size:14px}
+.wc-b h3{font-size:clamp(22px,1.8vw,28px);font-weight:500;letter-spacing:-.02em;margin:0;line-height:1.1}
+.wc-b p{color:#666;font-size:15px;margin:2px 0 0;line-height:1.35}
+.wc .pc-m{margin:14px 0 0}
+.wc-go{margin-top:auto;padding-top:14px;color:var(--blue);font-weight:500;font-size:15px}
+.w8.big{width:96px;height:96px;font-size:58px;filter:none;background:#ffffff14}.w8.big i{width:16px;height:16px;right:18px;top:24px}
+/* experience */
+.exp{background:#fff}
+.ex-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,40px)}
+.ex-top p{color:#888;max-width:42ch;font-size:17px}
+.exl{border-top:2px solid var(--line)}
+.ex{display:grid;grid-template-columns:130px 56px minmax(0,1.1fr) minmax(0,1fr) 44px;gap:18px;align-items:center;padding:16px 8px;border-bottom:1.5px solid #ececec;text-decoration:none;color:inherit;border-radius:18px;transition:background .25s}
+.ex:hover{background:#f5f5f5}
+.ex-d{color:#999;font-size:15px;white-space:nowrap}
+.ex-av{width:56px;height:56px;border-radius:50%;background:#f1f1f1;display:grid;place-items:center;overflow:hidden;font-weight:600;font-size:22px;color:#777}
+.ex-av img{width:100%;height:100%;object-fit:cover}
+.ex-n{display:flex;flex-direction:column;line-height:1.25}.ex-n b{font-size:21px;font-weight:500}.ex-n span{color:#888;font-size:15px}
+.ex-r{font-size:16px;color:#333}
+.ex-go{width:44px;height:44px;border-radius:50%;background:#efefef;display:grid;place-items:center;transition:background .25s,color .25s}
+.ex:hover .ex-go{background:#111;color:#fff}
+/* item page extras */
+.sh-kpi{position:relative;z-index:1;align-self:center;display:grid;gap:12px}
+.sh-kpi div{background:#ffffff1f;border:1px solid #ffffff33;border-radius:32px;padding:26px 28px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sh-kpi b{display:block;font-size:clamp(48px,6vw,96px);font-weight:500;letter-spacing:-.05em;line-height:1}
+.sh-kpi span{opacity:.85;font-size:17px}
+.sh-mark{position:relative;z-index:1;display:grid;place-items:center}
+.sh-mark .sh-logo{width:min(60%,260px);height:auto;aspect-ratio:1}
+.sh-viz{color:#fff;border-radius:var(--R);min-height:0}
+.sh-g .sol{color:#111}
+.sheet .sh-dv{display:block;border:0;padding:0}.sheet .sh-viz{grid-area:auto}
+.sh-bar button:focus:not(:focus-visible){outline:none}
+img[data-logo=wayll]{object-fit:contain!important;background:#fff;padding:5px}
+.wc-fb{font-size:22px;font-weight:600;letter-spacing:-.02em}
+.sh-cap{color:#999;font-size:15px;margin:0 0 12px}
+.sh-dv .dv-stage{padding:0}
+.sh-soon{background:#f3f3f3;border-radius:28px;padding:28px;text-align:center;color:#888}
+@media(max-width:560px){.wk{grid-template-columns:1fr 1fr;gap:8px}.wc{border-radius:22px;padding:6px 6px 12px}.wc-vis{border-radius:17px;aspect-ratio:1}.wc .pc-m,.wc-b p,.wc-meta{display:none}.wc-b{padding:10px 6px 0;gap:2px}.wc-b h3{font-size:16px}.wc-go{font-size:13px;padding-top:8px}.wc-k{left:8px;top:8px;font-size:10px;padding:4px 8px}.wv-b~.wc-k{right:8px}.wc-st{display:none}.wv-b{padding:14px}.wc-logo{width:40px;height:40px}.wc-big{font-size:32px}.wc-big.sm{font-size:24px}.wc-bl{font-size:11px}.wc-fb{font-size:16px}.wv-win{left:6%;right:6%;top:22%}.wv-bar{padding:4px 6px}.wv-bar span{display:none}}
+@media(max-width:1000px){.wk-top{grid-template-columns:1fr}}
+@media(max-width:760px){.wk-kpi{grid-template-columns:1fr 1fr}.ex{grid-template-columns:48px minmax(0,1fr) 36px;gap:12px;grid-template-areas:"av n go" "av r go"}.ex-d{display:none}.ex-av{grid-area:av;width:48px;height:48px}.ex-n{grid-area:n}.ex-r{grid-area:r;font-size:14px;color:#666}.ex-go{grid-area:go;width:36px;height:36px}.wk-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-4px;padding:4px}.wk-tabs button{flex:none}}
 /* dev */
 .dev{background:#fff}
 .dv-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,60px)}
@@ -237,6 +313,7 @@ body.lock{overflow:hidden}
 .w4{font-weight:500;letter-spacing:-.03em;text-transform:lowercase}
 .w5{font-family:Georgia,serif;font-style:italic;letter-spacing:-.02em}
 .w7{font-weight:700;letter-spacing:-.02em}.w7 i{font-style:normal;color:var(--blue)}
+.w8{position:relative;display:inline-grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#1b1c1e;color:#fff;font-weight:700;font-size:44px;line-height:1;padding-bottom:10px;box-sizing:border-box;filter:grayscale(1);transition:filter .3s}.w8 i{position:absolute;width:12px;height:12px;border-radius:50%;background:#fdd23a;right:15px;top:20px}.logos div:hover .w8{filter:none}
 .w6{font-weight:600;letter-spacing:-.02em}.w6 b{font-weight:300}
 
 /* story */
@@ -552,11 +629,25 @@ body.lock{overflow:hidden}
   </div>
 </header>
 
+<section class="band work" id="work">
+  <div class="wk-top">
+    <div><h2 class="xl" data-i="w2.title">My work</h2><p data-i="w2.sub">Marketing cases, websites and Instagram projects in one place. Open any card to see the project inside.</p></div>
+    <div class="wk-kpi">
+      <div><b>2×1 bn+</b><span data-i="w2.k1">UZS — two exhibitions launched from zero</span></div>
+      <div><b>175K+</b><span data-i="w2.k2">followers on accounts I run</span></div>
+      <div><b>300+</b><span data-i="w2.k3">leads a day at Way ll</span></div>
+      <div><b>12</b><span data-i="w2.k4">specialists in the team I led</span></div>
+    </div>
+  </div>
+  <div class="wk-tabs" id="wkTabs" role="group" aria-label="Filter"></div>
+  <div class="wk" id="wk"></div>
+</section>
+
 <section class="band about" id="about">
   <div class="ab-top">
     <div class="rv">
       <h2 class="xl" data-i="a.title">A little bit<br>about me</h2>
-      <a class="play" href="#cases"><span><svg width="16" height="18" viewBox="0 0 16 18"><path d="M1 1l14 8-14 8z" fill="#111"/></svg></span><u data-i="a.show">Show my cases</u></a>
+      <a class="play" href="#work"><span><svg width="16" height="18" viewBox="0 0 16 18"><path d="M1 1l14 8-14 8z" fill="#111"/></svg></span><u data-i="a.show">Show my cases</u></a>
     </div>
     <div class="who rv">
       <h3 data-i="a.who">Who am I?</h3>
@@ -575,43 +666,11 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
-<section class="band story">
-  <div class="st-l">
-    <div class="laurel rv"><div class="lw"><svg id="laurel" viewBox="0 0 120 120" aria-hidden="true"></svg><b>5+</b></div><p data-i="s.years">years in digital marketing</p></div>
-    <div class="vert rv"><div class="vt"><span data-i="s.v1">Ads</span><small data-i="s.vs">Every campaign is measured in money, not in likes</small><span data-i="s.v2">that pay off</span></div></div>
-  </div>
-  <div class="st-r rv">
-    <h2 data-i="s.title">My Story</h2>
-    <div class="st-g">
-      <p class="lead" data-i="s.lead">It all started with languages: a philology degree, English and Chinese at C1, and contracts with partners from nine countries.</p>
-      <p class="body" data-i="s.body">As an international marketing manager I saw how brands are built and sold across borders. Then I moved into performance marketing: Google Ads, Yandex Direct, Meta, analytics, CRM and chat-bot funnels. In five years I went from specialist to head of department — from a single campaign to a team of 12, budgets of up to $20,000 a month and a reach of over 12 million people.</p>
-    </div>
-    <div class="st-b"><a class="btn" href="#cases" data-i="s.btn1">Check my cases</a><a class="btn k" href="#contact" data-i="s.btn2">Get in touch</a></div>
-    <div class="kp">
-      <div><span data-i="s.k1">leads a day at Way ll</span><b>300+</b></div>
-      <div><span data-i="s.k2">specialists in my team</span><b>12</b></div>
-      <div><span data-i="s.k3">people reached at Way ll</span><b>12M+</b></div>
-      <div><span data-i="s.k4">exhibitions launched from zero</span><b>2</b></div>
-    </div>
-  </div>
-</section>
 
-<section class="band svc" id="services">
-  <div class="ovals rv" aria-hidden="true">
-    <div class="ov ov1">if</div>
-    <div class="ov ov2"><span class="par a">(</span><svg id="iris" viewBox="-100 -100 200 200"></svg><span class="par b">)</span></div>
-    <div class="ov ov3"><svg viewBox="0 0 100 100" fill="none" stroke="#000" stroke-width="7"><path d="M8 50h80M58 20l30 30-30 30"/></svg></div>
-    <div class="ov ov4"><i></i><b>ROI</b></div>
-  </div>
-  <div class="svc-h rv"><h2 data-i="v.title">Services</h2><div class="dots" aria-hidden="true"><i></i><i></i></div></div>
-  <div class="svc-g rv">
-    <div class="l">
-      <h3 data-i="v.h">I work for growth</h3>
-      <p data-i="v.p">Each brand is its own market, audience and funnel — I build the system around it.</p>
-      <span class="pill" data-i="v.pill">20,000+ leads in 4 months</span>
-    </div>
-    <p class="r" data-i="v.big">End-to-end analytics shows me where every sum of the budget goes — so I scale what sells and switch off what doesn’t.</p>
-  </div>
+
+<section class="band exp" id="exp">
+  <div class="ex-top"><h2 class="lg" data-i="x.title">Experience</h2><p data-i="x.sub">5+ years — from international marketing to heading a department. Open a row for the details.</p></div>
+  <div class="exl" id="exl"></div>
 </section>
 
 <section class="band cap">
@@ -622,7 +681,7 @@ body.lock{overflow:hidden}
       <p class="t2" data-i="c.q2">It is a system bigger than one campaign</p>
       <span class="nm">Nazir</span>
     </div>
-    <a class="cases-l rv" href="#cases"><b data-i="c.cases">Cases</b><svg viewBox="0 0 100 100" fill="none" stroke="#000" stroke-width="8"><path d="M86 14 14 86M14 30v56h56"/></svg></a>
+    <a class="cases-l rv" href="#work"><b data-i="c.cases">My work</b><svg viewBox="0 0 100 100" fill="none" stroke="#000" stroke-width="8"><path d="M86 14 14 86M14 30v56h56"/></svg></a>
   </div>
   <div class="cap-r rv">
     <div class="cap-h"><h2 data-i="c.title">Capabilities</h2><p data-i="c.sub">Full-cycle digital marketing — from audit and strategy to launch, analytics and scaling.</p></div>
@@ -638,43 +697,9 @@ body.lock{overflow:hidden}
   </div>
 </section>
 
-<section class="band cases" id="cases">
-  <div class="cs-top rv"><h2 class="xl" data-i="k.title">Selected cases</h2><p data-i="k.sub">Real numbers from my work in 2021–2026. Every figure below comes from the job itself.</p></div>
-  <div id="caseList"></div>
-  <div class="more-h"><h3 class="lg" data-i="k.more">More experience</h3></div>
-  <div class="more" id="caseMore"></div>
-</section>
 
-<section class="band dev" id="web">
-  <div class="dv-top rv"><h2 class="xl" data-i="w.title">Websites and platforms</h2><p data-i="w.sub">Development projects — live sites and real screenshots. Click a page to look inside.</p></div>
-  <div id="devList"></div>
-</section>
 
-<section class="band proj" id="projects" hidden>
-  <div class="pj-top rv in"><div><span class="pill" data-i="p.pill">Instagram · SMM · content</span><h2 class="xl" data-i="p.title">A few of the brands I’ve run</h2><p data-i="p.sub">Social media, content and ads for manufacturers, retail and exhibitions. Some I still run today, others are finished — the numbers are taken straight from the profiles.</p></div>
-  <div class="pj-sum"><div><b>175K+</b><span data-i="p.s1">followers across these accounts</span></div><div><b>1.5M+</b><span data-i="p.s2">views a month on two accounts</span></div><div><b>2</b><span data-i="p.s3">accounts launched from zero</span></div></div></div>
-  <div class="pj" id="pj"></div>
-</section>
 
-<section class="band team">
-  <div class="tm">
-    <div class="tm-k rv">
-      <span class="lb" data-i="t.lab">specialists I led</span>
-      <span class="num">12</span>
-      <hr>
-      <h3 data-i="t.h">About the team</h3>
-      <p data-i="t.p">At Alibazarmedia I led the marketing and advertising department. My job was to give the team a clear system: goals, metrics and decisions based on data — so every launch could be repeated.</p>
-      <span class="pill" data-i="t.pill">Head of department, 2025–2026</span>
-    </div>
-    <div class="vals">
-      <div class="rv"><h3 data-i="t.v1h">System</h3><p data-i="t.v1p">Every campaign is part of a funnel, not a one-off post.</p></div>
-      <div class="rv"><h3 data-i="t.v2h">Analytics</h3><p data-i="t.v2p">Decisions come from data: CTR, CPL, DRR, ROI and LTV.</p></div>
-      <div class="rv"><h3 data-i="t.v3h">Result</h3><p data-i="t.v3p">I am measured by leads and revenue, not by reach alone.</p></div>
-      <div class="rv"><h3 data-i="t.v4h">Languages</h3><p data-i="t.v4p">Uzbek, English and Chinese — I talk to international partners directly.</p></div>
-    </div>
-  </div>
-  <div class="mq" id="mq" aria-label="Tools"></div>
-</section>
 
 <section class="band cred">
   <div class="l rv">
@@ -735,7 +760,7 @@ body.lock{overflow:hidden}
 </div>
 
 <div class="dock" role="navigation" aria-label="Main">
-  <nav><a href="#about" data-i="n.about">About</a><a href="#services" data-i="n.svc">Services</a><a href="#cases" data-i="n.cases">Cases</a><a href="#web" data-i="n.web">Web</a><a href="#projects" data-i="n.proj">Projects</a><a href="#contact" data-i="n.contact">Contact</a></nav>
+  <nav><a href="#work" data-i="n.work">Work</a><a href="#about" data-i="n.about">About</a><a href="#exp" data-i="n.exp">Experience</a><a href="#contact" data-i="n.contact">Contact</a></nav>
   <div class="lng" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="uz" aria-pressed="false">UZ</button></div>
   <a class="btn k" href="#contact" data-i="n.cta">Get in touch</a>
 </div>
@@ -750,7 +775,7 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- fit vertical words in the blue card ---------- */
 function fitVert(){const box=$('.vert'),sp=$$('.vt>span');if(!box||!box.clientHeight)return;let f=Math.min(104,box.clientWidth*.24);
  do{sp.forEach(x=>x.style.fontSize=f+'px');f-=3}while(f>28&&sp.some(x=>x.offsetHeight>box.clientHeight-70))}
-const roV=new ResizeObserver(()=>fitVert());roV.observe($('.vert'));
+const roV=new ResizeObserver(()=>fitVert());if($('.vert'))roV.observe($('.vert'));
 /* ---------- translations ---------- */
 const D={
 ru:{"p.s3":"аккаунта запущены с нуля","p.s2":"просмотров в месяц на двух аккаунтах","p.s1":"подписчиков на этих аккаунтах","p.pill":"Instagram · SMM · контент","n.proj":"Проекты","n.web":"Сайты","w.sub":"Проекты по разработке — живые сайты и реальные скриншоты. Нажмите на страницу, чтобы заглянуть внутрь.","w.title":"Сайты и платформы","s.k4":"выставки запущены с нуля","h.since":"С 2021 года","h.role":"— Digital-маркетинг менеджер","h.status":"Открыт к предложениям · Ташкент","h.intro":"Performance-маркетолог. Более 5 лет превращаю рекламные бюджеты в измеримую выручку — Google, Meta, Yandex, Telegram и programmatic. Ниже — кто я, что делаю и цифры, которые за этим стоят.",
@@ -764,11 +789,11 @@ ru:{"p.s3":"аккаунта запущены с нуля","p.s2":"просмо�
 "f.title":"Как мы можем работать","f.sub":"Живу в Ташкенте. Офис, гибрид или удалёнка — и готов к командировкам.","f.n1":"Полная занятость","f.n2":"Частичная занятость","f.n3":"Проект","f.role":"Роль","f.fmt":"Формат","f.r1":"Руководитель маркетинга или senior digital-роль в вашей команде.","f.r2":"Стратегия, аудит рекламных кабинетов и менторство команды несколько дней в неделю.","f.r3":"Запуск, аудит или настройка рекламы и аналитики с фиксированным объёмом.","f.f1":"Офис, гибрид или удалённо","f.f2":"Гибрид или удалённо","f.f3":"Удалённо, по договорённости",
 "z.more":"Больше,","z.ads":"чем реклама","z.thanks":"спасибо.","z.pref":"предпочтительно","z.ph2":"телефон","z.copy":"Копировать","z.loc":"Ташкент · готов к командировкам","z.foot":"Digital-маркетинг менеджер · Ташкент, Узбекистан",
 "n.about":"Обо мне","n.svc":"Услуги","n.cases":"Кейсы","n.contact":"Контакты","n.cta":"Связаться"},
-uz:{"p.s3":"akkaunt noldan ochilgan","p.s2":"ikki akkauntda oyiga koʻrishlar","p.s1":"shu akkauntlardagi jami obunachi","p.pill":"Instagram · SMM · kontent","n.proj":"Loyihalar","n.web":"Saytlar","w.sub":"Dasturlash boʻyicha loyihalar — ishlab turgan saytlar va haqiqiy skrinshotlar. Ichini koʻrish uchun sahifani bosing.","w.title":"Saytlar va platformalar","s.k4":"noldan ochilgan koʻrgazma","h.since":"2021-yildan","h.role":"— Digital marketing menejeri","h.status":"Yangi takliflarga ochiq · Toshkent","h.intro":"Performance-marketolog. 5 yildan ortiq vaqt davomida reklama byudjetlarini oʻlchanadigan daromadga aylantiraman — Google, Meta, Yandex, Telegram va programmatic. Quyida — men kimman, nima qilaman va buning ortidagi raqamlar.",
+uz:{"n.exp":"Tajriba","n.work":"Ishlarim","x.sub":"5+ yil — xalqaro marketingdan boʻlim rahbarigacha. Batafsil koʻrish uchun qatorni bosing.","x.title":"Tajriba","w2.k4":"kishilik jamoaga rahbarlik","w2.k3":"kuniga lid (Way ll)","w2.k2":"men yuritgan akkauntlarda obunachi","w2.k1":"soʻm — noldan ochilgan 2 ta koʻrgazma","w2.sub":"Marketing keyslar, saytlar va Instagram loyihalar — hammasi bir joyda. Istalgan kartani bosing, loyiha ichiga kirasiz.","w2.title":"Ishlarim","p.s3":"akkaunt noldan ochilgan","p.s2":"ikki akkauntda oyiga koʻrishlar","p.s1":"shu akkauntlardagi jami obunachi","p.pill":"Instagram · SMM · kontent","n.proj":"Loyihalar","n.web":"Saytlar","w.sub":"Dasturlash boʻyicha loyihalar — ishlab turgan saytlar va haqiqiy skrinshotlar. Ichini koʻrish uchun sahifani bosing.","w.title":"Saytlar va platformalar","s.k4":"noldan ochilgan koʻrgazma","h.since":"2021-yildan","h.role":"— Digital marketing menejeri","h.status":"Yangi takliflarga ochiq · Toshkent","h.intro":"Performance-marketolog. 5 yildan ortiq vaqt davomida reklama byudjetlarini oʻlchanadigan daromadga aylantiraman — Google, Meta, Yandex, Telegram va programmatic. Quyida — men kimman, nima qilaman va buning ortidagi raqamlar.",
 "a.title":"Men haqimda<br>qisqacha","a.show":"Keyslarni koʻrish","a.who":"Men kimman?","a.p1":"Hozir Samarqanddagi SOF EXPO’da koʻrgazmalar marketingini yuritaman — bu yerda ikkita yangi koʻrgazmani noldan ishga tushirdik. Undan oldin Alibazarmedia’da 12 nafar mutaxassisdan iborat marketing va reklama boʻlimini boshqarganman.","a.p2":"Mening yondashuvim — tizim, tahlil va natija. Har bir kontent va har bir kampaniya taxmin emas, strategik qadamdir.","a.q":"Nima qilaman?","a.b":"Brendlarni oʻstiraman","a.clients":"Quyidagi kompaniyalar uchun natijalarga erishganman:","a.others":"va Oʻzbekistondagi hamda xorijdagi boshqa brendlar…",
 "s.years":"yil digital marketingda","s.v1":"Reklama —","s.v2":"oʻzini oqlaydigan","s.vs":"Har bir kampaniya layklar bilan emas, pul bilan oʻlchanadi","s.title":"Mening hikoyam","s.lead":"Hammasi tillardan boshlandi: filologiya diplomi, C1 darajadagi ingliz va xitoy tillari hamda toʻqqiz davlatdagi hamkorlar bilan shartnomalar.","s.body":"Xalqaro marketing menejeri sifatida brendlar chegaradan tashqarida qanday quriladi va sotilishini koʻrdim. Keyin performance-marketingga oʻtdim: Google Ads, Yandex Direct, Meta, analitika, CRM va chat-bot voronkalari. Besh yilda mutaxassisdan boʻlim rahbarigacha boʻlgan yoʻlni bosib oʻtdim — bitta kampaniyadan 12 kishilik jamoagacha, oyiga $20 000 gacha byudjet va 12 mln dan ortiq odamga qamrov.","s.btn1":"Keyslarni koʻrish","s.btn2":"Bogʻlanish","s.k1":"Way ll’da kuniga lid","s.k2":"jamoamdagi mutaxassislar","s.k3":"Way ll’dagi qamrov",
 "v.title":"Xizmatlar","v.h":"Men oʻsish uchun ishlayman","v.p":"Har bir brend — oʻz bozori, auditoriyasi va voronkasi. Men uning atrofida tizim quraman.","v.pill":"4 oyda 20 000+ lid","v.big":"End-to-end analitika byudjetning har bir soʻmi qayerga ketayotganini koʻrsatadi — shuning uchun sotayotganini kengaytiraman, ishlamayotganini oʻchiraman.",
-"c.q1":"Marketing — bu trafik sotib olish emas.","c.q2":"Bu bitta kampaniyadan katta tizim","c.cases":"Keyslar","c.title":"Imkoniyatlar","c.sub":"Toʻliq siklli digital marketing — auditdan va strategiyadan tortib ishga tushirish, analitika va masshtablashgacha.","c.p1":"Digital audit, raqobatchilar tahlili va auditoriya avatarlari","c.p2":"Strategiya, media-rejalashtirish va byudjetlash","c.p3":"Kontekst, target va programmatic: Google, Meta, Yandex, DV360","c.p4":"Veb va end-to-end analitika: GA, Metrica, GTM, Roistat","c.p5":"CRM va avtomatlashtirish: amoCRM, Bitrix24, LeadsBridge, chat-botlar","c.p6":"Unit-iqtisodiyot: DRR, ROI, ARPU, LTV","c.drag":"vositalarni tortib koʻring",
+"c.q1":"Marketing — bu trafik sotib olish emas.","c.q2":"Bu bitta kampaniyadan katta tizim","c.cases":"Ishlarim","c.title":"Imkoniyatlar","c.sub":"Toʻliq siklli digital marketing — auditdan va strategiyadan tortib ishga tushirish, analitika va masshtablashgacha.","c.p1":"Digital audit, raqobatchilar tahlili va auditoriya avatarlari","c.p2":"Strategiya, media-rejalashtirish va byudjetlash","c.p3":"Kontekst, target va programmatic: Google, Meta, Yandex, DV360","c.p4":"Veb va end-to-end analitika: GA, Metrica, GTM, Roistat","c.p5":"CRM va avtomatlashtirish: amoCRM, Bitrix24, LeadsBridge, chat-botlar","c.p6":"Unit-iqtisodiyot: DRR, ROI, ARPU, LTV","c.drag":"vositalarni tortib koʻring",
 "k.title":"Tanlangan keyslar","k.sub":"2021–2026-yillardagi ishimdan haqiqiy raqamlar. Quyidagi har bir raqam — ishning oʻzidan.","k.more":"Yana tajriba","p.title":"Men yuritgan loyihalardan baʼzilari","p.sub":"Ishlab chiqaruvchilar, savdo va koʻrgazmalar uchun ijtimoiy tarmoqlar, kontent va reklama. Baʼzilarini hozir ham yuritaman, baʼzilari yakunlangan — raqamlar toʻgʻridan-toʻgʻri profillardan olingan.",
 "t.lab":"jamoamdagi mutaxassislar","t.h":"Jamoa haqida","t.p":"Alibazarmedia’da marketing va reklama boʻlimini boshqarganman. Vazifam — jamoaga aniq tizim berish edi: maqsadlar, metrikalar va maʼlumotlarga asoslangan qarorlar, toki har bir ishga tushirishni takrorlash mumkin boʻlsin.","t.pill":"Boʻlim rahbari, 2025–2026","t.v1h":"Tizim","t.v1p":"Har bir kampaniya bir martalik post emas, voronkaning bir qismi.","t.v2h":"Analitika","t.v2p":"Qarorlar maʼlumotlardan: CTR, CPL, DRR, ROI va LTV.","t.v3h":"Natija","t.v3p":"Meni faqat qamrov bilan emas, lidlar va daromad bilan baholashadi.","t.v4h":"Tillar","t.v4p":"Oʻzbek, ingliz va xitoy tillari — xalqaro hamkorlar bilan bevosita gaplashaman.",
 "e.pill":"Malaka","e.title":"Taʼlim va sertifikatlar","e.p":"Doimo oʻrganaman: Google va Yandex sertifikatlari, filologiya diplomi va uchta ish tili.","e.deg":"Filologiya bakalavri","e.uni":"Oʻzbekiston davlat jahon tillari universiteti","e.cert":"Sertifikat","e.uz":"Oʻzbek tili","e.nat":"ona tili","e.en":"Ingliz tili","e.zh":"Xitoy tili","e.ru":"Rus tili","e.refs":"Tavsiyanomalar soʻrov boʻyicha: Way ll Management (HR) va Imkongroup (marketing direktori).",
@@ -872,7 +897,7 @@ function viz(c){
    assets/logos/<slug>.svg|png|jpg     company logo (grid + case header)
    assets/cases/<slug>/<file>          case screenshots, list them in CASES[].shots
    assets/projects/<slug>.jpg          Instagram/profile screenshot for PROJECTS */
-const LOGOS=[["foodera","Foodera Expo",'<span class="w6">Foodera</span>'],["buildpro","Build Pro Expo",'<span class="w6">Build<b>Pro</b></span>'],["sofexpo","SOF EXPO",'<span class="w3">SOF EXPO</span>'],["alibazarmedia","Alibazarmedia",'<span class="w1">alibazar<i>●</i>media</span>'],["europol","Europol",'<span class="w3">EUROPOL</span>'],["spsplast","SPS Plast",'<span class="w7">SPS<i>·</i>plast</span>'],["grano","Grano",'<span class="w5">Grano</span>'],["comfort","Comfort Textile",'<span class="w4">comfort textile</span>'],["maxray","MaxRay",'<span class="w6">Max<b>Ray</b></span>'],["metallway","Metall Way",'<span class="w3">METALL WAY</span>'],["wayll","Way ll",'<span class="w2">Way ll</span>'],["gulfflavours","Gulf Flavours",'<span class="w5">Gulf Flavours</span>'],["asko","Asko",'<span class="w3">ASKO</span>'],["imkon","Imkon group",'<span class="w4">Imkon group</span>'],["roxiana","Roxiana Travel",'<span class="w5">Roxiana Travel</span>'],["shirinasal","Shirin Asal Food",'<span class="w6">Shirin<b>Asal</b></span>']];
+const LOGOS=[["foodera","Foodera Expo",'<span class="w6">Foodera</span>'],["buildpro","Build Pro Expo",'<span class="w6">Build<b>Pro</b></span>'],["sofexpo","SOF EXPO",'<span class="w3">SOF EXPO</span>'],["alibazarmedia","Alibazarmedia",'<span class="w1">alibazar<i>●</i>media</span>'],["europol","Europol",'<span class="w3">EUROPOL</span>'],["spsplast","SPS Plast",'<span class="w7">SPS<i>·</i>plast</span>'],["grano","Grano",'<span class="w5">Grano</span>'],["comfort","Comfort Textile",'<span class="w4">comfort textile</span>'],["maxray","MaxRay",'<span class="w6">Max<b>Ray</b></span>'],["metallway","Metall Way",'<span class="w3">METALL WAY</span>'],["wayll","Way ll",'<span class="w2">Way ll</span>'],["gulfflavours","Gulf Flavours",'<span class="w5">Gulf Flavours</span>'],["asko","Asko",'<span class="w3">ASKO</span>'],["imkon","Imkon group",'<span class="w4">Imkon group</span>'],["roxiana","Roxiana Travel",'<span class="w5">Roxiana Travel</span>'],["shirinasal","Shirin Asal Food",'<span class="w6">Shirin<b>Asal</b></span>'],["govita","Govita",'<span class="w8" aria-label="Govita">g<i></i></span>']];
 const PROJECTS=[
 {slug:"spsplast",name:"SPS Plast",handle:"@spsplast.uz",url:"https://www.instagram.com/spsplast.uz/",on:true,role:{"en": "Plastic moulds factory", "ru": "Завод пресс-форм", "uz": "Press-qolip zavodi"},metrics:[["59.8K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["1.1M",{"en": "views in 30 days", "ru": "просмотров за 30 дней", "uz": "30 kunda koʻrish"}],["522",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
 {slug:"grano",name:"Grano",handle:"@grano__uz",url:"https://www.instagram.com/grano__uz/",role:{"en": "Hydrogen water", "ru": "Водородная вода", "uz": "Vodorodli suv"},metrics:[["69.5K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["437K",{"en": "views in 30 days", "ru": "просмотров за 30 дней", "uz": "30 kunda koʻrish"}],["2.5M",{"en": "views on top reel", "ru": "просмотров топ-рилса", "uz": "top reels koʻrishlari"}]]},
@@ -881,63 +906,67 @@ const PROJECTS=[
 {slug:"buildpro",name:"Build Pro Expo",handle:"@buildpro_expo",url:"https://www.instagram.com/buildpro_expo/",role:{"en": "Construction expo · from zero", "ru": "Стройвыставка · с нуля", "uz": "Qurilish koʻrgazmasi · noldan"},metrics:[["8.4K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["65",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
 {slug:"europol",name:"Europol",handle:"@europol.uzbekistan",url:"https://www.instagram.com/europol.uzbekistan/",on:false,role:{"en": "Flooring · via Alibazarmedia", "ru": "Напольные покрытия · в Alibazarmedia", "uz": "Pol qoplamalari · Alibazarmedia’da"},metrics:[["22.4K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["448",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
 {slug:"maxray",name:"MaxRay",handle:"@maxray.uz",url:"https://www.instagram.com/maxray.uz/",role:{"en": "Special machinery rental", "ru": "Аренда спецтехники", "uz": "Maxsus texnika ijarasi"},metrics:[["3.1K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["239",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
-{slug:"metallway",name:"Metall Way",handle:"@metallway_uz",url:"https://www.instagram.com/metallway_uz/",role:{"en": "Metal pipes & profiles", "ru": "Металлические трубы и профили", "uz": "Metall quvur va profillar"},metrics:[["4.5K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["139",{"en": "posts", "ru": "публикаций", "uz": "post"}]]}];
+{slug:"metallway",name:"Metall Way",handle:"@metallway_uz",url:"https://www.instagram.com/metallway_uz/",role:{"en": "Metal pipes & profiles", "ru": "Металлические трубы и профили", "uz": "Metall quvur va profillar"},metrics:[["4.5K",{"en": "followers", "ru": "подписчиков", "uz": "obunachi"}],["139",{"en": "posts", "ru": "публикаций", "uz": "post"}]]},
+{slug:"gulfflavours",name:"Gulf Flavours",handle:"",url:"https://gulfflavours.uz/",shot:false,on:true,role:{en:"Flavourings · aromatisation",uz:"Aromatizatorlar · aromatizatsiya"},metrics:[]}];
 const EXT=['svg','png','jpg','webp'];
 function logoImg(slug,cls,alt){return `<img class="${cls}" data-logo="${slug}" data-x="0" src="assets/logos/${slug}.${EXT[0]}" alt="${alt||''}">`}
 function wireLogos(root){root.querySelectorAll('img[data-logo]').forEach(im=>{if(im.dataset.w)return;im.dataset.w=1;
  const ok=()=>{const t=im.nextElementSibling;if(t&&t.classList.contains('fb'))t.remove()};
  const bad=()=>{const x=+im.dataset.x+1;if(x<EXT.length){im.dataset.x=x;im.src=`assets/logos/${im.dataset.logo}.${EXT[x]}`}else im.remove()};
  im.addEventListener('load',ok);im.addEventListener('error',bad);if(im.complete){im.naturalWidth?ok():bad()}})}
-$('#logos').innerHTML=LOGOS.map(([k,n,h])=>`<div>${logoImg(k,'',n)}<span class="fb">${h}</span></div>`).join('');wireLogos($('#logos'));
+$('#logos').innerHTML=LOGOS.map(([k,n,h])=>`<div>${logoImg(k,'',n)}<span class="fb">${h}</span></div>`).join('')+`<a class="lg-more" href="#work"></a>`;wireLogos($('#logos'));
 function gallery(c){if(!c.shots||!c.shots.length)return'';return `<div class="gal"><div class="g-track">${c.shots.map(f=>`<figure><img src="assets/cases/${c.slug}/${f}" loading="lazy" alt="${c.name}"></figure>`).join('')}</div>${c.shots.length>2?'<div class="g-nav"><button type="button" data-g="-1" aria-label="Previous">←</button><button type="button" data-g="1" aria-label="Next">→</button></div>':''}</div>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const t=b.closest('.gal').querySelector('.g-track');t.scrollBy({left:+b.dataset.g*t.clientWidth*.6,behavior:'smooth'})});
 /* ---------- websites & platforms: screenshots in assets/dev/ ---------- */
 const DEV=[
-{name:"SOF EXPO",url:"https://sof-expo.com/",m:"sof-m",
+{slug:"sof",col:["#0e4d5a","#0a2f38","#e2343a"],name:"SOF EXPO",url:"https://sof-expo.com/",m:"sof-m",
  type:{en:"Exhibition centre platform",ru:"Платформа выставочного центра",uz:"Koʻrgazma markazi platformasi"},
  about:{en:"A full website for the exhibition centre in Samarkand: every show has its own page, exhibitors pick a package on the floor plan and book a stand online, visitors get tickets and the programme.",ru:"Полноценный сайт выставочного центра в Самарканде: у каждой выставки своя страница, экспоненты выбирают пакет на плане зала и бронируют стенд онлайн, посетители получают билеты и программу.",uz:"Samarqanddagi koʻrgazma markazi uchun toʻliq sayt: har bir koʻrgazmaning oʻz sahifasi bor, eksponentlar zal rejasida paketni tanlab, stendni onlayn band qiladi, tashrifchilar chipta va dasturni oladi."},
  stats:[["6",{en:"exhibitions on one site",ru:"выставок на одном сайте",uz:"koʻrgazma bitta saytda"}],["~40",{en:"pages",ru:"страниц",uz:"sahifa"}],["1",{en:"online stand-booking flow",ru:"онлайн-бронь стенда",uz:"onlayn stend bron"}]],
  feat:{en:["Exhibition pages","Venue & halls","Virtual tour","Floor plan","Exhibitor packages","Catalogue","Sponsorship","Visitor tickets","Stand booking"],ru:["Страницы выставок","Площадка и залы","Виртуальный тур","План зала","Пакеты экспонентов","Каталог","Спонсорство","Билеты","Бронь стенда"],uz:["Koʻrgazma sahifalari","Maydon va zallar","Virtual tur","Zal rejasi","Eksponent paketlari","Katalog","Homiylik","Chiptalar","Stend bron"]},
  shots:[["sof-home",{en:"Home",ru:"Главная",uz:"Bosh sahifa"}],["sof-foodera",{en:"Exhibition page",ru:"Страница выставки",uz:"Koʻrgazma sahifasi"}],["sof-floor",{en:"Floor plan",ru:"План зала",uz:"Zal rejasi"}],["sof-halls",{en:"Halls",ru:"Залы",uz:"Zallar"}],["sof-events",{en:"Calendar",ru:"Календарь",uz:"Kalendar"}],["sof-stand",{en:"Stand booking",ru:"Бронь стенда",uz:"Stend bron"}]]},
-{name:"Europol",url:"https://europol.uz/",m:"eu-m",
+{slug:"govita",logo:"govita",mark:'<span class="w8 big">g<i></i></span>',col:["#1b1c1e","#2c2d30","#fdd23a"],name:"Govita",url:"https://govita.uz/",m:null,
+ type:{en:"Vitamin platform · website + Telegram bot",uz:"Vitaminlar platformasi · sayt + Telegram bot"},
+ about:{en:"Govita.uz is a platform for vitamins and supplements. We built everything around it: the website and a Telegram bot that works alongside it.",uz:"Govita.uz — vitaminlar va qoʻshimchalar boʻyicha platforma. Uning hamma qismini biz qildik: veb-sayt va u bilan birga ishlaydigan Telegram bot."},
+ stats:[["2",{en:"products: website + bot",uz:"mahsulot: sayt + bot"}],["100%",{en:"built by our team",uz:"jamoamiz qilgan"}]],
+ feat:{en:["Website","Telegram bot","Product catalogue","Brand identity"],uz:["Veb-sayt","Telegram bot","Mahsulot katalogi","Brend uslubi"]},
+ shots:[]},
+{slug:"europolweb",logo:"europol",col:["#0d0d0d","#2c2a26","#c9a46a"],name:"Europol",url:"https://europol.uz/",m:"eu-m",
  type:{en:"Flooring e-catalogue & showrooms",ru:"Онлайн-каталог напольных покрытий",uz:"Pol qoplamalari onlayn katalogi"},
  about:{en:"A catalogue site for a flooring brand trusted since 2007: 700+ models with filters by price and rating, price pages for every category, four showrooms, a wishlist and partner programmes for designers and foremen.",ru:"Сайт-каталог бренда напольных покрытий, которому доверяют с 2007 года: 700+ моделей с фильтрами по цене и рейтингу, страницы цен по категориям, четыре шоурума, избранное и партнёрские программы для дизайнеров и прорабов.",uz:"2007-yildan beri ishonch qozongan pol qoplamalari brendi uchun katalog-sayt: narx va reyting boʻyicha filtrli 700+ model, har bir kategoriya uchun narx sahifalari, toʻrtta shourum, sevimlilar va dizaynerlar hamda prorablar uchun hamkorlik dasturlari."},
  stats:[["700+",{en:"models in the catalogue",ru:"моделей в каталоге",uz:"katalogdagi model"}],["9",{en:"categories",ru:"категорий",uz:"kategoriya"}],["4",{en:"showrooms",ru:"шоурума",uz:"shourum"}]],
  feat:{en:["Catalogue & filters","Price pages","Showrooms","Wishlist & account","3D tour","Designer programme","Foreman programme","Blog"],ru:["Каталог и фильтры","Страницы цен","Шоурумы","Избранное и кабинет","3D-тур","Программа для дизайнеров","Программа для прорабов","Блог"],uz:["Katalog va filtrlar","Narx sahifalari","Shourumlar","Sevimlilar va kabinet","3D tur","Dizaynerlar dasturi","Prorablar dasturi","Blog"]},
  shots:[["eu-home",{en:"Home",ru:"Главная",uz:"Bosh sahifa"}],["eu-cat",{en:"Catalogue",ru:"Каталог",uz:"Katalog"}],["eu-price",{en:"Price page",ru:"Цены",uz:"Narxlar"}],["eu-show",{en:"Showrooms",ru:"Шоурумы",uz:"Shourumlar"}]]}
 ];
-function renderDev(){$('#devList').innerHTML=DEV.map((d,i)=>`<article class="dv">
- <div><div class="dv-stage"><div class="brw"><div class="brw-bar"><i></i><i></i><i></i><a href="${d.url}" target="_blank" rel="noopener">${host(d.url)}</a></div><div class="brw-scr"><img src="assets/dev/${d.shots[0][0]}.jpg" alt="${d.name}" loading="lazy"></div></div>${d.m?`<div class="phone"><img src="assets/dev/${d.m}.jpg" alt="" loading="lazy"></div>`:''}</div>
- <div class="thumbs">${d.shots.map((x,j)=>`<button type="button" data-sh="${x[0]}" aria-pressed="${j===0}"><img src="assets/dev/${x[0]}.jpg" alt="" loading="lazy">${tr(x[1])}</button>`).join('')}</div></div>
- <div class="dv-info"><span class="n">${String(i+1).padStart(2,'0')}</span><h3>${d.name}</h3><span class="ty">${tr(d.type)}</span><p>${tr(d.about)}</p>
- <div class="dv-st">${d.stats.map(x=>`<div><b>${x[0]}</b><span>${tr(x[1])}</span></div>`).join('')}</div>
- <div class="feat">${tr(d.feat).map(f=>`<span>${f}</span>`).join('')}</div><a class="btn" href="${d.url}" target="_blank" rel="noopener">${host(d.url)} ↗</a></div></article>`).join('')}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-sh]');if(!b)return;const a=b.closest('.dv'),im=a.querySelector('.brw-scr img');
  a.querySelectorAll('[data-sh]').forEach(x=>x.setAttribute('aria-pressed',x===b));im.style.opacity=0;setTimeout(()=>{im.src=`assets/dev/${b.dataset.sh}.jpg`;im.onload=()=>im.style.opacity=1},200)});
 /* ---------- project pages (#p/<slug>) ---------- */
 const PDET={
-spsplast:{c:"#c8352b",facts:{uz:["Toshkentdagi zavod","Bruschatka, fasad, yevrozabor, termopanel qoliplari","Qolip olganlarga bepul oʻqitish"],en:["Factory in Tashkent","Moulds for paving, facades, fences, thermal panels","Free training for mould buyers"]},
+spsplast:{c:"#171115",c2:"#2b2b2f",a:"#e3262e",facts:{uz:["Toshkentdagi zavod","Bruschatka, fasad, yevrozabor, termopanel qoliplari","Qolip olganlarga bepul oʻqitish"],en:["Factory in Tashkent","Moulds for paving, facades, fences, thermal panels","Free training for mould buyers"]},
  about:{uz:"SPS Plast — Toshkentdagi plastik press-qoliplar zavodi: bruschatka, fasad dekori, yevrozabor va termopanellar uchun qoliplar ishlab chiqaradi. Mijozlari — oʻz ishini boshlamoqchi boʻlgan kichik ishlab chiqaruvchilar.",en:"SPS Plast is a plastic mould factory in Tashkent making moulds for paving stones, facade decor, fences and thermal panels. Its customers are small producers starting their own business."},
  did:{uz:["Kontent-strategiya: mahsulot, ishlab chiqarish jarayoni va mijozlarning tayyor ishlari","Reels’ni asosiy format qildik — oxirgi 30 kunda 1.1M koʻrish","Profilni sotuvga moslash: bio, katalog, sharhlar, lokatsiya va ishlar highlightlari","Target reklama va lidlarni Telegram hamda qoʻngʻiroqqa yoʻnaltirish"],en:["Content strategy: product, production process and customers’ finished work","Made Reels the main format — 1.1M views in the last 30 days","Turned the profile into a sales page: bio, catalogue, reviews, location and works highlights","Targeted ads with leads routed to Telegram and phone calls"]}},
-grano:{c:"#1f7fc4",facts:{uz:["Vodorodli suv, pH 9","35 000+ mamnun mijoz (profil maʼlumoti)","Top reels — 2.5M koʻrish"],en:["Hydrogen water, pH 9","35,000+ happy customers (per profile)","Top reel — 2.5M views"]},
+grano:{c:"#1f7fc4",c2:"#155a96",facts:{uz:["Vodorodli suv, pH 9","35 000+ mamnun mijoz (profil maʼlumoti)","Top reels — 2.5M koʻrish"],en:["Hydrogen water, pH 9","35,000+ happy customers (per profile)","Top reel — 2.5M views"]},
  about:{uz:"Grano — vodorodli suv va suv tozalash uskunalari brendi. Gʻoya oddiy: sogʻlom turmush va toʻgʻri suv haqida tushunarli tilda gapirish.",en:"Grano is a hydrogen-water and water-treatment brand. The idea is simple: talk about health and the right water in plain language."},
  did:{uz:["Ekspert kontent: suvning foydasi, pH, sogʻlom odatlar haqida qisqa videolar","Viral reels formatlari — bitta reels 2.5M koʻrishga chiqdi","Oyiga 437K+ koʻrish va 69.5K obunachiga yetgan auditoriya","Highlightlar: mijozlar, manzillar, fikrlar va oʻrnatish"],en:["Expert content: short videos on water benefits, pH and healthy habits","Viral Reels formats — one reel reached 2.5M views","An audience of 69.5K followers and 437K+ views a month","Highlights: customers, addresses, reviews and installation"]}},
-comfort:{c:"#24398f",facts:{uz:["20 yillik tajriba","10 000+ ishlab chiqaruvchi bilan ishlaydi","Furnitura, paralon, mato, dermantin"],en:["20 years of experience","Works with 10,000+ manufacturers","Fittings, foam, fabric, leatherette"]},
+comfort:{c:"#2a3f9c",c2:"#1b2a6e",facts:{uz:["20 yillik tajriba","10 000+ ishlab chiqaruvchi bilan ishlaydi","Furnitura, paralon, mato, dermantin"],en:["20 years of experience","Works with 10,000+ manufacturers","Fittings, foam, fabric, leatherette"]},
  about:{uz:"Comfort Textile — mebel ishlab chiqaruvchilar uchun matolar, paralon, dermantin va furnitura yetkazib beruvchi. Auditoriya — B2B: mebel sexlari va ustalar.",en:"Comfort Textile supplies fabrics, foam, leatherette and fittings to furniture makers. The audience is B2B: furniture workshops and craftsmen."},
  did:{uz:["B2B kontent: yangi kolleksiyalar, mato namunalari, narx va assortiment","Sotuv uchun profil: Telegram, ish jarayoni va mijozlar highlightlari","Ustalar va mebel sexlari uchun target reklama","Hozir ham faol yuritilmoqda"],en:["B2B content: new collections, fabric samples, prices and range","A profile built to sell: Telegram, workflow and customers highlights","Targeted ads for craftsmen and furniture workshops","Still actively running"]}},
-foodera:{c:"#e08a12",facts:{uz:["Samarqand, 27–29-oktabr 2026","Ishlab chiqaruvchi ↔ distribyutor ↔ HoReCa","100+ stend sotildi"],en:["Samarkand, Oct 27–29, 2026","Producer ↔ distributor ↔ HoReCa","100+ stands sold"]},
+foodera:{c:"#278dcb",c2:"#1a6aa3",a:"#b8955a",facts:{uz:["Samarqand, 27–29-oktabr 2026","Ishlab chiqaruvchi ↔ distribyutor ↔ HoReCa","100+ stend sotildi"],en:["Samarkand, Oct 27–29, 2026","Producer ↔ distributor ↔ HoReCa","100+ stands sold"]},
  about:{uz:"Foodera Expo — SOF EXPO’dagi oziq-ovqat va ichimliklar xalqaro koʻrgazmasi. 2026-yil iyuligacha u umuman yoʻq edi: brend, sahifa va auditoriya noldan yaratildi.",en:"Foodera Expo is an international food & drinks exhibition at SOF EXPO. Before July 2026 it did not exist: the brand, page and audience were built from zero."},
  did:{uz:["Instagram’ni noldan ochdik va brendni shakllantirdik","Eksponentlar uchun lidogeneratsiya va B2B kontent","3 oyda ~$10K xarajat bilan 100+ stend va ~1 mlrd soʻm savdo","Tashrifchilar uchun kampaniyalar va koʻrgazma kunlari kontenti"],en:["Launched Instagram from zero and shaped the brand","Lead generation and B2B content for exhibitors","100+ stands and ~1 bn UZS in sales in 3 months on ~$10K","Visitor campaigns and show-day content"]}},
-buildpro:{c:"#1b5f86",facts:{uz:["Samarqand, 9–11-noyabr 2026","3 kunlik qurilish koʻrgazmasi","90+ ishtirokchi kompaniya"],en:["Samarkand, Nov 9–11, 2026","3-day construction exhibition","90+ exhibiting companies"]},
+buildpro:{c:"#11857c",c2:"#355375",facts:{uz:["Samarqand, 9–11-noyabr 2026","3 kunlik qurilish koʻrgazmasi","90+ ishtirokchi kompaniya"],en:["Samarkand, Nov 9–11, 2026","3-day construction exhibition","90+ exhibiting companies"]},
  about:{uz:"Build Pro Expo — qurilish va qurilish materiallari boʻyicha xalqaro koʻrgazma. Bu loyiha ham noldan koʻtarildi: 90+ kompaniya qatnashdi, tushum 1 mlrd soʻmdan oshdi.",en:"Build Pro Expo is an international construction and building-materials exhibition. Launched from zero too: 90+ companies took part and revenue passed 1 bn UZS."},
  did:{uz:["Instagram’ni noldan 8.4K obunachigacha oʻstirdik","Qurilish materiallari ishlab chiqaruvchilari uchun lidogeneratsiya","~$10K xarajat bilan 1 mlrd+ soʻm tushum","Ishtirokchilar va tashrifchilar uchun alohida kampaniyalar"],en:["Grew Instagram from zero to 8.4K followers","Lead generation for building-materials manufacturers","1 bn+ UZS revenue on ~$10K of spend","Separate campaigns for exhibitors and visitors"]}},
-europol:{c:"#2a2723",facts:{uz:["Laminat, parket, kovrolin, linoleum","25 yil kafolat","4 ta shourum, Toshkent boʻylab bepul yetkazish"],en:["Laminate, parquet, carpet, linoleum","25-year warranty","4 showrooms, free delivery in Tashkent"]},
+europol:{c:"#0d0d0d",c2:"#2a2a2a",facts:{uz:["Laminat, parket, kovrolin, linoleum","25 yil kafolat","4 ta shourum, Toshkent boʻylab bepul yetkazish"],en:["Laminate, parquet, carpet, linoleum","25-year warranty","4 showrooms, free delivery in Tashkent"]},
  about:{uz:"Europol — 2007-yildan beri ishlayotgan pol qoplamalari doʻkonlari tarmogʻi. Akkauntni Alibazarmedia’da ishlagan davrimda jamoam bilan yuritganmiz.",en:"Europol is a flooring retail chain operating since 2007. My team ran the account while I was at Alibazarmedia."},
  did:{uz:["Kolleksiyalar va interyer yechimlari boʻyicha kontent","Shourumlarga tashrif va sotuvga yoʻnaltirilgan reklama","Profil: hamkorlar, mijoz fikrlari, savol-javob, filiallar","22.4K obunachi va 448 ta post"],en:["Content on collections and interior solutions","Ads driving showroom visits and sales","Profile: partners, reviews, FAQ, branches","22.4K followers and 448 posts"]}},
-maxray:{c:"#2b3a9a",facts:{uz:["Maxsus texnika ijarasi","Teleskopik yuklagich xizmati","6 yillik tajriba, 100+ yirik hamkor"],en:["Special machinery rental","Telescopic loader service","6 years, 100+ large partners"]},
+maxray:{c:"#1f4fcf",c2:"#16379a",facts:{uz:["Maxsus texnika ijarasi","Teleskopik yuklagich xizmati","6 yillik tajriba, 100+ yirik hamkor"],en:["Special machinery rental","Telescopic loader service","6 years, 100+ large partners"]},
  about:{uz:"MaxRay — maxsus texnika va teleskopik yuklagichlar ijarasi. Mijozlari — qurilish va sanoat kompaniyalari.",en:"MaxRay rents out special machinery and telescopic loaders to construction and industrial companies."},
  did:{uz:["Texnika ishda: obyektlardan video va reels","B2B auditoriya uchun target reklama","Profil: texnika parki, lokatsiya, mijoz fikrlari","239 ta post"],en:["Machinery at work: on-site videos and Reels","Targeted ads for a B2B audience","Profile: fleet, location, reviews","239 posts"]}},
-metallway:{c:"#3a3a3a",facts:{uz:["Metall quvur va profillar","Bozor narxidan arzon","5+ yil, 3000+ mijoz"],en:["Metal pipes & profiles","Below-market prices","5+ years, 3,000+ customers"]},
+gulfflavours:{c:"#b3122e",c2:"#6e0b1c",a:"#b3122e",facts:{uz:["Aromatizatsiya","Hozir faol yuritilmoqda"],en:["Aromatisation","Actively running now"]},
+ about:{uz:"Gulf Flavours — aromatizatorlar va aromatizatsiya yoʻnalishidagi brend. Instagram akkauntini hozir ham yuritaman.",en:"Gulf Flavours is a flavourings and aromatisation brand. I still run its Instagram account today."},
+ did:{uz:["Brend kontenti va vizual uslub","Instagram akkauntini muntazam yuritish","Mahsulot va hamkorlar uchun kontent"],en:["Brand content and visual style","Running the Instagram account day to day","Content for products and partners"]}},
+metallway:{c:"#141414",c2:"#333",facts:{uz:["Metall quvur va profillar","Bozor narxidan arzon","5+ yil, 3000+ mijoz"],en:["Metal pipes & profiles","Below-market prices","5+ years, 3,000+ customers"]},
  about:{uz:"Metall Way — sifatli metall quvurlar va profillar savdosi. Asosiy argument — narx va ishonch.",en:"Metall Way sells quality metal pipes and profiles. The key arguments are price and trust."},
  did:{uz:["Assortiment va narx kontenti","Lid uchun Telegram va qoʻngʻiroqqa yoʻnaltirilgan reklama","Profil: mahsulot, lokatsiya, mijoz fikrlari, aloqa","139 ta post"],en:["Range and pricing content","Ads routed to Telegram and calls for leads","Profile: products, location, reviews, contacts","139 posts"]}}
 };
@@ -946,59 +975,89 @@ const SUI={en:{back:"All projects",next:"Next project",open:"Open on Instagram",
 const su=()=>SUI[L]||SUI.en;
 const igIco='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
 let lastFocus=null;
-function openProject(slug){
- const i=PROJECTS.findIndex(p=>p.slug===slug);if(i<0)return closeProject();
- const p=PROJECTS[i],d=PDET[slug]||{},u=UI[L],t=su(),n=PROJECTS[(i+1)%PROJECTS.length],pr=PROJECTS[(i-1+PROJECTS.length)%PROJECTS.length];
- const sh=$('#sheet');sh.style.setProperty('--c',d.c||'#111');
- sh.innerHTML=`<div class="sh-bar"><button type="button" data-close>← ${t.back}</button><span class="ct">${String(i+1).padStart(2,'0')} / ${String(PROJECTS.length).padStart(2,'0')}</span><div class="sh-nav"><button type="button" data-go="${pr.slug}" aria-label="${pr.name}">←</button><button type="button" data-go="${n.slug}" aria-label="${n.name}">→</button></div></div>
- <section class="sh-hero"><div class="sh-l">${logoImg(p.slug,'sh-logo',p.name)}<span class="k">${t.kicker} · ${p.handle}</span><h1>${p.name}</h1><div class="ni">${tr(p.role)}</div>
-  <div class="tags">${(tr(d.facts)||[]).map(f=>`<span class="pill">${f}</span>`).join('')}</div>
-  <div class="row"><a class="btn" href="${p.url}" target="_blank" rel="noopener">${igIco} ${t.open} ↗</a>${p.on===undefined?'':`<span class="st${p.on?' on':''}">${p.on?u.on:u.off}</span>`}</div></div>
-  <div class="sh-ph"><img src="assets/projects/${p.slug}.jpg" alt="${p.name}"></div></section>
- <div class="sh-body"><div class="sh-st">${(p.metrics||[]).map(m=>`<div><b>${m[0]}</b><span>${tr(m[1])}</span></div>`).join('')}</div>
-  <div class="sh-g"><div><h3>${t.about}</h3><p>${tr(d.about)}</p></div><div><h3>${t.did}</h3><ol class="sh-did">${(tr(d.did)||[]).map(x=>`<li>${x}</li>`).join('')}</ol></div></div>
-  <button type="button" class="sh-next" data-go="${n.slug}"><span><small>${t.next}</small><b>${n.name}</b></span>${arrow}</button>
-  <p class="sh-note">${t.note}</p></div>`;
+/* ---------- work hub + item pages: #c/<slug> case · #w/<slug> website · #p/<slug> Instagram ---------- */
+const CCOL={foodera:["#278dcb","#1a6aa3","#b8955a"],buildpro:["#11857c","#355375"],alibazarmedia:["#0b63e5","#0a3f99"],wayll:["#e3262e","#9e1219"],asko:["#1d1d1f","#3a3a3c"],imkon:["#5156be","#363b94","#f26a21"],roxiana:["#26323a","#3d4a52"],shirinasal:["#3a2f28","#5a4a3e"]};
+const HUB=[['c','foodera'],['c','buildpro'],['w','sof'],['w','europolweb'],['w','govita'],['c','alibazarmedia'],['c','wayll'],['p','spsplast'],['p','grano'],['c','asko'],['p','comfort'],['p','europol'],['p','gulfflavours'],['p','maxray'],['p','metallway']];
+const ALL=[...HUB,['c','imkon'],['c','roxiana'],['c','shirinasal']];
+const byS=(a,x)=>a.find(o=>o.slug===x);
+const get=(k,x)=>k==='c'?(byS(CASES,x)||byS(MORE,x)):k==='w'?byS(DEV,x):byS(PROJECTS,x);
+const colOf=(k,o)=>{if(k==='p'){const d=PDET[o.slug]||{};return [d.c||'#111',d.c2||d.c||'#111',d.a||d.c||'#111']}const c=o.col||CCOL[o.slug]||['#1d1d1f','#3a3a3c'];return [c[0],c[1],c[2]||c[0]]};
+const W2={en:{all:"All",c:"Marketing cases",w:"Websites & bots",p:"Instagram",kc:"Marketing case",kw:"Website · platform",kp:"Instagram",open:"Open",back:"All work",next:"Next",site:"Visit site",ig:"Instagram",about:"About",task:"Task",sol:"Solution",did:"What I did",feat:"What’s inside",pages:"Pages — tap to switch",noshot:"Screenshots coming soon",note:"Numbers come from the work itself and public profiles."},
+ uz:{all:"Hammasi",c:"Marketing keyslar",w:"Saytlar va botlar",p:"Instagram",kc:"Marketing keys",kw:"Sayt · platforma",kp:"Instagram",open:"Ochish",back:"Barcha ishlar",next:"Keyingisi",site:"Saytni ochish",ig:"Instagram",about:"Loyiha haqida",task:"Vazifa",sol:"Yechim",did:"Nima qildim",feat:"Ichida nimalar bor",pages:"Sahifalar — bosib almashtiring",noshot:"Skrinshotlar tez orada",note:"Raqamlar ishning oʻzidan va ochiq profillardan olingan."}};
+const w2=()=>W2[L]||W2.en;
+const kOf=k=>w2()['k'+k];
+const kpis=(k,o)=>(k==='p'?o.metrics:o.stats)||[];
+const lg=(o,cls)=>`${logoImg(o.logo||o.slug,cls,o.name)}`;
+let FILTER='all';
+function cardVis(k,o){
+ const [c,c2]=colOf(k,o);
+ if(k==='w'&&o.shots&&o.shots.length)return `<div class="wc-vis wv-w" style="--c:${c};--c2:${c2}"><div class="wv-win"><div class="wv-bar"><i></i><i></i><i></i><span>${host(o.url)}</span></div><img src="assets/dev/${o.shots[0][0]}.jpg" loading="lazy" alt=""></div></div>`;
+ if(k==='p'&&o.shot!==false)return `<div class="wc-vis wv-p"><img src="assets/projects/${o.slug}.jpg" loading="lazy" alt=""></div>`;
+ const st=kpis(k,o)[0];
+ return `<div class="wc-vis wv-b" style="--c:${c};--c2:${c2}">${o.mark||`<span>${lg(o,'wc-logo')}<span class="fb wc-fb">${o.name}</span></span>`}${st&&k==='c'?`<div><b class="wc-big">${st[0]}</b><span class="wc-bl">${tr(st[1])}</span></div>`:`<div><b class="wc-big sm">${o.name}</b></div>`}</div>`;
+}
+function renderWork(){const lm=$('.lg-more');if(lm)lm.textContent=(L==='en'?'All my work':'Barcha ishlarim')+' →';const t=w2(),cnt={all:HUB.length,c:0,w:0,p:0};HUB.forEach(([k])=>cnt[k]++);
+ $('#wkTabs').innerHTML=['all','c','w','p'].map(f=>`<button type="button" data-f="${f}" aria-pressed="${FILTER===f}">${t[f]} <small>${cnt[f]}</small></button>`).join('');
+ $('#wk').innerHTML=HUB.map(([k,x])=>{const o=get(k,x);if(!o)return'';const u=UI[L],m=kpis(k,o).slice(0,2);
+  const sub=k==='c'?tr(o.role):k==='w'?tr(o.type):tr(o.role);
+  const meta=k==='c'?per(o):k==='p'?(o.handle||host(o.url)):host(o.url);
+  return `<a class="wc" href="#${k}/${x}" data-k="${k}"${FILTER!=='all'&&FILTER!==k?' hidden':''}>${cardVis(k,o)}<span class="wc-k">${kOf(k)}</span>${k==='p'&&o.on!==undefined?`<span class="st wc-st${o.on?' on':''}">${o.on?u.on:u.off}</span>`:''}
+   <div class="wc-b"><span class="wc-meta">${meta}</span><h3>${o.name}</h3><p>${sub}</p>
+   ${m.length?`<div class="pc-m">${m.map(v=>`<span><b>${v[0]}</b>${tr(v[1])}</span>`).join('')}</div>`:''}<span class="wc-go">${t.open} →</span></div></a>`}).join('');
+ wireLogos($('#wk'));
+}
+document.addEventListener('click',e=>{const b=e.target.closest('#wkTabs [data-f]');if(!b)return;FILTER=b.dataset.f;
+ $$('#wkTabs [data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('#wk .wc').forEach(c=>c.hidden=FILTER!=='all'&&c.dataset.k!==FILTER)});
+function renderExp(){
+ const rows=[{slug:"sofexpo",name:"SOF EXPO",from:[2026,6],to:null,role:{en:"Marketing Manager · Samarkand",uz:"Marketing menejeri · Samarqand"},res:{en:"2 exhibitions from zero, 1 bn+ UZS each",uz:"2 ta koʻrgazma noldan, har biri 1 mlrd+ soʻm"},go:"c/foodera"},
+  ...CASES.filter(c=>!['foodera','buildpro'].includes(c.slug)).concat(MORE).map(c=>({slug:c.slug,name:c.name,from:c.from,to:c.to,role:c.role,res:c.stats&&c.stats[0]?{en:c.stats[0][0]+' '+c.stats[0][1].en,uz:c.stats[0][0]+' '+(c.stats[0][1].uz||c.stats[0][1].en)}:null,go:'c/'+c.slug}))];
+ const y=r=>`${r.from[0]} — ${r.to?r.to[0]:UI[L].now}`;
+ $('#exl').innerHTML=rows.map(r=>`<a class="ex" href="#${r.go}"><span class="ex-d">${y(r)}</span><span class="ex-av">${logoImg(r.slug,'',r.name)}<span class="fb">${r.name[0]}</span></span><span class="ex-n"><b>${r.name}</b><span>${tr(r.role)}</span></span><span class="ex-r">${r.res?tr(r.res):''}</span><span class="ex-go">→</span></a>`).join('');
+ wireLogos($('#exl'));
+}
+function phone(src){return `<div class="sh-ph"><img src="${src}" alt=""></div>`}
+function openItem(k,x){
+ const i=ALL.findIndex(a=>a[0]===k&&a[1]===x),o=get(k,x);if(i<0||!o)return closeItem();
+ const t=w2(),u=UI[L],nk=ALL[(i+1)%ALL.length],pk=ALL[(i-1+ALL.length)%ALL.length],no=get(...nk),[c,c2,a]=colOf(k,o);
+ const sh=$('#sheet');sh.style.setProperty('--c',c);sh.style.setProperty('--c2',c2);sh.style.setProperty('--a',a);
+ const pj=k==='c'?byS(PROJECTS,x):null,d=k==='p'?(PDET[x]||{}):{};
+ let kick='',sub='',tags=[],btns='',right='',body='';
+ const tiles=v=>v&&v.length?`<div class="sh-st">${v.map(m=>`<div><b>${m[0]}</b><span>${tr(m[1])}</span></div>`).join('')}</div>`:'';
+ if(k==='c'){kick=`${t.kc} · ${per(o)}`;sub=tr(o.role);tags=o.tags.map(g=>`<span class="pill">${g}</span>`);
+  btns=(o.url?`<a class="btn" href="${o.url}" target="_blank" rel="noopener">${t.site} ↗</a>`:'')+(o.ig?`<a class="btn" href="${o.ig}" target="_blank" rel="noopener">${igIco} ${t.ig} ↗</a>`:'');
+  right=pj?phone(`assets/projects/${x}.jpg`):(o.stats&&o.stats[0]?`<div class="sh-kpi">${o.stats.slice(0,1).map(m=>`<div><b>${m[0]}</b><span>${tr(m[1])}</span></div>`).join('')}</div>`:'');
+  body=tiles(pj?o.stats:(o.stats||[]).slice(1))+(o.viz?`<div class="c-viz shown sh-viz">${viz(o)}</div>`:'')+
+   (o.task?`<div class="sh-g"><div><h3>${t.task}</h3><p>${o.about?tr(o.about)+'<br><br>':''}${tr(o.task)}</p></div><div><h3>${t.sol}</h3><p class="sol">${tr(o.sol)}</p></div></div>`:'')+
+   (o.did?`<div class="sh-g"><div><h3>${t.did}</h3></div><ol class="sh-did">${tr(o.did).map(v=>`<li>${v}</li>`).join('')}</ol></div>`:'');}
+ if(k==='w'){kick=t.kw;sub=tr(o.type);tags=tr(o.feat).slice(0,4).map(g=>`<span class="pill">${g}</span>`);
+  btns=`<a class="btn" href="${o.url}" target="_blank" rel="noopener">${t.site} ↗</a>`;
+  right=o.m?phone(`assets/dev/${o.m}.jpg`):`<div class="sh-mark">${o.mark||lg(o,'sh-logo')}</div>`;
+  body=tiles(o.stats)+(o.shots.length?`<div class="dv sh-dv"><p class="sh-cap">${t.pages}</p><div class="dv-stage"><div class="brw"><div class="brw-bar"><i></i><i></i><i></i><a href="${o.url}" target="_blank" rel="noopener">${host(o.url)}</a></div><div class="brw-scr"><img src="assets/dev/${o.shots[0][0]}.jpg" alt="${o.name}"></div></div></div>
+   <div class="thumbs">${o.shots.map((v,j)=>`<button type="button" data-sh="${v[0]}" aria-pressed="${j===0}"><img src="assets/dev/${v[0]}.jpg" alt="" loading="lazy">${tr(v[1])}</button>`).join('')}</div></div>`:`<p class="sh-soon">${t.noshot}</p>`)+
+   `<div class="sh-g"><div><h3>${t.about}</h3><p>${tr(o.about)}</p></div><div><h3>${t.feat}</h3><ol class="sh-did">${tr(o.feat).map(v=>`<li>${v}</li>`).join('')}</ol></div></div>`;}
+ if(k==='p'){kick=`${t.kp}${o.handle?' · '+o.handle:''}`;sub=tr(o.role);tags=(tr(d.facts)||[]).map(g=>`<span class="pill">${g}</span>`);
+  btns=`<a class="btn" href="${o.url}" target="_blank" rel="noopener">${o.handle?igIco+' '+su().open:t.site} ↗</a>`+(o.on===undefined?'':`<span class="st${o.on?' on':''}">${o.on?u.on:u.off}</span>`);
+  right=o.shot!==false?phone(`assets/projects/${x}.jpg`):`<div class="sh-mark">${lg(o,'sh-logo big')}</div>`;
+  body=tiles(o.metrics)+`<div class="sh-g"><div><h3>${t.about}</h3><p>${tr(d.about)}</p></div><div><h3>${su().did}</h3><ol class="sh-did">${(tr(d.did)||[]).map(v=>`<li>${v}</li>`).join('')}</ol></div></div>`;}
+ sh.innerHTML=`<div class="sh-bar"><button type="button" data-close>← ${t.back}</button><span class="ct">${String(i+1).padStart(2,'0')} / ${String(ALL.length).padStart(2,'0')}</span><div class="sh-nav"><button type="button" data-go="${pk.join('/')}" aria-label="${get(...pk).name}">←</button><button type="button" data-go="${nk.join('/')}" aria-label="${no.name}">→</button></div></div>
+ <section class="sh-hero"><div class="sh-l">${k==='w'&&o.mark?'':lg(o,'sh-logo')}<span class="k">${kick}</span><h1>${o.name}</h1><div class="ni">${sub}</div><div class="tags">${tags.join('')}</div><div class="row">${btns}</div></div>${right}</section>
+ <div class="sh-body">${body}<button type="button" class="sh-next" data-go="${nk.join('/')}"><span><small>${t.next} · ${kOf(nk[0])}</small><b>${no.name}</b></span>${arrow}</button><p class="sh-note">${t.note}</p></div>`;
  wireLogos(sh);
  if(sh.hidden){lastFocus=document.activeElement;sh.hidden=false;document.body.classList.add('lock');requestAnimationFrame(()=>requestAnimationFrame(()=>sh.classList.add('open')))}
  sh.scrollTop=0;sh.querySelector('[data-close]').focus({preventScroll:true});
 }
-function closeProject(){const sh=$('#sheet');if(sh.hidden)return;sh.classList.remove('open');document.body.classList.remove('lock');setTimeout(()=>{sh.hidden=true;sh.innerHTML=''},RM?0:400);if(lastFocus)lastFocus.focus({preventScroll:true})}
-function route(){const m=location.hash.match(/^#p\/([\w-]+)/);m?openProject(m[1]):closeProject()}
+function closeItem(){const sh=$('#sheet');if(sh.hidden)return;sh.classList.remove('open');document.body.classList.remove('lock');setTimeout(()=>{sh.hidden=true;sh.innerHTML=''},RM?0:400);if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})}
+function route(){const m=location.hash.match(/^#([cwp])\/([\w-]+)/);m?openItem(m[1],m[2]):closeItem()}
 addEventListener('hashchange',route);
 document.addEventListener('click',e=>{
- const g=e.target.closest('#sheet [data-go]');if(g){location.replace('#p/'+g.dataset.go);return}
- if(e.target.closest('#sheet [data-close]')){const sl=(location.hash.match(/^#p\/([\w-]+)/)||[])[1];history.replaceState(null,'',location.pathname+location.search+'#projects');closeProject();const c=sl&&document.querySelector(`.pc[href="#p/${sl}"]`);if(c)c.scrollIntoView({block:'center'})}});
+ const g=e.target.closest('#sheet [data-go]');if(g){location.replace('#'+g.dataset.go);return}
+ if(e.target.closest('#sheet [data-close]')){const h=location.hash.slice(1);history.replaceState(null,'',location.pathname+location.search+'#work');closeItem();const c=document.querySelector(`.wc[href="#${h}"]`)||document.querySelector(`.ex[href="#${h}"]`);if(c)c.scrollIntoView({block:'center'})}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)$('#sheet [data-close]').click()});
-function renderProjects(){const sec=$('#projects');sec.hidden=!PROJECTS.length;if(!PROJECTS.length)return;const u=UI[L];
- const ig='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
- $('#pj').innerHTML=PROJECTS.map(p=>`<a class="pc" href="#p/${p.slug}"><div class="pc-shot">${p.shot!==false?`<img src="assets/projects/${p.shot||p.slug+'.jpg'}" loading="lazy" alt="${p.name}">`:''}${p.on===undefined?'':`<span class="st${p.on?' on':''}">${p.on?u.on:u.off}</span>`}<span class="pc-ig">${ig}${p.handle||''}</span></div>
-  <div class="pc-b">${logoImg(p.slug,'pc-av',p.name)}<div><b>${p.name}</b><span>${p.handle||''}</span></div></div>${p.role?`<p class="pc-n">${tr(p.role)}</p>`:''}
-  ${p.metrics&&p.metrics.length?`<div class="pc-m">${p.metrics.map(m=>`<span><b>${m[0]}</b>${typeof m[1]==='object'?tr(m[1]):m[1]}</span>`).join('')}</div>`:''}<span class="more">${su().more} →</span></a>`).join('');wireLogos($('#pj'))}
-function renderCases(){
- const u=UI[L];
- $('#caseList').innerHTML=CASES.map((c,i)=>`<article class="case">
-  <div class="c-head"><div>${logoImg(c.slug,'c-logo',c.name)}<h3 class="c-title">${c.name}</h3><div class="c-links">${c.url?`<a href="${c.url}" target="_blank" rel="noopener"><u>${u.site}</u>${arrow}</a>`:''}${c.ig?`<a href="${c.ig}" target="_blank" rel="noopener"><u>${u.ig}</u>${arrow}</a>`:''}${PROJECTS.some(p=>p.slug===c.slug)?`<a href="#p/${c.slug}"><u>${su().page}</u>${arrow}</a>`:''}<span>${per(c)}</span></div></div><span class="c-num">${String(i+1).padStart(2,'0')}</span></div>
-  <div class="tags">${c.tags.map(t=>`<span class="pill">${t}</span>`).join('')}</div>
-  <p class="c-about"><b style="color:#fff;font-weight:500">${tr(c.role)}</b> · ${tr(c.about)}</p>
-  <div class="c-grid"><div class="c-viz">${viz(c)}</div>
-   <div class="c-box c-task"><h5>${u.task}</h5><p>${tr(c.task)}</p></div>
-   <div class="c-box c-sol"><h5>${u.sol}</h5><p>${tr(c.sol)}</p></div>
-   <div class="c-st">${c.stats.map(s=>`<div><b>${s[0]}</b><span>${tr(s[1])}</span></div>`).join('')}</div></div>${gallery(c)}</article>`).join('');
- $('#caseMore').innerHTML=MORE.map((c,i)=>`<article class="mc rv in">
-  <div class="mc-h"><div>${logoImg(c.slug,'c-logo mc-logo',c.name)}<h3>${c.name}</h3><p class="rl">${tr(c.role)} · ${per(c)}</p></div><span class="n">${String(CASES.length+i+1).padStart(2,'0')}</span></div>
-  ${c.stats.length?`<div class="ms">${c.stats.map(s=>`<div><b>${s[0]}</b><span>${tr(s[1])}</span></div>`).join('')}</div>`:''}
-  <div class="tags">${c.tags.map(t=>`<span class="pill">${t}</span>`).join('')}${c.url?`<a class="pill" href="${c.url}" target="_blank" rel="noopener">${host(c.url)} ↗</a>`:''}</div>
-  ${gallery(c)}<details><summary>${u.did}</summary><ul>${tr(c.did).map(x=>`<li>${x}</li>`).join('')}</ul></details></article>`).join('');
- wireLogos($('#caseList'));wireLogos($('#caseMore'));
- const vo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');vo.unobserve(e.target)}}),{threshold:.3});
- $$('.c-viz').forEach(v=>RM?v.classList.add('shown'):vo.observe(v));
-}
 function setLang(l){
  L=D[l]||l==='en'?l:'en';document.documentElement.lang=L;
  I.forEach(e=>{const k=e.dataset.i;e.innerHTML=L==='en'?EN[k]:(D[L][k]??EN[k])});
  $$('.lng button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
- renderCases();renderDev();renderProjects();fitVert();if(!$('#sheet').hidden)route();try{localStorage.setItem('ne-lang',L)}catch(e){}
+ renderWork();renderExp();fitVert();if(!$('#sheet').hidden)route();try{localStorage.setItem('ne-lang',L)}catch(e){}
 }
 $$('.lng button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 let saved=null;try{saved=localStorage.getItem('ne-lang')}catch(e){}
@@ -1016,18 +1075,18 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-copy]');if
 {let s='';for(let i=0;i<9;i++){const t=i/8,y=(108-t*92).toFixed(1);
   for(const d of[-1,1]){const x=(60+d*46*Math.sin(Math.PI*(.15+t*.7))).toFixed(1);
    s+=`<ellipse cx="${x}" cy="${y}" rx="5.5" ry="11" fill="#d4d4d4" transform="rotate(${(d*(10+t*35)).toFixed(1)} ${x} ${y})"/>`}}
- $('#laurel').innerHTML=s;}
+ if($('#laurel'))$('#laurel').innerHTML=s;}
 {let s='<circle r="88" fill="#000"/>';let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
  for(let i=0;i<180;i++){const a=i/180*Math.PI*2,r1=16+rnd()*6,r2=46+rnd()*38;s+=`<line x1="${(Math.cos(a)*r1).toFixed(1)}" y1="${(Math.sin(a)*r1).toFixed(1)}" x2="${(Math.cos(a)*r2).toFixed(1)}" y2="${(Math.sin(a)*r2).toFixed(1)}" stroke="#fff" stroke-opacity="${(.35+rnd()*.5).toFixed(2)}" stroke-width=".7"/>`}
  s+='<circle r="62" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><circle r="15" fill="#050505"/><circle r="5" cx="-4" cy="-4" fill="#fff" opacity=".5"/>';
- $('#iris').innerHTML=s;}
+ if($('#iris'))$('#iris').innerHTML=s;}
 
 /* ---------- marquee ---------- */
 {const rows=[["Google Ads","#4285f4"],["Meta Ads","#0866ff"],["Yandex Direct","#fc3f1d"],["YouTube Ads","#ff0000"],["DV360","#34a853"],["Telegram Ads","#2aabee"]];
  const r2=[["Google Analytics","#f9ab00"],["Yandex Metrica","#ff6b2b"],["Tag Manager","#4285f4"],["Data Studio","#669df6"],["Roistat","#7a3cff"],["Albato","#00b67a"]];
  const r3=[["amoCRM","#2d9cdb"],["Bitrix24","#2fc6f6"],["LeadsBridge","#ff5a5f"],["ManyChat","#0084ff"],["SendPulse","#ffb400"],["Tilda","#ff8562"],["WordPress","#21759b"]];
  const mk=(a,rev)=>{const h=a.map(([n,c])=>`<span><i style="background:${c}">${n[0]}</i>${n}</span>`).join('');return `<div class="mq-r${rev?' rev':''}">${h+h+h+h}</div>`};
- $('#mq').innerHTML=mk(rows)+mk(r2,1)+mk(r3);}
+ if($('#mq'))$('#mq').innerHTML=mk(rows)+mk(r2,1)+mk(r3);}
 
 /* ---------- reveal ---------- */
 {const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
