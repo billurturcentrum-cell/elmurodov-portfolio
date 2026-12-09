@@ -1132,7 +1132,7 @@ let saved=null;try{saved=localStorage.getItem('ne-lang')}catch(e){}
 /* ---------- client brief (#brief) ----------
    Optional: to receive briefs straight into Telegram, create a bot with @BotFather and put its token
    and your chat id here. Left empty, the client sends the finished brief via Telegram / WhatsApp / email. */
-const BRIEF_TG={token:'',chat:''};
+const BRIEF_TG={token:'8814135625:AAGl6PSyN8ICovNuXLszvjj7ZKvVHdrIzBM',chat:''};const BOT=!!(BRIEF_TG.token&&BRIEF_TG.chat);
 const BRIEF_TO={wa:'998934564000',mail:'morelaxus@gmail.com'};
 const BQ=[
 {t:{uz:"Siz haqingizda",en:"About you",ru:"О вас"},d:{uz:"Kim bilan gaplashayotganimizni bilaylik.",en:"Let me know who I’m talking to.",ru:"Давайте познакомимся."},f:[
@@ -1161,11 +1161,11 @@ const BQ=[
  {k:'start',type:'chips',l:{uz:"Qachon boshlash kerak?",en:"When to start?",ru:"Когда начинать?"},o:[{uz:"Darhol",en:"Right away",ru:"Сразу"},{uz:"1 oy ichida",en:"Within a month",ru:"В течение месяца"},{uz:"Keyinroq",en:"Later",ru:"Позже"}]},
  {k:'note',type:'textarea',opt:1,l:{uz:"Yana nimani bilishim kerak?",en:"Anything else I should know?",ru:"Что ещё мне стоит знать?"},ph:{uz:"Ixtiyoriy",en:"Optional",ru:"Необязательно"}}]}
 ];
-const BUI={uz:{step:"Qadam",of:"/",next:"Keyingisi →",back:"← Orqaga",finish:"Briefni tayyorlash →",req:"Toʻldiring",opt:"ixtiyoriy",many:"bir nechtasini tanlash mumkin",close:"Yopish",save:"Javoblar shu brauzerda saqlanadi",
+const BUI={uz:{step:"Qadam",of:"/",next:"Keyingisi →",back:"← Orqaga",finish:"Briefni yuborish →",sending:"Yuborilmoqda…",fail:"Avtomatik yuborilmadi",failP:"Internet bilan muammo boʻlishi mumkin. Briefni quyidagi usullardan biri bilan yuboring — javoblaringiz saqlangan.",req:"Toʻldiring",opt:"ixtiyoriy",many:"bir nechtasini tanlash mumkin",close:"Yopish",save:"Javoblar shu brauzerda saqlanadi",
   done:"Brief tayyor!",doneP:"Endi uni menga yuboring — qulay usulni tanlang. Bir kun ichida javob beraman.",sent:"Brief yuborildi!",sentP:"Rahmat! Briefni oʻqib, bir kun ichida siz bilan bogʻlanaman.",tg:"Telegram",wa:"WhatsApp",em:"Email",cp:"Nusxa olish",cpd:"Nusxalandi ✓",edit:"← Tahrirlash",reset:"Yangi brief",head:"Brief — Nazir Elmurodov",subj:"Marketing brief"},
- ru:{step:"Шаг",of:"/",next:"Далее →",back:"← Назад",finish:"Собрать бриф →",req:"Заполните",opt:"необязательно",many:"можно выбрать несколько",close:"Закрыть",save:"Ответы сохраняются в этом браузере",
+ ru:{step:"Шаг",of:"/",next:"Далее →",back:"← Назад",finish:"Отправить бриф →",sending:"Отправляем…",fail:"Не удалось отправить автоматически",failP:"Возможно, проблема с интернетом. Отправьте бриф одним из способов ниже — ответы сохранены.",req:"Заполните",opt:"необязательно",many:"можно выбрать несколько",close:"Закрыть",save:"Ответы сохраняются в этом браузере",
   done:"Бриф готов!",doneP:"Теперь отправьте его мне — выберите удобный способ. Отвечу в течение дня.",sent:"Бриф отправлен!",sentP:"Спасибо! Прочитаю бриф и свяжусь с вами в течение дня.",tg:"Telegram",wa:"WhatsApp",em:"Email",cp:"Скопировать",cpd:"Скопировано ✓",edit:"← Изменить",reset:"Новый бриф",head:"Бриф — Назир Элмуродов",subj:"Маркетинговый бриф"},
- en:{step:"Step",of:"/",next:"Next →",back:"← Back",finish:"Build my brief →",req:"Please fill in",opt:"optional",many:"pick as many as fit",close:"Close",save:"Answers are saved in this browser",
+ en:{step:"Step",of:"/",next:"Next →",back:"← Back",finish:"Send my brief →",sending:"Sending…",fail:"Couldn’t send automatically",failP:"There may be a connection problem. Send the brief one of the ways below — your answers are saved.",req:"Please fill in",opt:"optional",many:"pick as many as fit",close:"Close",save:"Answers are saved in this browser",
   done:"Your brief is ready!",doneP:"Now send it to me — pick whatever is easiest. I reply within a day.",sent:"Brief sent!",sentP:"Thank you! I’ll read it and get back to you within a day.",tg:"Telegram",wa:"WhatsApp",em:"Email",cp:"Copy",cpd:"Copied ✓",edit:"← Edit",reset:"New brief",head:"Brief — Nazir Elmurodov",subj:"Marketing brief"}};
 const bu=()=>BUI[L]||BUI.en;
 const ot=o=>typeof o==='string'?o:tr(o);
@@ -1180,13 +1180,13 @@ function bField(f){const u=bu(),v=BV[f.k];
  return `<div class="bf-f" data-k="${f.k}"><label for="bf-${f.k}">${lab}</label>${tag}<span class="bf-err">${u.req}</span></div>`;}
 function bText(){const u=bu();let s=`📝 ${u.head}\n`;
  BQ.forEach(q=>{const rows=q.f.map(f=>{const v=BV[f.k];if(v===undefined||v===''||(Array.isArray(v)&&!v.length))return '';
-  const val=f.type==='chips'?(Array.isArray(v)?v:[v]).map(i=>ot(f.o[i])).join(', '):String(v).trim();return val?`• ${tr(f.l)}: ${val}`:''}).filter(Boolean);
+  const val=f.type==='chips'?(Array.isArray(v)?v:[v]).map(i=>ot(f.o[i])).join(', '):String(v).trim();const lb=tr(f.l);return val?`• ${lb}${/[?:]$/.test(lb)?' ':': '}${val}`:''}).filter(Boolean);
   if(rows.length)s+=`\n▸ ${tr(q.t)}\n${rows.join('\n')}\n`});
  return s.trim();}
 function bRender(){const u=bu(),p=$('#bf .bf-p'),n=BQ.length;
  if(BS>=n){const txt=bText(),enc=encodeURIComponent(txt),sent=BS>n;
   p.innerHTML=`<div class="bf-h"><div class="bf-t"><b>Brief</b><button type="button" class="bf-x" data-bx aria-label="${u.close}">×</button></div><div class="bf-bar"><i style="width:100%"></i></div></div>
-  <div class="bf-b"><div class="bf-done"><h3 id="bfT">${sent?u.sent:u.done}</h3><p>${sent?u.sentP:u.doneP}</p>
+  <div class="bf-b"><div class="bf-done"><h3 id="bfT">${sent?u.sent:BOT?u.fail:u.done}</h3><p>${sent?u.sentP:BOT?u.failP:u.doneP}</p>
   ${sent?'':`<div class="bf-send"><a class="tg" href="https://t.me/share/url?url=${encodeURIComponent(location.href.split('#')[0])}&text=${enc}" target="_blank" rel="noopener">${u.tg}</a><a class="wa" href="https://wa.me/${BRIEF_TO.wa}?text=${enc}" target="_blank" rel="noopener">${u.wa}</a><a class="em" href="mailto:${BRIEF_TO.mail}?subject=${encodeURIComponent(u.subj+' — '+(BV.company||''))}&body=${enc}">${u.em}</a><button type="button" class="cp" data-bcp>${u.cp}</button></div>`}
   <pre class="bf-pre">${esc(txt)}</pre></div></div>
   <div class="bf-ft"><button type="button" class="btn gh" data-bback>${u.edit}</button><button type="button" class="btn" data-breset>${u.reset}</button></div>`;
@@ -1200,7 +1200,7 @@ function bRender(){const u=bu(),p=$('#bf .bf-p'),n=BQ.length;
  p.querySelector('.bf-b').scrollTop=0;}
 function bValid(){let ok=true,first=null;BQ[BS].f.forEach(f=>{if(!f.req)return;const box=$(`#bf [data-k="${f.k}"]`),bad=!String(BV[f.k]||'').trim();box.classList.toggle('bad',bad);if(bad){ok=false;first=first||box.querySelector('input,textarea')}});if(first)first.focus();return ok}
 async function bSend(){if(!BRIEF_TG.token||!BRIEF_TG.chat)return false;
- try{const r=await fetch(`https://api.telegram.org/bot${BRIEF_TG.token}/sendMessage`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:BRIEF_TG.chat,text:bText()})});return r.ok}catch(e){return false}}
+ try{const r=await fetch(`https://api.telegram.org/bot${BRIEF_TG.token}/sendMessage`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:BRIEF_TG.chat,text:('🔔 Yangi brief · '+L.toUpperCase()+' · '+new Date().toLocaleString('ru-RU',{timeZone:'Asia/Tashkent'})+'\n\n'+bText()).slice(0,4000),disable_web_page_preview:true})});return r.ok}catch(e){return false}}
 function openBrief(){const bf=$('#bf');if(!$('#sheet').hidden)closeItem();bRender();if(bf.hidden){bLast=document.activeElement;bf.hidden=false;document.body.classList.add('lock');requestAnimationFrame(()=>requestAnimationFrame(()=>bf.classList.add('open')))}
  setTimeout(()=>{const i=bf.querySelector('input,textarea,button[data-bnext]');if(i)i.focus({preventScroll:true})},60)}
 function closeBrief(){const bf=$('#bf');if(bf.hidden)return;bf.classList.remove('open');if($('#sheet').hidden)document.body.classList.remove('lock');setTimeout(()=>{bf.hidden=true},RM?0:300);
@@ -1212,7 +1212,7 @@ document.addEventListener('click',async e=>{
  const c=e.target.closest('[data-ch]');if(c){const f=BQ.flatMap(q=>q.f).find(x=>x.k===c.dataset.ch),i=+c.dataset.i;
   if(f.multi){const a=Array.isArray(BV[f.k])?BV[f.k]:[];BV[f.k]=a.includes(i)?a.filter(x=>x!==i):[...a,i]}else BV[f.k]=BV[f.k]===i?undefined:i;
   c.parentNode.querySelectorAll('[data-ch]').forEach(b=>{const j=+b.dataset.i,v=BV[f.k];b.setAttribute('aria-pressed',Array.isArray(v)?v.includes(j):v===j)});bSave();return}
- if(e.target.closest('[data-bnext]')){if(!bValid())return;BS++;if(BS>=BQ.length){const b=e.target.closest('[data-bnext]');b.disabled=true;if(await bSend())BS=BQ.length+1}bRender();$('#bf .bf-x').focus({preventScroll:true});return}
+ if(e.target.closest('[data-bnext]')){if(!bValid())return;BS++;if(BS>=BQ.length){const b=e.target.closest('[data-bnext]');b.disabled=true;b.textContent=bu().sending;if(await bSend())BS=BQ.length+1}bRender();$('#bf .bf-x').focus({preventScroll:true});return}
  if(e.target.closest('[data-bback]')){BS=Math.max(0,Math.min(BS,BQ.length)-1);bRender();return}
  if(e.target.closest('[data-breset]')){BV={};BS=0;bSave();bRender();return}
  if(e.target.closest('[data-bcp]')){const b=e.target.closest('[data-bcp]'),u=bu();try{await navigator.clipboard.writeText(bText());b.textContent=u.cpd}catch(err){const r=document.createRange();r.selectNodeContents($('#bf .bf-pre'));getSelection().removeAllRanges();getSelection().addRange(r)}setTimeout(()=>{b.textContent=u.cp},1800)}});
