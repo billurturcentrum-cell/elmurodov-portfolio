@@ -591,10 +591,65 @@ img[data-logo=wayll]{object-fit:contain!important;background:#fff;padding:5px}
 @media(max-width:760px){.g-track figure{flex-basis:86%}}
 @media(max-width:420px){.certs{grid-template-columns:1fr}.ms{grid-template-columns:1fr}.c-st{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+/* brief */
+.bcta{background:#0c0c0c;color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.bcta .pill{color:#fff;border-color:#ffffff66;font-size:14px;padding:6px 14px;margin-bottom:18px}
+.bcta h2{margin:0}
+.bcta p{color:#aaa;font-size:clamp(17px,1.4vw,20px);line-height:1.5;margin:18px 0 28px;max-width:44ch}
+.bcta .btn{background:#fff;color:#000;font-size:17px;min-height:56px;padding:0 30px}
+.bcta ol{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:b}
+.bcta li{counter-increment:b;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;background:#1b1b1b;border-radius:22px;padding:14px 18px;font-size:clamp(15px,1.2vw,18px)}
+.bcta li::before{content:counter(b,decimal-leading-zero);color:var(--yel);font-weight:600}
+.bcta li small{display:block;color:#888;font-size:13px;margin-top:2px}
+.bf{position:fixed;inset:0;z-index:95;display:grid;place-items:center;padding:16px;background:#0009;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);opacity:0;transition:opacity .3s}
+.bf.open{opacity:1}
+.bf[hidden]{display:none}
+.bf-p{position:relative;width:min(760px,100%);max-height:min(860px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;border-radius:32px;overflow:hidden;transform:translateY(20px);transition:transform .4s cubic-bezier(.2,.8,.2,1);box-shadow:0 40px 90px #0006}
+.bf.open .bf-p{transform:none}
+.bf-h{padding:22px 26px 14px;border-bottom:1.5px solid #eee}
+.bf-t{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bf-t b{font-size:15px;color:#888;font-weight:500}
+.bf-x{width:44px;height:44px;border-radius:50%;border:0;background:#f1f1f1;cursor:pointer;font-size:22px;line-height:1;color:#111;flex:none}
+.bf-h h2{font-size:clamp(24px,3vw,34px);font-weight:500;letter-spacing:-.03em;margin:10px 0 4px;line-height:1.1}
+.bf-h p{margin:0;color:#888;font-size:15px}
+.bf-bar{height:4px;background:#eee;border-radius:9px;margin-top:16px;overflow:hidden}
+.bf-bar i{display:block;height:100%;background:#000;border-radius:9px;transition:width .4s}
+.bf-b{padding:20px 26px 26px;overflow-y:auto;overscroll-behavior:contain;display:grid;gap:22px}
+.bf-f{display:grid;gap:10px}
+.bf-f>label,.bf-f>.lb{font-weight:500;font-size:16px}
+.bf-f>.lb small,.bf-f>label small{color:#999;font-weight:400}
+.bf-f em{color:#e3262e;font-style:normal}
+.bf input,.bf textarea{font:16px var(--ff),sans-serif;border:1.5px solid #ddd;border-radius:16px;padding:13px 16px;width:100%;box-sizing:border-box;background:#fafafa;color:#111;transition:border-color .2s,background .2s}
+.bf textarea{min-height:92px;resize:vertical;line-height:1.45}
+.bf input:focus,.bf textarea:focus{outline:none;border-color:#111;background:#fff}
+.bf .bad input,.bf .bad textarea{border-color:#e3262e;background:#fff5f5}
+.bf-err{color:#e3262e;font-size:14px;display:none}
+.bf .bad .bf-err{display:block}
+.bf-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bf-ch{display:flex;flex-wrap:wrap;gap:8px}
+.bf-ch button{font:15px var(--ff),sans-serif;border:1.5px solid #ddd;background:#fff;color:#111;border-radius:999px;padding:9px 16px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.bf-ch button:hover{border-color:#111}
+.bf-ch button[aria-pressed=true]{background:#111;border-color:#111;color:#fff}
+.bf-ch button[aria-pressed=true]::before{content:"✓ "}
+.bf-ft{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 26px;border-top:1.5px solid #eee;background:#fff}
+.bf-ft .btn{min-height:50px;white-space:nowrap}
+.bf-ft .gh{background:transparent;color:#666;padding:0 12px}
+.bf-ft .gh[hidden]{display:none}
+.bf-ft small{color:#aaa;font-size:13px;text-align:center}
+.bf-done{display:grid;gap:16px}
+.bf-done h3{font-size:clamp(24px,3vw,32px);font-weight:500;letter-spacing:-.03em;margin:0}
+.bf-done p{margin:0;color:#666;line-height:1.5}
+.bf-send{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bf-send a,.bf-send button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border-radius:18px;border:0;font:500 16px var(--ff),sans-serif;text-decoration:none;cursor:pointer;color:#fff}
+.bf-send .tg{background:#229ed9}.bf-send .wa{background:#1fa855}.bf-send .em{background:#111}.bf-send .cp{background:#efefef;color:#111}
+.bf-pre{white-space:pre-wrap;background:#f5f5f5;border-radius:18px;padding:16px 18px;font:14px/1.55 var(--ff),sans-serif;color:#333;max-height:260px;overflow:auto;margin:0}
+@media(max-width:860px){.bcta{grid-template-columns:1fr}}
+@media(max-width:600px){.bf{padding:0;place-items:end stretch}.bf-p{max-height:100dvh;height:100dvh;border-radius:0}.bf-2{grid-template-columns:1fr}.bf-h,.bf-b{padding-left:18px;padding-right:18px}.bf-ft{padding:12px 18px calc(12px + env(safe-area-inset-bottom))}.bf-send{grid-template-columns:1fr}.bf-ft small{display:none}}
 </style>
 </head>
 <body>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Project"></div>
+<div class="bf" id="bf" hidden role="dialog" aria-modal="true" aria-labelledby="bfT"><div class="bf-p"></div></div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="fuzz" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter></svg>
 <div class="wrap">
@@ -744,6 +799,22 @@ img[data-logo=wayll]{object-fit:contain!important;background:#fff;padding:5px}
   </div>
 </section>
 
+<section class="band bcta" id="brief-cta">
+  <div class="rv">
+    <span class="pill" data-i="b.pill">Work with me</span>
+    <h2 class="lg" data-i="b.title">Tell me about your business</h2>
+    <p data-i="b.sub">A short brief — 5 steps, about 5 minutes. It shows me your market, what you have already tried and where it got stuck, so our first call starts with a plan, not with questions.</p>
+    <button type="button" class="btn" data-brief data-i="b.btn">Fill in the brief →</button>
+  </div>
+  <ol class="rv">
+    <li><span data-i="b.s1">About you<small>name, company, contact</small></span></li>
+    <li><span data-i="b.s2">Your business<small>industry, product, customers</small></span></li>
+    <li><span data-i="b.s3">Your marketing today<small>who runs it, tools, budget</small></span></li>
+    <li><span data-i="b.s4">What didn’t work<small>why change, what got in the way</small></span></li>
+    <li><span data-i="b.s5">Your goal<small>result in 3–6 months, format, start</small></span></li>
+  </ol>
+</section>
+
 <section class="fin" id="contact">
   <div class="f-ph rv"><img src="assets/photo.jpg" alt="Nazir Elmurodov"></div>
   <div class="f-k rv"><b data-i="z.more">More than</b><a href="tel:+998934564000" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8"><path d="M6 18 18 6M8 6h10v10"/></svg></a><b data-i="z.ads">just ads</b></div>
@@ -763,7 +834,7 @@ img[data-logo=wayll]{object-fit:contain!important;background:#fff;padding:5px}
 <div class="dock" role="navigation" aria-label="Main">
   <nav><a href="#work" data-i="n.work">Work</a><a href="#about" data-i="n.about">About</a><a href="#exp" data-i="n.exp">Experience</a><a href="#contact" data-i="n.contact">Contact</a></nav>
   <div class="lng" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="uz" aria-pressed="false">UZ</button></div>
-  <a class="btn k" href="#contact" data-i="n.cta">Get in touch</a>
+  <a class="btn k" href="#brief" data-brief data-i="n.cta">Fill in the brief</a>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js" defer></script>
@@ -800,7 +871,7 @@ uz:{"n.exp":"Tajriba","n.work":"Ishlarim","x.sub":"5+ yil — xalqaro marketingd
 "e.pill":"Malaka","e.title":"Taʼlim va sertifikatlar","e.p":"Doimo oʻrganaman: Google va Yandex sertifikatlari, Python’da dasturlash, hozir esa AI vositalarini oʻrganyapman. Filologiya diplomi va uchta ish tili.","e.deg":"Filologiya bakalavri","e.uni":"Oʻzbekiston davlat jahon tillari universiteti","e.cert":"Sertifikat","e.uz":"Oʻzbek tili","e.nat":"ona tili","e.en":"Ingliz tili","e.zh":"Xitoy tili","e.ru":"Rus tili","e.refs":"Tavsiyanomalar soʻrov boʻyicha: Way ll Management (HR) va Imkongroup (marketing direktori).",
 "f.title":"Qanday ishlashimiz mumkin","f.sub":"Toshkentda yashayman. Ofis, gibrid yoki masofaviy — xizmat safarlariga ham tayyorman.","f.n1":"Toʻliq stavka","f.n2":"Yarim stavka","f.n3":"Loyiha","f.role":"Rol","f.fmt":"Format","f.r1":"Marketing rahbari yoki jamoangizdagi senior digital rol.","f.r2":"Strategiya, reklama kabinetlari auditi va haftasiga bir necha kun jamoaga mentorlik.","f.r3":"Aniq hajmdagi ishga tushirish, audit yoki reklama va analitikani sozlash.","f.f1":"Ofis, gibrid yoki masofaviy","f.f2":"Gibrid yoki masofaviy","f.f3":"Masofaviy, kelishuv asosida",
 "z.more":"Reklamadan","z.ads":"koʻproq","z.thanks":"rahmat.","z.pref":"asosiy","z.ph2":"telefon","z.copy":"Nusxa","z.loc":"Toshkent · xizmat safarlariga tayyor","z.foot":"Digital marketing menejeri · Toshkent, Oʻzbekiston",
-"n.about":"Men haqimda","n.svc":"Xizmatlar","n.cases":"Keyslar","n.contact":"Aloqa","n.cta":"Bogʻlanish"}
+"n.about":"Men haqimda","n.svc":"Xizmatlar","n.cases":"Keyslar","n.contact":"Aloqa","n.cta":"Brief toʻldirish","b.pill":"Birga ishlaymiz","b.title":"Biznesingiz haqida aytib bering","b.sub":"Qisqa brief — 5 qadam, taxminan 5 daqiqa. U menga bozoringizni, nimalarni sinab koʻrganingizni va qayerda toʻxtab qolganini koʻrsatadi — birinchi suhbatimiz savollardan emas, rejadan boshlanadi.","b.btn":"Briefni toʻldirish →","b.s1":"Siz haqingizda<small>ism, kompaniya, aloqa</small>","b.s2":"Biznesingiz<small>soha, mahsulot, mijozlar</small>","b.s3":"Hozirgi marketing<small>kim qiladi, instrumentlar, byudjet</small>","b.s4":"Nima ishlamadi<small>nega almashtirish, qanday toʻsiqlar</small>","b.s5":"Maqsad<small>3–6 oydagi natija, format, boshlash</small>"}
 };
 const UI={en:{on:"Now running",off:"Completed",ig:"Instagram",task:"Task",sol:"Solution",site:"visit site",did:"What I did",now:"now",log:"log scale",
   m:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],copied:"Copied",nocopy:"Select the text to copy"},
@@ -1064,7 +1135,7 @@ function openItem(k,x){
 }
 let CT=0;
 function closeItem(){const sh=$('#sheet');if(sh.hidden)return;sh.classList.remove('open');document.body.classList.remove('lock');clearTimeout(CT);CT=setTimeout(()=>{sh.hidden=true;sh.innerHTML=''},RM?0:400);if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})}
-function route(){const m=location.hash.match(/^#([cwp])\/([\w-]+)/);m?openItem(m[1],m[2]):closeItem()}
+function route(){if(location.hash==='#brief'){openBrief();return}const m=location.hash.match(/^#([cwp])\/([\w-]+)/);m?openItem(m[1],m[2]):closeItem()}
 addEventListener('hashchange',route);
 document.addEventListener('click',e=>{
  const g=e.target.closest('#sheet [data-go]');if(g){location.replace('#'+g.dataset.go);return}
@@ -1074,10 +1145,102 @@ function setLang(l){
  L=D[l]||l==='en'?l:'en';document.documentElement.lang=L;
  I.forEach(e=>{const k=e.dataset.i;e.innerHTML=L==='en'?EN[k]:(D[L][k]??EN[k])});
  $$('.lng button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
- renderWork();renderExp();fitVert();if(!$('#sheet').hidden)route();try{localStorage.setItem('ne-lang',L)}catch(e){}
+ renderWork();renderExp();fitVert();if(!$('#sheet').hidden)route();if(!$('#bf').hidden)bRender();try{localStorage.setItem('ne-lang',L)}catch(e){}
 }
 $$('.lng button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 let saved=null;try{saved=localStorage.getItem('ne-lang')}catch(e){}
+/* ---------- client brief (#brief) ----------
+   Optional: to receive briefs straight into Telegram, create a bot with @BotFather and put its token
+   and your chat id here. Left empty, the client sends the finished brief via Telegram / WhatsApp / email. */
+const BRIEF_TG={token:'',chat:''};
+const BRIEF_TO={wa:'998934564000',mail:'morelaxus@gmail.com'};
+const BQ=[
+{t:{uz:"Siz haqingizda",en:"About you"},d:{uz:"Kim bilan gaplashayotganimizni bilaylik.",en:"Let me know who I’m talking to."},f:[
+ {k:'name',type:'text',req:1,half:1,l:{uz:"Ismingiz",en:"Your name"},ph:{uz:"Masalan, Aziz",en:"e.g. Aziz"}},
+ {k:'role',type:'text',half:1,l:{uz:"Lavozimingiz",en:"Your role"},ph:{uz:"Asoschi, direktor, marketing rahbari…",en:"Founder, CEO, head of marketing…"}},
+ {k:'company',type:'text',req:1,half:1,l:{uz:"Kompaniya yoki brend",en:"Company or brand"},ph:{uz:"Nomi",en:"Name"}},
+ {k:'contact',type:'text',req:1,half:1,l:{uz:"Telefon yoki Telegram",en:"Phone or Telegram"},ph:{uz:"+998 … yoki @username",en:"+998 … or @username"}},
+ {k:'links',type:'text',l:{uz:"Sayt yoki Instagram",en:"Website or Instagram"},opt:1,ph:{uz:"Havola",en:"Link"}}]},
+{t:{uz:"Biznesingiz",en:"Your business"},d:{uz:"Soha, mahsulot va mijozlaringiz.",en:"Industry, product and customers."},f:[
+ {k:'industry',type:'chips',multi:1,l:{uz:"Soha",en:"Industry"},o:[{uz:"Ishlab chiqarish",en:"Manufacturing"},{uz:"Savdo / ritail",en:"Retail"},{uz:"Qurilish",en:"Construction"},{uz:"Oziq-ovqat",en:"Food"},{uz:"Koʻrgazma / tadbir",en:"Exhibitions / events"},{uz:"Taʼlim",en:"Education"},{uz:"E-commerce",en:"E-commerce"},{uz:"Moliya",en:"Finance"},{uz:"Xizmatlar",en:"Services"},{uz:"Boshqa",en:"Other"}]},
+ {k:'product',type:'textarea',l:{uz:"Nima sotasiz?",en:"What do you sell?"},ph:{uz:"Asosiy mahsulot yoki xizmat, oʻrtacha chek",en:"Main product or service, average order value"}},
+ {k:'aud',type:'chips',multi:1,l:{uz:"Mijozlaringiz",en:"Your customers"},o:[{uz:"B2B — kompaniyalar",en:"B2B — companies"},{uz:"B2C — odamlar",en:"B2C — consumers"}]},
+ {k:'geo',type:'chips',multi:1,l:{uz:"Geografiya",en:"Geography"},o:[{uz:"Toshkent",en:"Tashkent"},{uz:"Viloyatlar",en:"Regions"},{uz:"Butun Oʻzbekiston",en:"All of Uzbekistan"},{uz:"Xalqaro",en:"International"}]}]},
+{t:{uz:"Hozirgi marketing",en:"Your marketing today"},d:{uz:"Nima qilingan va nima ishlatilgan.",en:"What has been done and which tools were used."},f:[
+ {k:'who',type:'chips',l:{uz:"Hozir marketingni kim qiladi?",en:"Who runs marketing now?"},o:[{uz:"Oʻzimiz",en:"We do it ourselves"},{uz:"Ichki jamoa",en:"In-house team"},{uz:"Agentlik",en:"An agency"},{uz:"Frilanser",en:"A freelancer"},{uz:"Hech kim",en:"Nobody"}]},
+ {k:'tools',type:'chips',multi:1,l:{uz:"Qaysi kanal va instrumentlarni ishlatgansiz?",en:"Which channels and tools have you used?"},o:[{uz:"Meta target",en:"Meta ads"},"Google Ads","Yandex Direct",{uz:"Telegram reklama",en:"Telegram ads"},{uz:"Telegram kanal",en:"Telegram channel"},"YouTube",{uz:"Blogerlar",en:"Bloggers"},"SEO",{uz:"Sayt / lending",en:"Website / landing"},"amoCRM / Bitrix24",{uz:"Chat-bot",en:"Chat-bot"},"Email / SMS",{uz:"Tashqi reklama",en:"Outdoor ads"},{uz:"Koʻrgazmalar",en:"Exhibitions"},{uz:"Hech narsa",en:"Nothing yet"}]},
+ {k:'budget',type:'chips',l:{uz:"Oylik reklama byudjeti",en:"Monthly ad budget"},o:["< $1 000","$1 000 – 3 000","$3 000 – 10 000","$10 000+",{uz:"Hali yoʻq",en:"None yet"}]},
+ {k:'track',type:'chips',multi:1,l:{uz:"Natijani qanday oʻlchaysiz?",en:"How do you measure results?"},o:["CRM","Google Analytics / Metrica","Excel",{uz:"Oʻlchamaymiz",en:"We don’t"}]}]},
+{t:{uz:"Nima ishlamadi",en:"What didn’t work"},d:{uz:"Ochiq yozing — bu eng muhim qism.",en:"Be honest — this is the most important part."},f:[
+ {k:'why',type:'chips',multi:1,l:{uz:"Nega jamoa yoki yondashuvni almashtirmoqchisiz?",en:"Why do you want to change the team or approach?"},o:[{uz:"Lid kam",en:"Too few leads"},{uz:"Lid qimmat",en:"Leads too expensive"},{uz:"Lid bor, sotuv yoʻq",en:"Leads but no sales"},{uz:"Strategiya yoʻq",en:"No strategy"},{uz:"Hisobot va analitika yoʻq",en:"No reports or analytics"},{uz:"Natija koʻrinmaydi",en:"Can’t see results"},{uz:"Muloqot qiyin",en:"Hard to communicate"},{uz:"Yangi loyiha ochyapmiz",en:"Launching something new"}]},
+ {k:'pain',type:'textarea',l:{uz:"Oldingi jamoa yoki agentlik bilan qanday toʻsiqlar boʻlgan?",en:"What got in the way with the previous team or agency?"},ph:{uz:"Nima yoqmadi, nima yetishmadi",en:"What you didn’t like, what was missing"}},
+ {k:'worked',type:'textarea',l:{uz:"Nima yaxshi ishlagan?",en:"What did work?"},opt:1,ph:{uz:"Saqlab qolish kerak boʻlgan narsalar",en:"Things worth keeping"}}]},
+{t:{uz:"Maqsad",en:"Your goal"},d:{uz:"Nimani xohlaysiz va qachon.",en:"What you want and when."},f:[
+ {k:'goal',type:'chips',multi:1,l:{uz:"Asosiy maqsad",en:"Main goal"},o:[{uz:"Lid va sotuv",en:"Leads & sales"},{uz:"Brend tanilishi",en:"Brand awareness"},{uz:"Noldan ishga tushirish",en:"Launch from zero"},{uz:"Yangi bozor",en:"New market"},{uz:"Sayt yoki bot",en:"Website or bot"},{uz:"Tizim va analitika",en:"System & analytics"}]},
+ {k:'success',type:'textarea',l:{uz:"3–6 oydan keyin qanday natija sizni xursand qiladi?",en:"What result in 3–6 months would make you happy?"},ph:{uz:"Raqamlarda boʻlsa yaxshi: lid, sotuv, CPL…",en:"Numbers help: leads, sales, CPL…"}},
+ {k:'format',type:'chips',l:{uz:"Hamkorlik formati",en:"Format"},o:[{uz:"Toʻliq stavka",en:"Full-time"},{uz:"Yarim stavka",en:"Part-time"},{uz:"Loyiha",en:"Project"},{uz:"Audit / konsultatsiya",en:"Audit / consulting"}]},
+ {k:'start',type:'chips',l:{uz:"Qachon boshlash kerak?",en:"When to start?"},o:[{uz:"Darhol",en:"Right away"},{uz:"1 oy ichida",en:"Within a month"},{uz:"Keyinroq",en:"Later"}]},
+ {k:'note',type:'textarea',opt:1,l:{uz:"Yana nimani bilishim kerak?",en:"Anything else I should know?"},ph:{uz:"Ixtiyoriy",en:"Optional"}}]}
+];
+const BUI={uz:{step:"Qadam",of:"/",next:"Keyingisi →",back:"← Orqaga",finish:"Briefni tayyorlash →",req:"Toʻldiring",opt:"ixtiyoriy",many:"bir nechtasini tanlash mumkin",close:"Yopish",save:"Javoblar shu brauzerda saqlanadi",
+  done:"Brief tayyor!",doneP:"Endi uni menga yuboring — qulay usulni tanlang. Bir kun ichida javob beraman.",sent:"Brief yuborildi!",sentP:"Rahmat! Briefni oʻqib, bir kun ichida siz bilan bogʻlanaman.",tg:"Telegram",wa:"WhatsApp",em:"Email",cp:"Nusxa olish",cpd:"Nusxalandi ✓",edit:"← Tahrirlash",reset:"Yangi brief",head:"Brief — Nazir Elmurodov",subj:"Marketing brief"},
+ en:{step:"Step",of:"/",next:"Next →",back:"← Back",finish:"Build my brief →",req:"Please fill in",opt:"optional",many:"pick as many as fit",close:"Close",save:"Answers are saved in this browser",
+  done:"Your brief is ready!",doneP:"Now send it to me — pick whatever is easiest. I reply within a day.",sent:"Brief sent!",sentP:"Thank you! I’ll read it and get back to you within a day.",tg:"Telegram",wa:"WhatsApp",em:"Email",cp:"Copy",cpd:"Copied ✓",edit:"← Edit",reset:"New brief",head:"Brief — Nazir Elmurodov",subj:"Marketing brief"}};
+const bu=()=>BUI[L]||BUI.en;
+const ot=o=>typeof o==='string'?o:tr(o);
+let BS=0,BV={},bLast=null;try{BV=JSON.parse(localStorage.getItem('ne-brief')||'{}')||{}}catch(e){BV={}}
+const bSave=()=>{try{localStorage.setItem('ne-brief',JSON.stringify(BV))}catch(e){}};
+const esc=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function bField(f){const u=bu(),v=BV[f.k];
+ const lab=`${tr(f.l)}${f.req?' <em>*</em>':''}${f.opt?` <small>· ${u.opt}</small>`:''}${f.multi?` <small>· ${u.many}</small>`:''}`;
+ if(f.type==='chips'){const sel=Array.isArray(v)?v:(v===undefined?[]:[v]);
+  return `<div class="bf-f" data-k="${f.k}"><span class="lb" id="bl-${f.k}">${lab}</span><div class="bf-ch" role="group" aria-labelledby="bl-${f.k}">${f.o.map((o,i)=>`<button type="button" data-ch="${f.k}" data-i="${i}" aria-pressed="${sel.includes(i)}">${esc(ot(o))}</button>`).join('')}</div></div>`;}
+ const tag=f.type==='textarea'?`<textarea id="bf-${f.k}" data-in="${f.k}" placeholder="${esc(tr(f.ph)||'')}">${esc(v||'')}</textarea>`:`<input id="bf-${f.k}" data-in="${f.k}" type="text" value="${esc(v||'')}" placeholder="${esc(tr(f.ph)||'')}" ${f.k==='name'?'autocomplete="name"':f.k==='contact'?'autocomplete="tel"':f.k==='company'?'autocomplete="organization"':''}>`;
+ return `<div class="bf-f" data-k="${f.k}"><label for="bf-${f.k}">${lab}</label>${tag}<span class="bf-err">${u.req}</span></div>`;}
+function bText(){const u=bu();let s=`📝 ${u.head}\n`;
+ BQ.forEach(q=>{const rows=q.f.map(f=>{const v=BV[f.k];if(v===undefined||v===''||(Array.isArray(v)&&!v.length))return '';
+  const val=f.type==='chips'?(Array.isArray(v)?v:[v]).map(i=>ot(f.o[i])).join(', '):String(v).trim();return val?`• ${tr(f.l)}: ${val}`:''}).filter(Boolean);
+  if(rows.length)s+=`\n▸ ${tr(q.t)}\n${rows.join('\n')}\n`});
+ return s.trim();}
+function bRender(){const u=bu(),p=$('#bf .bf-p'),n=BQ.length;
+ if(BS>=n){const txt=bText(),enc=encodeURIComponent(txt),sent=BS>n;
+  p.innerHTML=`<div class="bf-h"><div class="bf-t"><b>Brief</b><button type="button" class="bf-x" data-bx aria-label="${u.close}">×</button></div><div class="bf-bar"><i style="width:100%"></i></div></div>
+  <div class="bf-b"><div class="bf-done"><h3 id="bfT">${sent?u.sent:u.done}</h3><p>${sent?u.sentP:u.doneP}</p>
+  ${sent?'':`<div class="bf-send"><a class="tg" href="https://t.me/share/url?url=${encodeURIComponent(location.href.split('#')[0])}&text=${enc}" target="_blank" rel="noopener">${u.tg}</a><a class="wa" href="https://wa.me/${BRIEF_TO.wa}?text=${enc}" target="_blank" rel="noopener">${u.wa}</a><a class="em" href="mailto:${BRIEF_TO.mail}?subject=${encodeURIComponent(u.subj+' — '+(BV.company||''))}&body=${enc}">${u.em}</a><button type="button" class="cp" data-bcp>${u.cp}</button></div>`}
+  <pre class="bf-pre">${esc(txt)}</pre></div></div>
+  <div class="bf-ft"><button type="button" class="btn gh" data-bback>${u.edit}</button><button type="button" class="btn" data-breset>${u.reset}</button></div>`;
+  return;}
+ const q=BQ[BS];let html='',half=[];
+ const flush=()=>{if(half.length){html+=`<div class="bf-2">${half.join('')}</div>`;half=[]}};
+ q.f.forEach(f=>{if(f.half)half.push(bField(f));else{flush();html+=bField(f)}});flush();
+ p.innerHTML=`<div class="bf-h"><div class="bf-t"><b>${u.step} ${BS+1}${u.of}${n}</b><button type="button" class="bf-x" data-bx aria-label="${u.close}">×</button></div><h2 id="bfT">${tr(q.t)}</h2><p>${tr(q.d)}</p><div class="bf-bar"><i style="width:${(BS+1)/n*100}%"></i></div></div>
+ <div class="bf-b">${html}</div>
+ <div class="bf-ft"><button type="button" class="btn gh" data-bback ${BS?'':'hidden'}>${u.back}</button><small>${u.save}</small><button type="button" class="btn k" data-bnext>${BS===n-1?u.finish:u.next}</button></div>`;
+ p.querySelector('.bf-b').scrollTop=0;}
+function bValid(){let ok=true,first=null;BQ[BS].f.forEach(f=>{if(!f.req)return;const box=$(`#bf [data-k="${f.k}"]`),bad=!String(BV[f.k]||'').trim();box.classList.toggle('bad',bad);if(bad){ok=false;first=first||box.querySelector('input,textarea')}});if(first)first.focus();return ok}
+async function bSend(){if(!BRIEF_TG.token||!BRIEF_TG.chat)return false;
+ try{const r=await fetch(`https://api.telegram.org/bot${BRIEF_TG.token}/sendMessage`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:BRIEF_TG.chat,text:bText()})});return r.ok}catch(e){return false}}
+function openBrief(){const bf=$('#bf');if(!$('#sheet').hidden)closeItem();bRender();if(bf.hidden){bLast=document.activeElement;bf.hidden=false;document.body.classList.add('lock');requestAnimationFrame(()=>requestAnimationFrame(()=>bf.classList.add('open')))}
+ setTimeout(()=>{const i=bf.querySelector('input,textarea,button[data-bnext]');if(i)i.focus({preventScroll:true})},60)}
+function closeBrief(){const bf=$('#bf');if(bf.hidden)return;bf.classList.remove('open');if($('#sheet').hidden)document.body.classList.remove('lock');setTimeout(()=>{bf.hidden=true},RM?0:300);
+ if(location.hash==='#brief')history.replaceState(null,'',location.pathname+location.search+'#contact');if(bLast&&bLast.focus)bLast.focus({preventScroll:true})}
+document.addEventListener('click',async e=>{
+ if(e.target.closest('[data-brief]')){e.preventDefault();openBrief();return}
+ if(!e.target.closest('#bf'))return;
+ if(e.target.id==='bf'||e.target.closest('[data-bx]')){closeBrief();return}
+ const c=e.target.closest('[data-ch]');if(c){const f=BQ.flatMap(q=>q.f).find(x=>x.k===c.dataset.ch),i=+c.dataset.i;
+  if(f.multi){const a=Array.isArray(BV[f.k])?BV[f.k]:[];BV[f.k]=a.includes(i)?a.filter(x=>x!==i):[...a,i]}else BV[f.k]=BV[f.k]===i?undefined:i;
+  c.parentNode.querySelectorAll('[data-ch]').forEach(b=>{const j=+b.dataset.i,v=BV[f.k];b.setAttribute('aria-pressed',Array.isArray(v)?v.includes(j):v===j)});bSave();return}
+ if(e.target.closest('[data-bnext]')){if(!bValid())return;BS++;if(BS>=BQ.length){const b=e.target.closest('[data-bnext]');b.disabled=true;if(await bSend())BS=BQ.length+1}bRender();$('#bf .bf-x').focus({preventScroll:true});return}
+ if(e.target.closest('[data-bback]')){BS=Math.max(0,Math.min(BS,BQ.length)-1);bRender();return}
+ if(e.target.closest('[data-breset]')){BV={};BS=0;bSave();bRender();return}
+ if(e.target.closest('[data-bcp]')){const b=e.target.closest('[data-bcp]'),u=bu();try{await navigator.clipboard.writeText(bText());b.textContent=u.cpd}catch(err){const r=document.createRange();r.selectNodeContents($('#bf .bf-pre'));getSelection().removeAllRanges();getSelection().addRange(r)}setTimeout(()=>{b.textContent=u.cp},1800)}});
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.in;if(!k||!e.target.closest('#bf'))return;BV[k]=e.target.value;e.target.closest('.bf-f').classList.remove('bad');bSave()});
+document.addEventListener('keydown',e=>{const bf=$('#bf');if(bf.hidden)return;
+ if(e.key==='Escape'){e.stopImmediatePropagation();closeBrief();return}
+ if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();const n=bf.querySelector('[data-bnext]');if(n)n.click();return}
+ if(e.key==='Tab'){const f=[...bf.querySelectorAll('button:not([disabled]):not([hidden]),a[href],input,textarea')];if(!f.length)return;const a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}},true);
 setLang(saved==='en'?'en':'uz');route();
 
 /* ---------- copy ---------- */
